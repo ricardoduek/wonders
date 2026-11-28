@@ -15002,5 +15002,638 @@
                 "es": "Stone Town es una ciudad de gran importancia histórica y artística en África Oriental. Su arquitectura, en su mayoría data del siglo XIX, refleja las diversas influencias subyacentes a la cultura suajili, dando como resultado una mezcla única de elementos árabes, persas, indios y europeos. Por esta razón, la ciudad fue declarada Patrimonio de la Humanidad por la UNESCO en el año 2000."
             }
         }
+    },
+    {
+        "id": "204",
+        "name_en": "Galapagos Islands",
+        "name_pt": "Ilhas Galápagos",
+        "name_es": "Islas Galápagos",
+        "city_en": "",
+        "city_pt": "",
+        "city_es": "",
+        "country_en": "Ecuador",
+        "country_pt": "Equador",
+        "country_es": "Ecuador",
+        "desc_en": "For the vast majority of their visitors—around 200,000 per year, myself included—the legendary Galápagos Islands are the most fascinating wildlife destination in the world. They form an archipelago consisting of 13 large islands, 9 medium-sized islands, and 107 smaller islets. They comprise the second-largest marine reserve on the planet, and ever since Darwin dropped anchor at these imposing volcanic islands, they have captivated everyone who has arrived there, thanks to their otherworldly landscapes and unique flora and fauna. Beyond the chance to gaze in awe at land animals that show no fear of humans, there are excellent opportunities to get up close to the archipelago’s abundant and exotic marine life—swimming with turtles, seals, and sharks; observing the coral reefs from a glass-bottom boat; or spotting dolphins and whales. Naturally, the islands were designated a UNESCO World Heritage Site in 1978.",
+        "desc_pt": "Para a grande maioria de seus visitantes (cerca de 200.000 por ano, incluindo eu), as míticas Ilhas Galápagos são o destino de vida selvagem mais fascinante do mundo. Elas formam um arquipélago composto por 13 ilhas grandes, 9 ilhas médias e outros 107 ilhotes. Constituem a segunda maior reserva marinha do planeta e, desde que Darwin lançou âncora nessas imponentes ilhas vulcânicas, têm encantado a todos que chegam até lá, graças às suas paisagens de outro mundo e à sua flora e fauna únicas. Além de poder contemplar, boquiaberto, os animais terrestres — que não temem os humanos —, existem excelentes oportunidades para se aproximar da abundante e exótica vida marinha do arquipélago: nadar com tartarugas, focas e tubarões, observar o fundo coralino a partir de uma embarcação com fundo de vidro, ou avistar golfinhos e baleias. Naturalmente, foram declaradas Patrimônio da Humanidade pela UNESCO em 1978.",
+        "desc_es": "Para la gran mayoría de sus visitantes (unos 200.000 por año, incluyéndome a mí), las míticas Islas Galápagos son el destino de vida silvestre más fascinante del mundo. Conforman un archipiélago de 13 islas grandes, 9 islas medianas y otros 107 islotes pequeños. Son la segunda reserva marina más grande del planeta y, desde que Darwin echó el ancla en estas imponentes islas volcánicas, han cautivado a todos los que llegamos a ellas gracias a sus paisajes de otro mundo y a su flora y fauna únicas. Más allá de poder contemplar de boca abierta a los animales terrestres, que no temen a los humanos, existen excelentes oportunidades para acercarse a la abundante y exótica vida marina del archipiélago: nadar con tortugas, focas y tiburones, observar el fondo coralino desde una embarcación con fondo de cristal o avistar delfines y ballenas.  Naturalmente, han sido declaradas Patrimonio de la Humanidad en 1978 por la Unesco.",
+        "lat": -0.95,
+        "lng": -90.97,
+        "images": [
+            "204_01.webp",
+            "204_02.webp",
+            "204_03.webp",
+            "204_04.webp",
+            "204_05.webp",
+            "204_06.webp",
+            "204_07.webp",
+            "204_08.webp",
+            "204_09.webp",
+            "204_10.webp",
+            "204_11.webp",
+            "204_12.webp",
+            "204_13.webp",
+            "204_14.webp",
+            "204_15.webp",
+            "204_16.webp",
+            "204_17.webp",
+            "204_18.webp",
+            "204_19.webp",
+            "204_20.webp",
+            "204_21.webp",
+            "204_22.webp",
+            "204_23.webp",
+            "204_24.webp",
+            "204_25.webp",
+            "204_26.webp",
+            "204_27.webp",
+            "204_28.webp",
+            "204_29.webp",
+            "204_30.webp",
+            "204_31.webp",
+            "204_32.webp",
+            "204_33.webp",
+            "204_34.webp",
+            "204_35.webp",
+            "204_36.webp",
+            "204_37.webp",
+            "204_38.webp",
+            "204_39.webp",
+            "204_40.webp",
+            "204_41.webp",
+            "204_42.webp",
+            "204_43.webp",
+            "204_44.webp",
+            "204_45.webp",
+            "204_46.webp",
+            "204_47.webp",
+            "204_48.webp",
+            "204_49.webp",
+            "204_50.webp",
+            "204_51.webp",
+            "204_52.webp",
+            "204_53.webp",
+            "204_54.webp",
+            "204_55.webp",
+            "204_56.webp",
+            "204_57.webp",
+            "204_58.webp",
+            "204_59.webp",
+            "204_60.webp",
+            "204_61.webp",
+            "204_62.webp",
+            "204_63.webp",
+            "204_64.webp",
+            "204_65.webp",
+            "204_66.webp"
+        ],
+        "videos": [
+            "204_02.webm",
+            "204_04.webm",
+            "204_05.webm",
+            "204_06.webm",
+            "204_07.webm",
+            "204_08.webm",
+            "204_09.webm",
+            "204_11.webm",
+            "204_12.webm",
+            "204_13.webm",
+            "204_14.webm",
+            "204_15.webm",
+            "204_16.webm",
+            "204_17.webm",
+            "204_18.webm",
+            "204_19.webm",
+            "204_20.webm",
+            "204_21.webm",
+            "204_23.webm",
+            "204_24.webm",
+            "204_25.webm",
+            "204_26.webm",
+            "204_27.webm",
+            "204_28.webm",
+            "204_29.webm",
+            "204_30.webm",
+            "204_31.webm",
+            "204_32.webm"
+        ],
+        "videos_audio": [
+            "204_01.webm",
+            "204_03.webm",
+            "204_10.webm",
+            "204_22.webm"
+        ],
+        "media_order": [
+            "204_01.webp",
+            "204_02.webp",
+            "204_03.webp",
+            "204_04.webp",
+            "204_05.webp",
+            "204_06.webp",
+            "204_07.webp",
+            "204_08.webp",
+            "204_09.webp",
+            "204_10.webp",
+            "204_01.webm",
+            "204_11.webp",
+            "204_12.webp",
+            "204_02.webm",
+            "204_13.webp",
+            "204_14.webp",
+            "204_15.webp",
+            "204_16.webp",
+            "204_17.webp",
+            "204_18.webp",
+            "204_19.webp",
+            "204_20.webp",
+            "204_21.webp",
+            "204_22.webp",
+            "204_23.webp",
+            "204_24.webp",
+            "204_25.webp",
+            "204_26.webp",
+            "204_27.webp",
+            "204_28.webp",
+            "204_29.webp",
+            "204_30.webp",
+            "204_31.webp",
+            "204_32.webp",
+            "204_33.webp",
+            "204_03.webm",
+            "204_04.webm",
+            "204_34.webp",
+            "204_35.webp",
+            "204_36.webp",
+            "204_37.webp",
+            "204_38.webp",
+            "204_39.webp",
+            "204_40.webp",
+            "204_41.webp",
+            "204_42.webp",
+            "204_05.webm",
+            "204_06.webm",
+            "204_43.webp",
+            "204_07.webm",
+            "204_44.webp",
+            "204_45.webp",
+            "204_46.webp",
+            "204_47.webp",
+            "204_48.webp",
+            "204_49.webp",
+            "204_50.webp",
+            "204_08.webm",
+            "204_51.webp",
+            "204_09.webm",
+            "204_52.webp",
+            "204_53.webp",
+            "204_54.webp",
+            "204_10.webm",
+            "204_55.webp",
+            "204_11.webm",
+            "204_12.webm",
+            "204_13.webm",
+            "204_14.webm",
+            "204_15.webm",
+            "204_16.webm",
+            "204_17.webm",
+            "204_18.webm",
+            "204_19.webm",
+            "204_20.webm",
+            "204_21.webm",
+            "204_56.webp",
+            "204_57.webp",
+            "204_58.webp",
+            "204_59.webp",
+            "204_60.webp",
+            "204_22.webm",
+            "204_23.webm",
+            "204_24.webm",
+            "204_61.webp",
+            "204_62.webp",
+            "204_25.webm",
+            "204_26.webm",
+            "204_27.webm",
+            "204_28.webm",
+            "204_29.webm",
+            "204_30.webm",
+            "204_31.webm",
+            "204_32.webm",
+            "204_63.webp",
+            "204_64.webp",
+            "204_65.webp",
+            "204_66.webp"
+        ],
+        "song_name": "Pacific Wind — Ryan Farish",
+        "region": "Americas",
+        "visited_en": "December 2025",
+        "visited_es": "Diciembre 2025",
+        "visited_pt": "Dezembro 2025",
+        "wiki_en": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+        "wiki_pt": "https://pt.wikipedia.org/wiki/Gal%C3%A1pagos",
+        "wiki_es": "https://es.wikipedia.org/wiki/Islas_Gal%C3%A1pagos",
+        "is_unesco": "yes",
+        "unesco_url": "https://whc.unesco.org/en/list/1",
+        "captions": {
+            "204_01.webp": {
+                "en": "Visiting the marvelous Galápagos Islands had always been a dream of mine. The experiences I lived during the 3 days I spent going on tours, long walks, extraordinary snorkeling outings, delicious dinners, the hundreds of photos and videos I took, and the incredible vibe of the places I got to know, will last in my memory forever.",
+                "pt": "Visitar as maravilhosas ilhas Galápagos sempre foi um sonho pra mim. As experiências que vivi durante os 3 dias que passei fazendo tours, longas caminhadas, extraordinárias saídas para mergulho com snorkel, jantares deliciosos, as centenas de fotos e vídeos que tirei, e a energia incrível dos lugares que conheci, vão perdurar na minha memória para sempre.",
+                "es": "Visitar las maravillosas islas Galápagos siempre había sido un sueño para mí. Las experiencias que viví durante los 3 días que pasé haciendo tours, largas caminatas, extraordinarias salidas para hacer snorkel, deliciosas cenas, los cientos de fotos y videos que saqué, y la increíble onda de los lugares que conocí, perdurarán en mi memoria para siempre."
+            },
+            "204_02.webp": {
+                "en": "I arrived in the Galápagos Islands by plane from Quito. The islands we see today are the tips of various gigantic “shield volcanoes” poking up some 10,000m from the ocean floor and composed entirely of basalt. It is widely accepted that the archipelago was formed mainly by the accumulation of lava from successive underwater volcanic eruptions.",
+                "pt": "Cheguei às Ilhas Galápagos de avião, vindo de Quito. As ilhas que vemos hoje são as pontas de vários “vulcões em escudo” gigantescos que se erguem cerca de 10.000 m do fundo do oceano e são compostos inteiramente de basalto. É amplamente aceito que o arquipélago se formou principalmente pelo acúmulo de lava de sucessivas erupções vulcânicas submarinas.",
+                "es": "Llegué a las Islas Galápagos en avión desde Quito. Las islas que vemos hoy son las puntas de varios “volcanes en escudo” gigantescos que se elevan unos 10,000 m desde el fondo del océano y están compuestos enteramente de basalto. Es ampliamente aceptado que el archipiélago se formó principalmente por la acumulación de lava de sucesivas erupciones volcánicas submarinas."
+            },
+            "204_03.webp": {
+                "en": "The airport is located on the island of Baltra, from where a bus and then a ferry took me across to Puerto Ayora on the island of Santa Cruz, the most densely populated island in the Galápagos, as well as its second-largest.",
+                "pt": "O aeroporto fica na ilha de Baltra, de onde um ônibus e depois uma balsa me levaram até Puerto Ayora, na ilha de Santa Cruz, a ilha mais densamente povoada das Galápagos, além de ser a segunda maior.",
+                "es": "El aeropuerto está ubicado en la isla de Baltra, desde donde un autobús y luego un ferry me llevaron hasta Puerto Ayora, en la isla de Santa Cruz, la isla más densamente poblada de las Galápagos, además de ser la segunda más grande."
+            },
+            "204_04.webp": {
+                "en": "The channel that separates Baltra Island from Santa Cruz Island, Galápagos.",
+                "pt": "O canal que separa a Ilha Baltra da Ilha Santa Cruz, Galápagos.",
+                "es": "El canal que separa la Isla de Baltra de la Isla de Santa Cruz, Galápagos."
+            },
+            "204_05.webp": {
+                "en": "Do you remember the tsunami alert on the Pacific coasts because of the magnitude 8.8 megaquake in Kamchatka on July 30, 2025? I was at the Quito airport about to board for the legendary Galápagos Islands. The flight got delayed 2 hours because of that, but we landed at Seymour Airport, on Baltra Island, Galápagos, without any problems. The fearsome tsunami raised the sea level here less than a meter, but the alert closed the airport and canceled all excursions in the Galápagos for the whole morning. I was lucky to arrive when everything was back to normal.",
+                "pt": "Vocês se lembram do alerta de tsunami nas costas do Pacífico por causa do megaterremoto de magnitude 8.8 em Kamchatka, em 30 de julho de 2025? Eu estava no aeroporto de Quito para embarcar rumo às lendárias Ilhas Galápagos. O voo atrasou 2 horas por causa disso, mas pousamos no aeroporto de Seymour, na Ilha Baltra, Galápagos, sem nenhum problema. O temível tsunami elevou o nível do mar aqui menos de um metro, mas o alerta fechou o aeroporto e cancelou todas as excursões em Galápagos durante toda a manhã. Tive sorte de chegar quando tudo já tinha voltado ao normal.",
+                "es": "¿Se acuerdan de la alerta de tsunami en las costas del Pacífico por el megaterremoto de magnitud 8.8 en Kamchatka del 30 de julio de 2025? Yo estaba en el aeropuerto de Quito para embarcar hacia las legendarias Islas Galápagos. El vuelo se demoró 2 horas por eso, pero aterrizamos en el aeropuerto de Seymour, en la Isla Baltra, Galápagos, sin ningún problema. El temible tsunami levantó el nivel del mar aquí menos de un metro, pero la alerta cerró el aeropuerto y canceló todas las excursiones en las Galápagos toda la mañana. Tuve suerte de llegar cuando todo había vuelto a la normalidad."
+            },
+            "204_07.webp": {
+                "en": "Ferry to Santa Cruz Island.",
+                "pt": "Balsa para a Ilha Santa Cruz.",
+                "es": "Ferry a la Isla Santa Cruz."
+            },
+            "204_08.webp": {
+                "en": "The Charles Darwin Foundation for the Galápagos Islands was created in 1959, an international organization under the auspices of UNESCO and the International Union for Conservation of Nature. In 1964, the foundation established the Charles Darwin Research Station, with scientific, educational, and protective objectives. The scientific program provides assistance for experts and biology students who visit the islands.",
+                "pt": "A Fundação Charles Darwin para as Ilhas Galápagos foi criada em 1959, uma organização internacional sob os auspícios da UNESCO e da União Internacional para a Conservação da Natureza. Em 1964, a fundação estabeleceu a Estação Científica Charles Darwin, com objetivos científicos, educacionais e de proteção. O programa científico oferece assistência a especialistas e estudantes de biologia que visitam as ilhas.",
+                "es": "La Fundación Charles Darwin para las Islas Galápagos fue creada en 1959, una organización internacional bajo los auspicios de la UNESCO y la Unión Internacional para la Conservación de la Naturaleza. En 1964, la fundación estableció la Estación Científica Charles Darwin, con objetivos científicos, educativos y de protección. El programa científico brinda asistencia a expertos y estudiantes de biología que visitan las islas."
+            },
+            "204_09.webp": {
+                "en": "Lonesome George was the last known male and individual of Chelonoidis abingdonii, one of the giant tortoise species of the Galápagos Islands. In an effort to secure the continuation of his genes through offspring, George was kept enclosed together with two females of a similar species. However, despite many breeding programs, he was unable to produce offspring before his death in 2012, confirming the definitive extinction of his species. George's image is widely recognized in the Galápagos Islands, being a symbol of ecotourism and an emblematic representation of species extinction.",
+                "pt": "Solitário George foi o último macho e indivíduo conhecido de Chelonoidis abingdonii, uma das espécies de tartaruga gigante das ilhas Galápagos. Com o propósito de assegurar a perpetuação de seus genes através de sua prole, George permaneceu encerrado junto com duas fêmeas de uma espécie semelhante. No entanto, apesar dos muitos programas de reprodução, não conseguiu obter descendência antes de sua morte em 2012, confirmando a extinção definitiva de sua espécie. A imagem de George é amplamente reconhecida nas Ilhas Galápagos, sendo um símbolo de ecoturismo e um emblema representativo da extinção de espécies.",
+                "es": "Solitario George fue el último macho e individuo conocido de Chelonoidis abingdonii, una de las especies de tortuga gigante de las islas Galápagos. Con el propósito de asegurar la perpetuación de sus genes a través de su progenie, George permaneció encerrado junto con dos hembras de una especie similar. Sin embargo, a pesar de los muchos programas de reproducción, no pudo obtener descendencia antes de su muerte en 2012, confirmando la extinción definitiva de su especie. La imagen de George es ampliamente reconocida en las Islas Galápagos, siendo un símbolo de ecoturismo y un emblema representativo de la extinción de especies."
+            },
+            "204_10.webp": {
+                "en": "The most famous of the Galápagos reptiles is the giant tortoise. Countless thousands were killed for their flesh by whalers during the 18th and 19th centuries, and now only an estimated 20,000 remain. ",
+                "pt": "O mais famoso dos répteis de Galápagos é a tartaruga gigante. Milhares e milhares foram mortas por sua carne por baleeiros durante os séculos XVIII e XIX, e agora restam apenas cerca de 20.000.",
+                "es": "El más famoso de los reptiles de Galápagos es la tortuga gigante. Miles y miles fueron asesinadas por su carne por balleneros durante los siglos XVIII y XIX, y ahora solo quedan unas 20,000."
+            },
+            "204_01.webm": {
+                "en": "Legend has it that these tortoises can live for centuries. One, given to the Queen of Tonga by Captain Cook in the 1770s, is said to have survived until 1966.",
+                "pt": "Dizem as lendas que essas tartarugas podem viver séculos. Uma delas, dada à Rainha de Tonga pelo Capitão Cook na década de 1770, teria sobrevivido até 1966.",
+                "es": "Cuenta la leyenda que estas tortugas pueden vivir siglos. Una de ellas, entregada a la Reina de Tonga por el Capitán Cook en la década de 1770, se dice que sobrevivió hasta 1966."
+            },
+            "204_11.webp": {
+                "en": "The giant tortoise is one of the most ancient reptiles, but also among the rarest – it exists only here and on the island of Aldabra in the Indian Ocean. Weighing up to 250kg, it has two types of shells: the dome-shaped type is found in humid environments such as Santa Cruz, where vegetation is low and abundant; this type of tortoise has a short neck and short legs. The second type has a shell that resembles a horse’s harness and lives on islands with uneven soil and no low grass, such as Española (Hood). ",
+                "pt": "A tartaruga-gigante é um dos répteis mais antigos, mas também um dos mais raros – ela só existe aqui e na ilha de Aldabra, no Oceano Índico. Pesando até 250kg, ela tem dois tipos de casco: o tipo em formato de cúpula é encontrado em ambientes úmidos como Santa Cruz, onde a vegetação é baixa e abundante; esse tipo de tartaruga tem pescoço curto e pernas curtas. O segundo tipo tem um casco que lembra um arreio de cavalo e vive em ilhas com solo irregular e sem vegetação rasteira, como Española (Hood).",
+                "es": "La tortuga gigante es uno de los reptiles más antiguos, pero también uno de los más raros – solo existe aquí y en la isla de Aldabra, en el Océano Índico. Con un peso de hasta 250kg, tiene dos tipos de caparazón: el tipo en forma de cúpula se encuentra en ambientes húmedos como Santa Cruz, donde la vegetación es baja y abundante; este tipo de tortuga tiene cuello corto y patas cortas. El segundo tipo tiene un caparazón que se asemeja a una montura de caballo y vive en islas con suelo irregular y sin pasto bajo, como Española (Hood)."
+            },
+            "204_12.webp": {
+                "en": "Beyond the interpretation centre are the tortoise-rearing pens, where predator-proof enclosures hold batches of miniature giant tortoises divided by age. Since 1965, a programme of tortoise repopulation has been ongoing, with eggs being carefully extracted from the wild and incubated here. After two or three years, the hatchlings graduate to larger enclosures with the kind of terrain they might find in the wild; after four to six years, they are deemed to have grown to an uneatable size (as far as predators are concerned) and repatriated to their home islands.",
+                "pt": "Além do centro de interpretação ficam os cercados de criação de tartarugas, onde recintos à prova de predadores abrigam lotes de tartarugas-gigantes em miniatura divididos por idade. Desde 1965, um programa de repopulação de tartarugas vem sendo conduzido, com ovos sendo cuidadosamente extraídos da natureza e incubados aqui. Depois de dois ou três anos, os filhotes passam para recintos maiores com o tipo de terreno que encontrariam na natureza; depois de quatro a seis anos, são considerados grandes demais para serem comidos (no que diz respeito aos predadores) e repatriados para suas ilhas de origem.",
+                "es": "Más allá del centro de interpretación están los corrales de cría de tortugas, donde recintos a prueba de depredadores albergan lotes de tortugas gigantes en miniatura divididos por edad. Desde 1965, se ha llevado a cabo un programa de repoblación de tortugas, con huevos cuidadosamente extraídos del medio silvestre e incubados aquí. Después de dos o tres años, las crías pasan a recintos más grandes con el tipo de terreno que podrían encontrar en estado silvestre; después de cuatro a seis años, se considera que han crecido hasta un tamaño incomible (en lo que respecta a los depredadores) y son repatriadas a sus islas de origen."
+            },
+            "204_02.webm": {
+                "en": "Charles Darwin Research Station. In the photo, you can see the tortoise corrals, which house fully grown giant tortoises. This is the best place to take photos, though make sure you don’t touch the tortoises.",
+                "pt": "Estação Científica Charles Darwin. Na foto, dá para ver os currais das tartarugas, onde ficam as tartarugas gigantes já adultas. Esse é o melhor lugar para tirar fotos, mas lembre-se de não tocar nas tartarugas.",
+                "es": "Estación Científica Charles Darwin. En la foto se pueden ver los corrales de las tortugas, donde viven las tortugas gigantes ya adultas. Este es el mejor lugar para tomar fotos, pero asegúrate de no tocar a las tortugas."
+            },
+            "204_13.webp": {
+                "en": "The Galapagos Islands, with a protected total area of 7,812 square kilometres, have therefore, apart from a few settled places, been a national park since 1959, and have also been a UNESCO World Heritage Site since 1978. 70,000 square kilometres of sea around the islands are likewise protected. In this way, it is still possible to experience here how Charles Darwin, during his visit in 1835, gained his revolutionary evolutionary insights.",
+                "pt": "As Ilhas Galápagos, com uma área total protegida de 7.812 quilômetros quadrados, são, portanto, desde 1959, um parque nacional, à exceção de alguns poucos locais habitados, e desde 1978 também são Patrimônio Mundial da UNESCO. 70.000 quilômetros quadrados de mar ao redor das ilhas também são protegidos. Dessa forma, ainda é possível vivenciar aqui como Charles Darwin, durante sua visita em 1835, obteve suas revolucionárias percepções evolutivas.",
+                "es": "Las Islas Galápagos, con un área total protegida de 7.812 kilómetros cuadrados, son, por lo tanto, desde 1959, un parque nacional, salvo algunos pocos lugares habitados, y desde 1978 también son Patrimonio de la Humanidad de la UNESCO. 70.000 kilómetros cuadrados de mar alrededor de las islas están igualmente protegidos. De esta manera, todavía es posible vivenciar aquí cómo Charles Darwin, durante su visita en 1835, obtuvo sus revolucionarias percepciones evolutivas."
+            },
+            "204_14.webp": {
+                "en": "Charles Darwin (1809–82) visited the Galápagos Islands from September 15 to October 20, 1835, as a young naturalist on board The Beagle. Never setting foot on the Ecuadorian mainland, on his visits to Chatham, Charles, Albemarle, and James Islands, he noted the similarity of the finches to those he had seen earlier in Chile. His interest lay mainly in researching the birds, plants, and geology of the island, while the tortoises provided fresh meat for the onward journey to Tahiti.",
+                "pt": "Charles Darwin (1809–82) visitou as Ilhas Galápagos de 15 de setembro a 20 de outubro de 1835, como um jovem naturalista a bordo do Beagle. Sem nunca pisar no território continental equatoriano, em suas visitas às ilhas Chatham, Charles, Albemarle e James, ele notou a semelhança dos tentilhões com os que havia visto antes no Chile. Seu interesse estava principalmente em pesquisar as aves, plantas e a geologia da ilha, enquanto as tartarugas forneciam carne fresca para a continuação da viagem até o Taiti.",
+                "es": "Charles Darwin (1809–82) visitó las Islas Galápagos del 15 de septiembre al 20 de octubre de 1835, como un joven naturalista a bordo del Beagle. Sin pisar nunca el territorio continental ecuatoriano, en sus visitas a las islas Chatham, Charles, Albemarle y James, notó la similitud de los pinzones con los que había visto antes en Chile. Su interés radicaba principalmente en investigar las aves, plantas y la geología de la isla, mientras que las tortugas proporcionaban carne fresca para continuar el viaje hacia Tahití."
+            },
+            "204_15.webp": {
+                "en": "Everyone knows from television the enormous lizards that seem to stare into the present from a lost world of dinosaurs. And if protective measures had not been taken, this biological Garden of Eden would probably no longer exist, for the ecosystems on the 13 larger and 17 smaller Galápagos Islands (“Turtle Islands”) are extremely sensitive.",
+                "pt": "Todo mundo conhece da televisão os enormes lagartos que parecem encarar o presente vindos de um mundo perdido de dinossauros. E se medidas de proteção não tivessem sido tomadas, esse Jardim do Éden biológico provavelmente já não existiria mais, pois os ecossistemas das 13 ilhas maiores e 17 menores de Galápagos (“Ilhas das Tartarugas”) são extremamente sensíveis.",
+                "es": "Todos conocen por la televisión a esos enormes lagartos que parecen mirar fijamente el presente desde un mundo perdido de dinosaurios. Y si no se hubieran tomado medidas de protección, este Jardín del Edén biológico probablemente ya no existiría, pues los ecosistemas de las 13 islas más grandes y 17 más pequeñas de Galápagos (“Islas de las Tortugas”) son extremadamente sensibles."
+            },
+            "204_16.webp": {
+                "en": "Charles Darwin Research Station",
+                "pt": "Estação de Pesquisa Charles Darwin",
+                "es": "Estación de Investigación Charles Darwin"
+            },
+            "204_17.webp": {
+                "en": "Charles Darwin Research Station",
+                "pt": "Estação de Pesquisa Charles Darwin",
+                "es": "Estación de Investigación Charles Darwin"
+            },
+            "204_18.webp": {
+                "en": "The Van Straelen Interpretation Centre exhibits information on geology, climate, conservation, and many related aspects of Galápagos nature. ",
+                "pt": "O Centro de Interpretação Van Straelen exibe informações sobre geologia, clima, conservação e muitos outros aspectos relacionados à natureza de Galápagos.",
+                "es": "El Centro de Interpretación Van Straelen exhibe información sobre geología, clima, conservación y muchos otros aspectos relacionados con la naturaleza de Galápagos."
+            },
+            "204_19.webp": {
+                "en": "Charles Darwin Research Station",
+                "pt": "Estação de Pesquisa Charles Darwin",
+                "es": "Estación de Investigación Charles Darwin"
+            },
+            "204_20.webp": {
+                "en": "We got tonight's dinner. Notice the guy wearing the Boca jersey.",
+                "pt": "Conseguimos o jantar de hoje à noite. Repare no rapaz com a camiseta do Boca.",
+                "es": "Conseguimos la cena de esta noche. Notar el muchacho con la camiseta de Boca."
+            },
+            "204_21.webp": {
+                "en": "Also, it goes without saying that the delicious seafood—lobsters, hagfish, octopus, shrimp—represents a top-notch cuisine in the Galápagos Islands.",
+                "pt": "Além disso, nem é preciso dizer que os deliciosos frutos do mar: lagostas, peixes-bruxa, polvos, camarões representam nas Ilhas Galápagos uma gastronomia de altíssimo nível.",
+                "es": "Además, está de más decir que los deliciosos mariscos: langostas, peces brujos, pulpos, camarones representan en las islas Galápagos una gastronomía de altísimo nivel."
+            },
+            "204_22.webp": {
+                "en": "Turtle Bay",
+                "pt": "Baía Tartaruga",
+                "es": "Bahía Tortuga"
+            },
+            "204_23.webp": {
+                "en": "Turtle Bay",
+                "pt": "Baía Tortuga",
+                "es": "Bahía Tortuga"
+            },
+            "204_24.webp": {
+                "en": "Turtle Bay",
+                "pt": "Baía Tortuga",
+                "es": "Bahía Tortuga"
+            },
+            "204_25.webp": {
+                "en": "Turtle Bay",
+                "pt": "Baía da Tartaruga",
+                "es": "Bahía Tortuga"
+            },
+            "204_26.webp": {
+                "en": "The animals that live on these scarred volcanic islands that inspired Darwin are genuinely unafraid of humans and provide an unparalleled insight into the mechanics of nature.",
+                "pt": "Os animais que vivem nessas ilhas vulcânicas marcadas por cicatrizes que inspiraram Darwin realmente não têm medo dos humanos e oferecem uma visão incomparável sobre a mecânica da natureza.",
+                "es": "Los animales que viven en estas islas volcánicas marcadas por cicatrices que inspiraron a Darwin, realmente no le tienen miedo a los humanos y ofrecen una visión incomparable sobre la mecánica de la naturaleza."
+            },
+            "204_27.webp": {
+                "en": "It was Darwin who called the Galápagos “a paradise for reptiles.” The most common are the endemic black marine iguanas, often found sunning themselves on cliffs and shorelines. Darwin himself found their dragon-like appearance rather horrifying: he called them “imps of darkness… of a dirty black color, stupid and sluggish in [their] movements.” For me, they look amazing.",
+                "pt": "Foi Darwin quem chamou Galápagos de \"um paraíso para répteis\". Os mais comuns são as endêmicas iguanas-marinhas-negras, frequentemente encontradas tomando sol em falésias e litorais. O próprio Darwin achou a aparência delas, parecida com a de dragões, bastante assustadora: ele as chamou de \"demônios das trevas... de uma cor preta suja, estúpidas e lentas em [seus] movimentos\". Para mim, elas parecem incríveis.",
+                "es": "Fue Darwin quien llamó a las Galápagos \"un paraíso para reptiles\". Las más comunes son las endémicas iguanas marinas negras, que a menudo se encuentran tomando sol en los acantilados y las costas. El propio Darwin encontró su aspecto de dragón bastante espantoso: las llamó \"demonios de la oscuridad... de un color negro sucio, estúpidas y lentas en [sus] movimientos\". Para mí, se ven increíbles."
+            },
+            "204_28.webp": {
+                "en": "Turtle Bay",
+                "pt": "Baía da Tartaruga",
+                "es": "Bahía Tortuga"
+            },
+            "204_29.webp": {
+                "en": "Bahía Tortuga is a beautiful beach of soft, white sand unfurling for almost a kilometre, washed by luminescent blue waters. People swim here but it’s not safe, as the currents are very strong and there are no lifeguards around.",
+                "pt": "A Bahía Tortuga é uma praia linda de areia branca e macia que se estende por quase um quilômetro, banhada por águas azuis luminescentes. As pessoas nadam aqui, mas não é seguro, pois as correntes são muito fortes e não há salva-vidas por perto.",
+                "es": "Bahía Tortuga es una hermosa playa de arena blanca y suave que se extiende por casi un kilómetro, bañada por aguas azules luminiscentes. La gente nada aquí, pero no es seguro, ya que las corrientes son muy fuertes y no hay salvavidas cerca."
+            },
+            "204_30.webp": {
+                "en": "A great spot for a dip is at the western end of the beach, beyond the rocky outcrop of lava, where there’s a lagoon wrapped in mangroves; you may see marine iguanas, brown pelicans, and even flamingos.",
+                "pt": "Um ótimo lugar para dar um mergulho é na extremidade oeste da praia, além do promontório de lava, onde há uma lagoa cercada de manguezais; você pode ver iguanas marinhas, pelicanos-pardos e até flamingos.",
+                "es": "Un gran lugar para darse un chapuzón está en el extremo occidental de la playa, más allá del promontorio de lava, donde hay una laguna rodeada de manglares; puedes ver iguanas marinas, pelícanos pardos e incluso flamencos."
+            },
+            "204_31.webp": {
+                "en": "Beautiful beach in Bahía Tortuga",
+                "pt": "Praia linda em Bahía Tortuga",
+                "es": "Playa hermosa en Bahía Tortuga"
+            },
+            "204_32.webp": {
+                "en": "Bahía Tortuga",
+                "pt": "Bahía Tortuga",
+                "es": "Bahía Tortuga"
+            },
+            "204_33.webp": {
+                "en": "The Galápagos prickly pear is ecologically vital, serving as the main food source for giant tortoises, land iguanas, and various endemic birds, while also providing shelter and nesting sites.",
+                "pt": "A palma-forrageira de Galápagos é ecologicamente vital, servindo como a principal fonte de alimento para tartarugas gigantes, iguanas-terrestres e várias aves endêmicas, além de oferecer abrigo e locais para nidificação.",
+                "es": "El nopal de Galápagos es ecológicamente vital, ya que sirve como la principal fuente de alimento para las tortugas gigantes, las iguanas terrestres y varias aves endémicas, además de ofrecer refugio y sitios de anidación."
+            },
+            "204_03.webm": {
+                "en": "Bahía Tortuga",
+                "pt": "Bahía Tortuga",
+                "es": "Bahía Tortuga"
+            },
+            "204_04.webm": {
+                "en": "Bahía Tortuga",
+                "pt": "Bahía Tortuga",
+                "es": "Bahía Tortuga"
+            },
+            "204_34.webp": {
+                "en": "The Galápagos prickly pear (Opuntia galapageia) is the primary cactus species endemic to the Galápagos Islands, representing a classic example of adaptive radiation where ancestral plants diversified into distinct forms to survive in isolated, arid environments.",
+                "pt": "A palma-de-espinho das Galápagos (Opuntia galapageia) é a principal espécie de cacto endêmica das Ilhas Galápagos, representando um exemplo clássico de radiação adaptativa, em que plantas ancestrais se diversificaram em formas distintas para sobreviver em ambientes isolados e áridos.",
+                "es": "El nopal de Galápagos (Opuntia galapageia) es la principal especie de cactus endémica de las Islas Galápagos, y representa un ejemplo clásico de radiación adaptativa, en el que las plantas ancestrales se diversificaron en formas distintas para sobrevivir en ambientes aislados y áridos."
+            },
+            "204_35.webp": {
+                "en": "The shoreline is populated by plants that can tolerate high levels of salt, such as mangroves, saltbush, myrtle, and other minor aquatic plants. Next comes the arid zone, characterized by thorny plants with small flowers: different types of cactus (particularly Opuntia and Cereus), brushwood (matorrales), the ghostly-looking palos santos, carob trees (algarrobos), and lichens (líquenes).",
+                "pt": "A orla é povoada por plantas que toleram altos níveis de sal, como mangues, saltbush, murta e outras pequenas plantas aquáticas. Em seguida vem a zona árida, caracterizada por plantas espinhosas com flores pequenas: diferentes tipos de cacto (particularmente Opuntia e Cereus), mato (matorrales), os fantasmagóricos palos santos, algarrobeiras (algarrobos) e líquenes.",
+                "es": "La orilla está poblada por plantas que toleran altos niveles de sal, como manglares, saltbush, mirto y otras pequeñas plantas acuáticas. Luego viene la zona árida, caracterizada por plantas espinosas con flores pequeñas: diferentes tipos de cactus (particularmente Opuntia y Cereus), matorrales, los fantasmagóricos palos santos, algarrobos y líquenes."
+            },
+            "204_36.webp": {
+                "en": "The typical marine iguanas sunbathing at Tortuga Bay, Galápagos.",
+                "pt": "As típicas iguanas marinhas tomando sol em Tortuga Bay, Galápagos.",
+                "es": "Las típicas iguanas marinas tomando el sol en Tortuga Bay, Galápagos."
+            },
+            "204_38.webp": {
+                "en": "Just over the bay from Puerto Ayora are two popular swimming spots in an area surrounded by lagoons and saltbush teeming with birdlife. From the dock, a path leads to an attractive, protected beach ideal for swimming and snorkelling: Playa de los Alemanes, named after the early German settlers who made their homes here.",
+                "pt": "Logo depois da baía de Puerto Ayora ficam dois pontos de natação populares, numa área cercada por lagoas e vegetação de saltbush repleta de aves. Do píer, uma trilha leva a uma praia protegida e encantadora, ideal para nadar e fazer snorkeling: a Playa de los Alemanes, batizada em homenagem aos primeiros colonos alemães que fizeram suas casas por aqui.",
+                "es": "Justo al cruzar la bahía desde Puerto Ayora hay dos sitios de natación muy populares, en una zona rodeada de lagunas y matorrales llenos de vida silvestre. Desde el muelle, un sendero lleva a una playa protegida y encantadora, ideal para nadar y hacer esnórquel: Playa de los Alemanes, llamada así en honor a los primeros colonos alemanes que se establecieron aquí."
+            },
+            "204_39.webp": {
+                "en": "Playa de los Alemanes",
+                "pt": "Playa de los Alemanes",
+                "es": "Playa de los Alemanes"
+            },
+            "204_40.webp": {
+                "en": "Playa de los Alemanes",
+                "pt": "Playa de los Alemanes",
+                "es": "Playa de los Alemanes"
+            },
+            "204_41.webp": {
+                "en": "Playa de los Alemanes",
+                "pt": "Playa de los Alemanes",
+                "es": "Playa de los Alemanes"
+            },
+            "204_42.webp": {
+                "en": "Playa de los Alemanes",
+                "pt": "Playa de los Alemanes",
+                "es": "Playa de los Alemanes"
+            },
+            "204_05.webm": {
+                "en": "There are fewer land mammals than there are birds or reptiles in the Galápagos because they were much less likely to survive the journey across from coastal South America.",
+                "pt": "Há menos mamíferos terrestres do que aves ou répteis em Galápagos, porque eles tinham muito menos chances de sobreviver à travessia a partir da costa da América do Sul.",
+                "es": "Hay menos mamíferos terrestres que aves o reptiles en Galápagos, porque tenían muchas menos probabilidades de sobrevivir al viaje desde la costa de Sudamérica."
+            },
+            "204_06.webm": {
+                "en": "Playa de los Alemanes",
+                "pt": "Playa de los Alemanes",
+                "es": "Playa de los Alemanes"
+            },
+            "204_43.webp": {
+                "en": "While they are usually black, the black marine iguana males change color during mating to orange, red, and blue.",
+                "pt": "Apesar de geralmente serem pretas, as iguanas marinhas machos mudam de cor durante o acasalamento, ficando laranja, vermelho e azul.",
+                "es": "Aunque normalmente son negras, los machos de iguana marina cambian de color durante el apareamiento, volviéndose naranja, rojo y azul."
+            },
+            "204_45.webp": {
+                "en": "The most commonly seen crab is the bright yellow and orange Sally Lightfoot crab, which can be found on almost every rock in the Galápagos.",
+                "pt": "O caranguejo mais comumente visto é o Sally Lightfoot, de um amarelo e laranja vibrantes, que pode ser encontrado em quase todas as rochas das Galápagos.",
+                "es": "El cangrejo más común que se ve es el Sally Lightfoot, de un amarillo y naranja brillantes, que se puede encontrar en casi todas las rocas de Galápagos."
+            },
+            "204_46.webp": {
+                "en": "We visited beautiful and photogenic places on the Bay Tour, on Santa Cruz Island, Galápagos.",
+                "pt": "Visitamos lugares lindos e fotogênicos no Tour da Baía, na Ilha Santa Cruz, Galápagos.",
+                "es": "Hermosos y fotogénicos lugares visitamos en el Tour de la Bahía, en la Isla Santa Cruz, Galápagos."
+            },
+            "204_48.webp": {
+                "en": "Las Grietas",
+                "pt": "Las Grietas",
+                "es": "Las Grietas"
+            },
+            "204_49.webp": {
+                "en": "The wonderful blue-footed booby of the Galápagos was one of the animals meticulously studied by Darwin in his work on the evolution of species. The characteristic intense blue color of its feet comes from carotenoid pigments obtained through its diet, since these birds are unable to synthesize carotenoids and must get them through food.",
+                "pt": "O maravilhoso piqueiro-de-pés-azuis das Galápagos foi um dos animais meticulosamente estudados por Darwin em seus trabalhos sobre a evolução das espécies. A característica cor azul intensa de suas patas vem dos pigmentos carotenoides provenientes de sua dieta, já que essas aves são incapazes de sintetizar carotenoides e precisam assimilá-los através da alimentação.",
+                "es": "El maravilloso piquero de patas azules de las Galápagos fue uno de los animales meticulosamente estudiados por Darwin en sus trabajos sobre la evolución de las especies. El característico color azul intenso de sus patas procede de los pigmentos carotenoides que proceden de su dieta, ya que estas aves son incapaces de sintetizar los carotenoides y tienen que asimilarlos a través de la alimentación. "
+            },
+            "204_50.webp": {
+                "en": "The blue feet that give this variety of booby its name play an important role in mating, as males show off their lower limbs to females in a courtship dance. To feed, they can dive up to a meter into the sea.",
+                "pt": "As patas azuis que dão nome a esta variedade de atobá têm um papel importante no acasalamento, já que os machos exibem suas patas para as fêmeas em uma dança de cortejo. Para se alimentar, eles podem mergulhar até um metro no mar.",
+                "es": "Las patas azules que dan nombre a esta variedad de alcatraz tienen un importante papel en el apareamiento, ya que los machos exhiben sus extremidades inferiores a las hembras, en un baile de cortejo. Para alimentarse pueden sumergirse hasta un metro en el mar."
+            },
+            "204_08.webm": {
+                "en": "The blue-footed booby, which is not endemic, is an unforgettable sight, as their feet really are a bold, striking blue. They were named “boobies” after the Spanish word bobo (dunce) by early sailors, who were amazed that the birds would not fly away when men approached. The boobies have a somewhat comical courtship ritual: they “dance” toward one another, plodding about with blue feet working up and down, “skypoint” (pushing their wings up to the heavens), and give one another twigs as presents. ",
+                "pt": "O atobá-de-pés-azuis, que não é endêmico, é uma visão inesquecível, já que seus pés são realmente de um azul ousado e marcante. Eles foram chamados de “boobies” a partir da palavra espanhola bobo, pelos primeiros marinheiros, que ficavam impressionados por essas aves não voarem para longe quando os homens se aproximavam. Os atobás têm um ritual de corte meio cômico: eles “dançam” um em direção ao outro, andando pesadamente com os pés azuis subindo e descendo, fazem o “skypoint” (levantando as asas em direção ao céu) e se presenteiam mutuamente com gravetos.",
+                "es": "El piquero de patas azules, que no es endémico, es una visión inolvidable, ya que sus patas realmente son de un azul intenso y llamativo. Los primeros marineros los llamaron “boobies” a partir de la palabra española bobo, pues les asombraba que estas aves no salieran volando cuando los hombres se acercaban. Los piqueros tienen un ritual de cortejo un tanto cómico: se “bailan” el uno al otro, caminando pesadamente mientras mueven sus patas azules de arriba abajo, hacen el “skypoint” (levantando las alas hacia el cielo) y se regalan ramitas entre ellos."
+            },
+            "204_52.webp": {
+                "en": "Las Grietas, stunning inland saltwater canyons surrounded by high lava walls, are very popular with locals at weekends for bathing; on weekdays, the pools are quiet.",
+                "pt": "Las Grietas, cânions deslumbrantes de água salgada no interior, cercados por altas paredes de lava, são muito populares entre os moradores locais nos fins de semana para se banhar; durante a semana, as piscinas naturais ficam tranquilas.",
+                "es": "Las Grietas, unos impresionantes cañones de agua salada tierra adentro rodeados de altos muros de lava, son muy populares entre los lugareños los fines de semana para bañarse; entre semana, las pozas están tranquilas."
+            },
+            "204_53.webp": {
+                "en": "Snorkeling at Las Grietas, Santa Cruz Island, Galápagos.",
+                "pt": "Mergulho com snorkel em Las Grietas, Ilha Santa Cruz, Galápagos.",
+                "es": "Snorkel en Las Grietas, Isla Santa Cruz, Galápagos."
+            },
+            "204_54.webp": {
+                "en": "Snorkeling in Las Grietas, Santa Cruz Island, Galápagos.",
+                "pt": "Mergulho com snorkel em Las Grietas, Ilha Santa Cruz, Galápagos.",
+                "es": "Snorkel en Las Grietas, Isla Santa Cruz, Galápagos."
+            },
+            "204_55.webp": {
+                "en": "I've been snorkeling in some of the best spots in the world: Australia's Great Barrier Reef, Thailand, Indonesia, the Belize Barrier Reef and other spots in the Caribbean, Brazil, South Africa... But snorkeling in the Galápagos is on another level. An unforgettable day underwater at Daphne, Pinzón and Santa Cruz, Galápagos.",
+                "pt": "Já fiz mergulho com snorkel em alguns dos melhores lugares do mundo: a Grande Barreira de Corais da Austrália, Tailândia, Indonésia, a Barreira de Corais de Belize e outros pontos do Caribe, Brasil, África do Sul... Mas o snorkel em Galápagos está em outro nível. Dia inesquecível debaixo d'água em Daphne, Pinzón e Santa Cruz, Galápagos.",
+                "es": "He hecho snorkel en algunos de los mejores lugares del mundo: la Gran Barrera de Coral de Australia, Tailandia, Indonesia, la Barrera de Coral de Belice y otros puntos del Caribe, Brasil, Sudáfrica... Pero el snorkel en las Galápagos está a otro nivel. Día inolvidable bajo el agua en Daphne, Pinzón y Santa Cruz, Galápagos."
+            },
+            "204_11.webm": {
+                "en": "Schools of brightly colored tropical fish pass over the sea floor and around rocks and beautiful corals, making a spellbinding sight.",
+                "pt": "Cardumes de peixes tropicais de cores vibrantes passam pelo fundo do mar e ao redor de rochas e belos corais, formando uma cena hipnotizante.",
+                "es": "Bancos de peces tropicales de colores brillantes pasan sobre el fondo marino y alrededor de rocas y hermosos corales, creando una vista hipnotizante."
+            },
+            "204_13.webm": {
+                "en": "Topping the list of the most amazing underwater experiences is the sea lion. The young are incredibly cute and playful; they will swim around snorkelers and tease them, even staring into your goggles and pretending to charge you before turning away. The machos, or older males, do, however, stake out their territory very jealously. They can turn aggressive and have been known to bite swimmers, so a degree of caution should be used in their presence.",
+                "pt": "No topo da lista das experiências subaquáticas mais incríveis está o leão-marinho. Os filhotes são incrivelmente fofos e brincalhões; eles nadam ao redor dos mergulhadores com snorkel e os provocam, chegando até a encarar seus óculos de mergulho e fingir que vão atacar antes de se afastar. Os machos, ou os mais velhos, porém, defendem seu território com muito ciúme. Eles podem se tornar agressivos e já houve casos de mordidas em nadadores, então um certo grau de cautela deve ser usado na presença deles.",
+                "es": "Encabezando la lista de las experiencias submarinas más increíbles está el lobo marino. Las crías son increíblemente tiernas y juguetonas; nadan alrededor de los buceadores con snorkel y los provocan, incluso llegando a mirar fijamente tus gafas de buceo y fingiendo embestirte antes de alejarse. Los machos, o los de mayor edad, sin embargo, defienden su territorio con mucho celo. Pueden volverse agresivos y se sabe que han mordido a nadadores, así que se debe tener cierto grado de precaución en su presencia."
+            },
+            "204_14.webm": {
+                "en": "The Galápagos archipelago is almost entirely a national park, and no visitor is allowed to enter it without a qualified guide on an organized tour.  In the photo, enjoying the tour with my super nice partners in snorkeling.",
+                "pt": "O arquipélago de Galápagos é quase inteiramente um parque nacional, e nenhum visitante pode entrar nele sem um guia qualificado em um passeio organizado. Na foto, aproveitando o passeio com meus parceiros super legais no snorkeling.",
+                "es": "El archipiélago de Galápagos es casi en su totalidad un parque nacional, y ningún visitante puede ingresar sin un guía calificado en un tour organizado. En la foto, disfrutando del tour con mis compañeros súper simpáticos de snorkel."
+            },
+            "204_15.webm": {
+                "en": "Getting up close and personal with the creatures of the Galápagos Islands, where you can snorkel with sea lions, turtles, penguins, and even scary (but harmless) sharks.",
+                "pt": "Ficando frente a frente com as criaturas das Ilhas Galápagos, onde dá para mergulhar com snorkel ao lado de leões-marinhos, tartarugas, pinguins e até tubarões assustadores (mas inofensivos).",
+                "es": "Cara a cara con las criaturas de las Islas Galápagos, donde podés hacer snorkel con lobos marinos, tortugas, pingüinos e incluso tiburones aterradores (pero inofensivos)."
+            },
+            "204_16.webm": {
+                "en": "We saw a lot of sea urchins, sea cucumbers, starfish, anemones, molluscs, and sponges.",
+                "pt": "Vimos muitos ouriços-do-mar, pepinos-do-mar, estrelas-do-mar, anêmonas, moluscos e esponjas.",
+                "es": "Vimos muchos erizos de mar, pepinos de mar, estrellas de mar, anémonas, moluscos y esponjas."
+            },
+            "204_18.webm": {
+                "en": "Diving with white-tip reef sharks, hammerheads, and black-tip sharks, none of which are usually dangerous to humans, believe me.",
+                "pt": "Mergulhando com tubarões-de-pontas-brancas, tubarões-martelo e tubarões-de-pontas-pretas, nenhum deles geralmente perigoso para humanos, acredite em mim.",
+                "es": "Buceando con tiburones de puntas blancas, tiburones martillo y tiburones de puntas negras, ninguno de ellos suele ser peligroso para los humanos, créanme."
+            },
+            "204_56.webp": {
+                "en": "Santa Cruz (Indefatigable), San Cristóbal (Chatham), and Isabela (Albermarle) are the only islands with human settlements, with more than 26,000 people living on the islands permanently, 5,600 of them in Puerto Baquerizo Moreno, the archipelago’s provincial capital, and more than 11,000 in booming Puerto Ayora (photo). Residence permits, however, are restricted, and voluntary return to the mainland is encouraged by soft government loans.",
+                "pt": "Santa Cruz (Indefatigable), San Cristóbal (Chatham) e Isabela (Albermarle) são as únicas ilhas com assentamentos humanos, com mais de 26.000 pessoas vivendo permanentemente nas ilhas, 5.600 delas em Puerto Baquerizo Moreno, a capital provincial do arquipélago, e mais de 11.000 na próspera Puerto Ayora (foto). As licenças de residência, no entanto, são restritas, e o retorno voluntário ao continente é incentivado por meio de empréstimos facilitados pelo governo.",
+                "es": "Santa Cruz (Indefatigable), San Cristóbal (Chatham) e Isabela (Albermarle) son las únicas islas con asentamientos humanos, con más de 26,000 personas viviendo permanentemente en las islas, 5,600 de ellas en Puerto Baquerizo Moreno, la capital provincial del archipiélago, y más de 11,000 en la pujante Puerto Ayora (foto). Sin embargo, los permisos de residencia son restringidos, y el regreso voluntario al continente se fomenta mediante préstamos blandos del gobierno."
+            },
+            "204_57.webp": {
+                "en": "Puerto Ayora is a friendly, bustling little port, home to the islands’ best hotels, restaurants and bars – and the Charles Darwin Research Station, the engine of Galápagos study and conservation.",
+                "pt": "Puerto Ayora é um portozinho simpático e agitado, lar dos melhores hotéis, restaurantes e bares das ilhas – e também da Estação de Pesquisa Charles Darwin, o motor do estudo e da conservação das Galápagos.",
+                "es": "Puerto Ayora es un pequeño puerto amigable y bullicioso, hogar de los mejores hoteles, restaurantes y bares de las islas – y de la Estación Científica Charles Darwin, el motor del estudio y la conservación de Galápagos."
+            },
+            "204_58.webp": {
+                "en": "Home to more boats, tour brokers, hotels and restaurants than anywhere else in the islands, Puerto Ayora is also the best place for budget travellers to find last-minute places on cruises.",
+                "pt": "Lar de mais barcos, agências de turismo, hotéis e restaurantes do que qualquer outro lugar nas ilhas, Puerto Ayora também é o melhor lugar para viajantes com orçamento limitado encontrarem vagas de última hora em cruzeiros.",
+                "es": "Con más barcos, agencias de turismo, hoteles y restaurantes que cualquier otro lugar en las islas, Puerto Ayora también es el mejor sitio para que los viajeros con presupuesto limitado encuentren cupos de última hora en cruceros."
+            },
+            "204_59.webp": {
+                "en": "In the evenings, the restaurant lights cast a modest glow over the bay, and the bars fill with locals, tourists, and research scientists, a genial mix that ensures Puerto Ayora has the best nightlife in the Galápagos.",
+                "pt": "À noite, as luzes dos restaurantes lançam um brilho discreto sobre a baía, e os bares se enchem de moradores, turistas e cientistas pesquisadores, uma mistura simpática que garante a Puerto Ayora a melhor vida noturna de Galápagos.",
+                "es": "Por las noches, las luces de los restaurantes proyectan un resplandor discreto sobre la bahía, y los bares se llenan de locales, turistas e investigadores científicos, una mezcla simpática que asegura que Puerto Ayora tenga la mejor vida nocturna de Galápagos."
+            },
+            "204_60.webp": {
+                "en": "Puerto Ayora, laden with souvenir shops, travel agents, restaurants, and hotels, is a town whose current denizens enjoy a higher standard of living than any other similarly-sized town in Ecuador, giving it a distinct aura of well-appreciated privilege. ",
+                "pt": "Puerto Ayora, repleta de lojas de souvenirs, agências de viagem, restaurantes e hotéis, é uma cidade cujos moradores atuais desfrutam de um padrão de vida mais alto do que qualquer outra cidade de tamanho semelhante no Equador, o que lhe confere uma aura distinta de privilégio bem apreciado.",
+                "es": "Puerto Ayora, repleta de tiendas de souvenirs, agencias de viajes, restaurantes y hoteles, es un pueblo cuyos habitantes actuales disfrutan de un nivel de vida más alto que el de cualquier otro pueblo de tamaño similar en Ecuador, lo que le da un aire distintivo de privilegio bien apreciado."
+            },
+            "204_22.webm": {
+                "en": "Surprises in Puerto Ayora.",
+                "pt": "Surpresas em Puerto Ayora.",
+                "es": "Sorpresas en Puerto Ayora."
+            },
+            "204_23.webm": {
+                "en": "Sea lions putting on a show in downtown Puerto Ayora (they should charge a few dollars).",
+                "pt": "Leões-marinhos dando um show no centro de Puerto Ayora (eles deviam cobrar uns trocados).",
+                "es": "Los lobos marinos dando un show en el centro de Puerto Ayora (deberían cobrar unos dólares)."
+            },
+            "204_24.webm": {
+                "en": "Extra cute sea lions.",
+                "pt": "Leões-marinhos extra fofos.",
+                "es": "Lobos marinos súper tiernos."
+            },
+            "204_61.webp": {
+                "en": "Statue of Lonesome George in the center of Puerto Ayora.",
+                "pt": "Estátua do Solitário George no centro de Puerto Ayora.",
+                "es": "Estatua de Solitario George en el centro de Puerto Ayora."
+            },
+            "204_62.webp": {
+                "en": "Not to be outdone by the unique life above ground, the Galápagos Islands are one of the world’s premier diving and snorkeling areas.",
+                "pt": "Não ficando atrás da vida única que existe na superfície, as Ilhas Galápagos são uma das principais áreas de mergulho e snorkeling do mundo.",
+                "es": "Sin quedarse atrás de la vida única que hay en la superficie, las Islas Galápagos son una de las principales áreas de buceo y snorkel del mundo."
+            },
+            "204_25.webm": {
+                "en": "Behold the rays that glide majestically along the ocean floor.",
+                "pt": "Contemplem as raias que deslizam majestosamente pelo fundo do oceano.",
+                "es": "Contemplen las rayas que se deslizan majestuosamente por el fondo del océano."
+            },
+            "204_26.webm": {
+                "en": "None of the rays are dangerous except for the stingray – on some beaches, they lie in shallow water beneath a layer of sand, and can give quite a sting if trodden on.",
+                "pt": "Nenhuma das raias é perigosa, exceto a raia-pintada – em algumas praias, elas ficam na água rasa debaixo de uma camada de areia e podem dar uma bela ferroada se você pisar nelas.",
+                "es": "Ninguna de las rayas es peligrosa, excepto la raya venenosa – en algunas playas, se quedan en aguas poco profundas bajo una capa de arena, y pueden dar un buen aguijonazo si las pisas."
+            },
+            "204_31.webm": {
+                "en": "The majestic Pacific green sea turtle.",
+                "pt": "A majestosa tartaruga-verde do Pacífico.",
+                "es": "La majestuosa tortuga verde del Pacífico."
+            },
+            "204_32.webm": {
+                "en": "Every island in the Galápagos is unique. Many are virtual deserts. Others, more mountainous, are relatively lush. Thanks to the icy Humboldt Current, the islands are not as hot as you would expect, but the sun can still be punishing. You can spend months exploring everything there is to see here.",
+                "pt": "Cada ilha de Galápagos é única. Muitas são verdadeiros desertos. Outras, mais montanhosas, são relativamente exuberantes. Graças à gelada Corrente de Humboldt, as ilhas não são tão quentes quanto se imagina, mas o sol ainda pode ser impiedoso. Dá para passar meses explorando tudo o que há para ver aqui.",
+                "es": "Cada isla de Galápagos es única. Muchas son verdaderos desiertos. Otras, más montañosas, son relativamente exuberantes. Gracias a la helada Corriente de Humboldt, las islas no son tan calurosas como uno esperaría, pero el sol puede ser implacable. Se pueden pasar meses explorando todo lo que hay para ver aquí."
+            },
+            "204_64.webp": {
+                "en": "Three days of unrepeatable experiences, seared into my memory.",
+                "pt": "Três dias de experiências irrepetíveis, gravadas a fogo na minha memória.",
+                "es": "Tres días de experiencias irrepetibles grabadas a fuego en mi memoria."
+            },
+            "204_65.webp": {
+                "en": "Before the 1960s, a visit to the Galápagos involved a long and uncomfortable sea voyage on the old ship Cristóbal Carrier, which ran once a month from Guayaquil to the archipelago. Travel between the islands was often nearly impossible. Not surprisingly, most visitors were wealthy and could afford their own yachts and cruise the islands at leisure. All this changed when regularly scheduled air transportation was made available to the public, and passenger ships run by Ecuadorian tourist agencies started to make the journey.",
+                "pt": "Antes da década de 1960, uma visita às Galápagos envolvia uma longa e desconfortável viagem marítima no velho navio Cristóbal Carrier, que fazia a rota uma vez por mês de Guayaquil até o arquipélago. Viajar entre as ilhas era frequentemente quase impossível. Não é de surpreender que a maioria dos visitantes fosse rica e pudesse pagar por seus próprios iates, cruzando as ilhas com tranquilidade. Tudo isso mudou quando o transporte aéreo regular passou a estar disponível ao público, e navios de passageiros operados por agências turísticas equatorianas começaram a fazer essa viagem.",
+                "es": "Antes de la década de 1960, una visita a las Galápagos implicaba un viaje marítimo largo e incómodo en el viejo barco Cristóbal Carrier, que hacía la travesía una vez al mes desde Guayaquil hasta el archipiélago. Viajar entre las islas era a menudo casi imposible. No es de extrañar que la mayoría de los visitantes fueran personas adineradas que podían costear sus propios yates y recorrer las islas con tranquilidad. Todo esto cambió cuando el transporte aéreo regular estuvo disponible para el público, y los barcos de pasajeros operados por agencias turísticas ecuatorianas comenzaron a hacer ese recorrido."
+            },
+            "204_66.webp": {
+                "en": "Today, more than 200,000 visitors are estimated to come to the islands annually. Although tourism is tightly controlled (all visitors must pre-register), more must be done to preserve the islands. There are some 56 visitor sites and 62 marine sites where tourists are allowed outside of towns, and only in the company of trained guides. ",
+                "pt": "Hoje, estima-se que mais de 200.000 visitantes venham às ilhas anualmente. Embora o turismo seja rigorosamente controlado (todos os visitantes devem se pré-cadastrar), mais precisa ser feito para preservar as ilhas. Existem cerca de 56 locais de visitação e 62 locais marinhos onde os turistas são permitidos fora das cidades, e somente acompanhados por guias treinados.",
+                "es": "Hoy en día, se estima que más de 200.000 visitantes llegan a las islas anualmente. Aunque el turismo está estrictamente controlado (todos los visitantes deben preinscribirse), hace falta hacer más para preservar las islas. Hay unos 56 sitios de visita y 62 sitios marinos donde se permite a los turistas fuera de los pueblos, y solo en compañía de guías capacitados."
+            }
+        }
     }
 ]
