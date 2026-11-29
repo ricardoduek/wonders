@@ -199,6 +199,14 @@
         .slideshow-overlay:hover .slideshow-bottom { opacity: 1; pointer-events: auto; }
         .slideshow-overlay:fullscreen { width: 100vw; height: 100vh; }
         .slideshow-overlay:-webkit-full-screen { width: 100vw; height: 100vh; }
+        .vol-col { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+        .close-x-btn { background: none; border: 1px solid #444; color: var(--gold); width: 26px; height: 26px; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; transition: 0.2s; }
+        .close-x-btn:hover { background: var(--gold); border-color: var(--gold); color: #000; }
+        .nav-action-btn.gallery-fs-btn { flex: 0 0 auto; min-width: 0; width: 44px; padding: 8px 0; }
+        .explorer-gallery:fullscreen { background: #000; overflow-y: auto; }
+        .explorer-gallery:-webkit-full-screen { background: #000; overflow-y: auto; }
+        .explorer-gallery:fullscreen .gallery-nav-row, .explorer-gallery:fullscreen .collage-grid { max-width: none; }
+        .explorer-gallery:-webkit-full-screen .gallery-nav-row, .explorer-gallery:-webkit-full-screen .collage-grid { max-width: none; }
         .slideshow-wonder-name { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--gold); font-weight: 300; letter-spacing: 1px; }
         .slideshow-counter { font-size: 10px; letter-spacing: 3px; color: var(--grey); text-transform: uppercase; }
         .slideshow-controls { display: flex; align-items: center; gap: 12px; }
@@ -3017,9 +3025,12 @@
                     <button :class="['lang-btn-vertical', lang === 'pt' ? 'active' : '']" @click="lang = 'pt'">Português</button>
                     <button :class="['lang-btn-vertical', lang === 'es' ? 'active' : '']" @click="lang = 'es'">Español</button>
                 </div>
-                <div class="vol-section">
-                    <input type="range" class="vol-slider" min="0" max="1" step="0.01" v-model="volume" @input="updateVolume">
-                    <button class="mute-btn-small" @click="toggleMute">{{ isMuted ? 'UNMUTE' : 'MUTE' }}</button>
+                <div class="vol-col">
+                    <button class="close-x-btn" @click="closeWonder" title="Close">&#10005;</button>
+                    <div class="vol-section">
+                        <input type="range" class="vol-slider" min="0" max="1" step="0.01" v-model="volume" @input="updateVolume">
+                        <button class="mute-btn-small" @click="toggleMute">{{ isMuted ? 'UNMUTE' : 'MUTE' }}</button>
+                    </div>
                 </div>
             </div>
 
@@ -3047,7 +3058,7 @@
                     <i class="fa-solid fa-link" style="font-size: 0.8rem; margin-right: 8px;"></i> {{ shareStatus || content[lang].shareLink }}
                 </button>
 
-                <a v-if="selected.is_unesco === 'yes'" :href="selected.unesco_url" target="_blank" class="wiki-btn unesco-btn" style="flex: 0 0 auto; width: 30%;" title="UNESCO World Heritage">
+                <a v-if="selected.is_unesco === 'yes'" :href="unescoHref(selected)" target="_blank" class="wiki-btn unesco-btn" style="flex: 0 0 auto; width: 30%;" title="UNESCO World Heritage">
                     <i class="fa-solid fa-landmark" style="font-size: 0.8rem; margin-right: 8px;"></i> UNESCO
                 </a>
 
@@ -3081,6 +3092,7 @@
                 <button class="nav-action-btn" @click="navWonder(-1)">{{ content[lang].prev }}</button>
                 <button class="nav-action-btn" @click="closeWonder">{{ content[lang].close }}</button>
                 <button class="nav-action-btn" @click="navWonder(1)">{{ content[lang].next }}</button>
+                <button v-if="fullscreenSupported" class="nav-action-btn gallery-fs-btn" @click="toggleGalleryFullscreen" :title="galleryFs ? 'Exit full screen' : 'Full screen'"><i :class="galleryFs ? 'fa-solid fa-compress' : 'fa-solid fa-expand'"></i></button>
             </div>
 
             <div v-if="!expandedMedia" class="collage-grid">
@@ -3122,8 +3134,9 @@
                 <p v-if="getCaption(selected, expandedMedia)" class="photo-caption">{{ getCaption(selected, expandedMedia) }}</p>
                 <div class="photo-nav-row">
                     <button class="photo-nav-btn" @click="navPhoto(-1)"><i class="fa-solid fa-chevron-left"></i></button>
-                    <button class="nav-action-btn" @click="() => { if(isAudioVideo(expandedMedia)) fadeOutAndPlay(mediaBase + 'Music/' + selected.id + '.mp3'); expandedMedia = null; }">{{ content[lang].backToGallery }}</button>
+                    <button class="nav-action-btn" @click="expandedMedia = null">{{ content[lang].backToGallery }}</button>
                     <button class="nav-action-btn" @click="startSlideshow"><i class="fa-solid fa-play" style="font-size:0.7rem; margin-right:7px;"></i>{{ content[lang].slideshowBtn }}</button>
+                <button v-if="fullscreenSupported" class="nav-action-btn gallery-fs-btn" @click="toggleGalleryFullscreen" :title="galleryFs ? 'Exit full screen' : 'Full screen'"><i :class="galleryFs ? 'fa-solid fa-compress' : 'fa-solid fa-expand'"></i></button>
                     <button class="photo-nav-btn" @click="navPhoto(1)"><i class="fa-solid fa-chevron-right"></i></button>
                 </div>
             </div>
@@ -3182,7 +3195,7 @@ createApp({
             visitedWonders: JSON.parse(localStorage.getItem('wonders_visited') || '[]'),
             beenThereConfirm: false, showBackToTop: false,
             slideshowActive: false, slideshowIndex: 0, slideshowProgress: 0,
-            fullscreenSupported: false, isFullscreen: false,
+            fullscreenSupported: false, isFullscreen: false, galleryFs: false,
             showGames: false, currentGameInfo: null, gameActive: false, gameActiveInfo: null,
             // GeoGuesser-specific state
             geoMap: null, geoPlayerMarker: null, geoCorrectMarker: null, geoLine: null,
@@ -4657,7 +4670,7 @@ createApp({
         this.$nextTick(() => { if (this.$refs.sentinel) this._observer.observe(this.$refs.sentinel); });
 
         this.fullscreenSupported = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
-        this._onFsChange = () => { this.isFullscreen = !!(document.fullscreenElement || document.webkitFullscreenElement); };
+        this._onFsChange = () => { const fe = document.fullscreenElement || document.webkitFullscreenElement; this.isFullscreen = !!fe; this.galleryFs = !!(fe && fe.classList && fe.classList.contains('explorer-gallery')); };
         document.addEventListener('fullscreenchange', this._onFsChange);
         document.addEventListener('webkitfullscreenchange', this._onFsChange);
         this._onKey = (e) => {
@@ -7227,9 +7240,6 @@ createApp({
             if (vidsA.includes(next)) {
                 this.expandAudioVideo(next);
             } else {
-                if (vidsA.includes(this.expandedMedia)) {
-                    this.fadeOutAndPlay(`${this.mediaBase}Music/${this.selected.id}.mp3`);
-                }
                 this.expandedMedia = next;
             }
         },
@@ -7414,7 +7424,7 @@ createApp({
             this.slideshowIndex = (this.slideshowIndex + dir + this.slideshowAllMedia.length) % this.slideshowAllMedia.length;
         },
         stopSlideshow() {
-            if (document.fullscreenElement || document.webkitFullscreenElement) { try { (document.exitFullscreen || document.webkitExitFullscreen).call(document); } catch (e) {} }
+            { const fe = document.fullscreenElement || document.webkitFullscreenElement; if (fe && fe.classList && fe.classList.contains('slideshow-overlay')) { try { (document.exitFullscreen || document.webkitExitFullscreen).call(document); } catch (e) {} } }
             this.slideshowActive = false;
             this.slideshowPaused = false;
             this.slideshowProgress = 0;
@@ -7477,6 +7487,33 @@ createApp({
                 setTimeout(() => { this.shareStatus = null; }, 2000);
             });
         },
+        unescoHref(w) {
+            // English -> English UNESCO page; Spanish and Portuguese -> the Spanish page (UNESCO has no Portuguese yet)
+            const u = w.unesco_url || '';
+            if (this.lang === 'en' || w.unesco_es === 'no') return u;
+            return u.replace('/en/list/', '/es/list/');
+        },
+        // Bring the wonder's song back from the same second after a video with sound (no reload, no restart)
+        resumeBgMusic() {
+            const a = this.$refs.bgMusic;
+            if (!a || !this.selected) return;
+            const url = this.mediaBase + 'Music/' + this.selected.id + '.mp3';
+            clearInterval(this.fadeInterval);
+            if (!a.src || a.src !== url) { this.fadeOutAndPlay(url); return; }
+            const target = this.volume;
+            if (a.paused) a.volume = 0;
+            a.play().catch(() => {});
+            this.fadeInterval = setInterval(() => {
+                if (a.volume < target - 0.02) a.volume = Math.min(target, a.volume + 0.02);
+                else { a.volume = target; clearInterval(this.fadeInterval); }
+            }, 30);
+        },
+        toggleGalleryFullscreen() {
+            const el = document.querySelector('.explorer-gallery');
+            if (!el) return;
+            if (document.fullscreenElement || document.webkitFullscreenElement) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); }
+            else { const rq = el.requestFullscreen || el.webkitRequestFullscreen; if (rq) rq.call(el); }
+        },
         updateVolume() { this.$refs.bgMusic.volume = this.volume; },
         toggleMute() { this.isMuted = !this.isMuted; this.$refs.bgMusic.muted = this.isMuted; },
         fadeOutAndPlay(src) {
@@ -7499,7 +7536,9 @@ createApp({
         filteredWonders() { this.visibleCount = 40; },
         showRandomPhoto(val) { if (!val && !this.showRandomVideo) this._stopRandomBg(); },
         showRandomVideo(val) { if (!val && !this.showRandomPhoto) this._stopRandomBg(); },
-        expandedMedia(val) {
+        expandedMedia(val, old) {
+            // leaving a video with sound (close, ESC, arrows): bring the song back from where it paused
+            if (old && this.selected && this.isAudioVideo(old) && !(val && this.isAudioVideo(val))) this.resumeBgMusic();
             const url = new URL(window.location);
             if (val) {
                 url.searchParams.set('photo', val);
