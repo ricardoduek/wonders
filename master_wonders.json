@@ -16698,10 +16698,25 @@
                 "pt": "O bairro mais antigo de Bergen se estende ao longo da margem leste do porto de Vågen (bryggen significa ‘cais’) em filas longas, paralelas e muitas vezes inclinadas de construções com frontões. Cada uma tem fundações de pedra empilhada ou madeira e uma construção reconstruída em tábuas rústicas.",
                 "es": "El barrio más antiguo de Bergen se extiende a lo largo de la orilla este del puerto de Vågen (bryggen significa ‘muelle’) en hileras largas, paralelas y a menudo inclinadas de edificios con frontones. Cada uno tiene cimientos de piedra apilada o madera y una construcción reconstruida con tablones rústicos."
             },
+            "207_09.webp": {
+                "en": "Bergenhus Fortress",
+                "pt": "Fortaleza de Bergenhus",
+                "es": "Fortaleza de Bergenhus"
+            },
+            "207_10.webp": {
+                "en": "Bergen Cathedral",
+                "pt": "Catedral de Bergen",
+                "es": "Catedral de Bergen"
+            },
             "207_16.webp": {
                 "en": "The best place to get a feel for the city’s natural location is to take the funicular, Fløibanen, which climbs more than 300m in just 8 minutes from the centre to Fløyen, high above Bergen.",
                 "pt": "O melhor lugar para sentir a localização natural da cidade é pegando o funicular, Fløibanen, que sobe mais de 300m em apenas 8 minutos do centro até Fløyen, bem acima de Bergen.",
                 "es": "El mejor lugar para captar la ubicación natural de la ciudad es tomando el funicular, Fløibanen, que sube más de 300m en tan solo 8 minutos desde el centro hasta Fløyen, muy por encima de Bergen."
+            },
+            "207_17.webp": {
+                "en": "Kjøttbasaren",
+                "pt": "Kjøttbasaren",
+                "es": "Kjøttbasaren"
             },
             "207_22.webp": {
                 "en": "Bergen Harbour",
@@ -16743,6 +16758,16 @@
                 "pt": "No início do século XIV, havia cerca de 30 edifícios de madeira, cada um geralmente compartilhado por vários stuer (empresas comerciais). Eles se erguiam dois ou três andares acima do cais e combinavam espaços comerciais com moradias e armazéns. Cada edifício tinha um guindaste para carregar e descarregar os navios, além de um schøtstue (grande salão de reuniões) onde os funcionários se encontravam e faziam suas refeições.",
                 "es": "A principios del siglo XIV, había alrededor de 30 edificios de madera, cada uno generalmente compartido por varias stuer (empresas comerciales). Se elevaban dos o tres pisos por encima del muelle y combinaban locales comerciales con viviendas y almacenes. Cada edificio tenía una grúa para cargar y descargar los barcos, así como un schøtstue (gran sala de reuniones) donde los empleados se reunían y comían."
             },
+            "207_36.webp": {
+                "en": "Grieg Hall",
+                "pt": "Grieg Hall",
+                "es": "Grieg Hall"
+            },
+            "207_37.webp": {
+                "en": "Grieg Hall",
+                "pt": "Grieg Hall",
+                "es": "Grieg Hall"
+            },
             "207_39.webp": {
                 "en": "Lille Lungegårdsvannet",
                 "pt": "Lille Lungegårdsvannet",
@@ -16777,6 +16802,11 @@
                 "en": "In summer, guides from the Bryggen Museum conduct tours through the row of Hansa houses that line Bryggen. These homes and warehouses were all built after the great fire of 1702, which destroyed many buildings, and they are on the UNESCO World Heritage list. ",
                 "pt": "No verão, guias do Museu Bryggen conduzem passeios pela fileira de casas hanseáticas que margeiam Bryggen. Essas casas e armazéns foram todos construídos após o grande incêndio de 1702, que destruiu muitos prédios, e hoje fazem parte da lista de Patrimônio Mundial da UNESCO.",
                 "es": "En verano, los guías del Museo Bryggen conducen recorridos por la hilera de casas hanseáticas que bordean Bryggen. Estas casas y almacenes fueron construidos después del gran incendio de 1702, que destruyó muchos edificios, y hoy forman parte de la lista de Patrimonio Mundial de la UNESCO."
+            },
+            "207_52.webp": {
+                "en": "Bergen Railway Station",
+                "pt": "Estação Ferroviária de Bergen",
+                "es": "Estación de Ferrocarril de Bergen"
             }
         }
     }
