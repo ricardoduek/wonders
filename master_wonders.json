@@ -16531,5 +16531,253 @@
                 "es": "A menudo confundidos con los establos, éstos eran los dormitorios de los sirvientes del Harem."
             }
         }
+    },
+    {
+        "id": "207",
+        "name_en": "Bergen Old Town & Wharves",
+        "name_pt": "Cidade Velha & Cais de Bergen",
+        "name_es": "Casco Antiguo & Muelles de Bergen",
+        "city_en": "Bergen",
+        "city_pt": "Bergen",
+        "city_es": "Bergen",
+        "country_en": "Norway",
+        "country_pt": "Noruega",
+        "country_es": "Noruega",
+        "desc_en": "Surrounded by seven hills and seven fjords, Bergen is one of the most beautiful cities in the world, with its streets of whitewashed wooden houses climbing up steep hillsides from the bustling harbor of Vågen. During the early Middle Ages, it was an important seaport and member of the Hanseatic League, as well as the capital of Norway, a legacy that can still be glimpsed in the beautifully preserved wooden houses of Bryggen, today protected as a UNESCO World Heritage Site. Colorful houses everywhere, ferries gliding across the fjords, and a collection of excellent art museums offer a welcome diversion in case Bergen's notoriously changeable weather sets in. Several world-class museums, a lively cultural scene, and the bustling fishing harbor complement the sheer beauty of the city and its surroundings.",
+        "desc_pt": "Cercada por sete colinas e sete fiordes, Bergen é uma das cidades mais belas do mundo, com suas ruas de casinhas de madeira caiadas subindo por encostas íngremes a partir do movimentado porto de Vågen. Durante a Alta Idade Média, foi um importante porto marítimo e membro da Liga Hanseática, além de capital da Noruega, um legado que ainda pode ser vislumbrado nas casas de madeira lindamente preservadas de Bryggen, hoje protegidas como Patrimônio Mundial pela UNESCO. Casas coloridas por toda parte, balsas deslizando pelos fiordes e um conjunto de excelentes museus de arte oferecem um desvio bem-vindo caso o clima notoriamente instável de Bergen se manifeste. Vários museus de classe mundial, uma cena cultural ativa e o movimentado porto pesqueiro complementam a pura beleza da cidade e seus arredores.",
+        "desc_es": "Rodeada por siete colinas y siete fiordos, Bergen es una de las ciudades más hermosas del mundo, con sus calles de casitas de madera encaladas trepando por laderas empinadas desde el bullicioso puerto de Vågen. Durante la temprana Edad Media, fue un importante puerto marítimo y miembro de la Liga Hanseática, además de capital de Noruega, un legado que todavía puede vislumbrarse en las casas de madera bellamente conservadas de Bryggen, hoy protegidas como Patrimonio de la Humanidad por la UNESCO. Casas coloridas por doquier, transbordadores deslizándose por los fiordos, y un conjunto de excelentes museos de arte ofrecen un desvío bienvenido en caso de que se presente el clima notoriamente cambiante de Bergen. Varios museos de clase mundial, una escena cultural activa y el bullicioso puerto pesquero complementan la pura belleza de la ciudad y sus alrededores.",
+        "lat": 60.4,
+        "lng": 5.32,
+        "images": [
+            "207_01.webp",
+            "207_02.webp",
+            "207_03.webp",
+            "207_04.webp",
+            "207_05.webp",
+            "207_06.webp",
+            "207_07.webp",
+            "207_08.webp",
+            "207_09.webp",
+            "207_10.webp",
+            "207_11.webp",
+            "207_12.webp",
+            "207_13.webp",
+            "207_14.webp",
+            "207_15.webp",
+            "207_16.webp",
+            "207_17.webp",
+            "207_18.webp",
+            "207_19.webp",
+            "207_20.webp",
+            "207_21.webp",
+            "207_22.webp",
+            "207_23.webp",
+            "207_24.webp",
+            "207_25.webp",
+            "207_26.webp",
+            "207_27.webp",
+            "207_28.webp",
+            "207_29.webp",
+            "207_30.webp",
+            "207_31.webp",
+            "207_32.webp",
+            "207_33.webp",
+            "207_34.webp",
+            "207_35.webp",
+            "207_36.webp",
+            "207_37.webp",
+            "207_38.webp",
+            "207_39.webp",
+            "207_40.webp",
+            "207_41.webp",
+            "207_42.webp",
+            "207_43.webp",
+            "207_44.webp",
+            "207_45.webp",
+            "207_46.webp",
+            "207_47.webp",
+            "207_48.webp",
+            "207_49.webp",
+            "207_50.webp",
+            "207_51.webp",
+            "207_52.webp"
+        ],
+        "videos": [],
+        "media_order": [
+            "207_01.webp",
+            "207_02.webp",
+            "207_03.webp",
+            "207_04.webp",
+            "207_05.webp",
+            "207_06.webp",
+            "207_07.webp",
+            "207_08.webp",
+            "207_09.webp",
+            "207_10.webp",
+            "207_11.webp",
+            "207_12.webp",
+            "207_13.webp",
+            "207_14.webp",
+            "207_15.webp",
+            "207_16.webp",
+            "207_17.webp",
+            "207_18.webp",
+            "207_19.webp",
+            "207_20.webp",
+            "207_21.webp",
+            "207_22.webp",
+            "207_23.webp",
+            "207_24.webp",
+            "207_25.webp",
+            "207_26.webp",
+            "207_27.webp",
+            "207_28.webp",
+            "207_29.webp",
+            "207_30.webp",
+            "207_31.webp",
+            "207_32.webp",
+            "207_33.webp",
+            "207_34.webp",
+            "207_35.webp",
+            "207_36.webp",
+            "207_37.webp",
+            "207_38.webp",
+            "207_39.webp",
+            "207_40.webp",
+            "207_41.webp",
+            "207_42.webp",
+            "207_43.webp",
+            "207_44.webp",
+            "207_45.webp",
+            "207_46.webp",
+            "207_47.webp",
+            "207_48.webp",
+            "207_49.webp",
+            "207_50.webp",
+            "207_51.webp",
+            "207_52.webp"
+        ],
+        "song_name": "Velvet — a-ha",
+        "region": "Europe",
+        "visited_en": "July 2024",
+        "visited_es": "Julio 2024",
+        "visited_pt": "Julho 2024",
+        "wiki_en": "https://en.wikipedia.org/wiki/Bryggen",
+        "wiki_pt": "https://pt.wikipedia.org/wiki/Bryggen",
+        "wiki_es": "https://es.wikipedia.org/wiki/Bryggen",
+        "is_unesco": "yes",
+        "unesco_url": "https://whc.unesco.org/en/list/59",
+        "captions": {
+            "207_01.webp": {
+                "en": "There’s always a sense of symmetry and order about a city built on hills. If it also stands on a peninsula and has a harbour at its heart, it is bound to be beautiful.",
+                "pt": "Há sempre uma sensação de simetria e ordem em uma cidade construída sobre colinas. Se ela também fica numa península e tem um porto no coração, é certo que será linda.",
+                "es": "Siempre hay una sensación de simetría y orden en una ciudad construida sobre colinas. Si además se levanta en una península y tiene un puerto en su corazón, está destinada a ser hermosa."
+            },
+            "207_04.webp": {
+                "en": "The alleyways of Bryggen have become a haven for artists and craftspeople, and there are bijou shops and boutiques at every turn. The atmosphere of an intimate waterfront community remains intact, and losing yourself in Bryggen is one of Bergen’s pleasures.",
+                "pt": "Os becos de Bryggen se tornaram um refúgio para artistas e artesãos, e há lojinhas charmosas e butiques a cada esquina. A atmosfera de uma comunidade litorânea íntima permanece intacta, e me perder em Bryggen é um dos prazeres de Bergen.",
+                "es": "Los callejones de Bryggen se han convertido en un refugio para artistas y artesanos, y hay tiendas pequeñas y boutiques encantadoras en cada esquina. La atmósfera de una comunidad costera íntima permanece intacta, y perderme en Bryggen es uno de los placeres de Bergen."
+            },
+            "207_05.webp": {
+                "en": "The alleyways of Bryggen",
+                "pt": "As vielas de Bryggen",
+                "es": "Los callejones de Bryggen"
+            },
+            "207_06.webp": {
+                "en": "The alleyways of Bryggen",
+                "pt": "As vielas de Bryggen",
+                "es": "Los callejones de Bryggen"
+            },
+            "207_07.webp": {
+                "en": "The alleyways of Bryggen.",
+                "pt": "As vielas de Bryggen.",
+                "es": "Los callejones de Bryggen."
+            },
+            "207_08.webp": {
+                "en": "Bergen’s oldest quarter runs along the eastern shore of Vågen Harbour (bryggen translates as ‘wharf’) in long, parallel, and often leaning rows of gabled buildings. Each has stacked-stone or wooden foundations and reconstructed rough-plank construction. ",
+                "pt": "O bairro mais antigo de Bergen se estende ao longo da margem leste do porto de Vågen (bryggen significa ‘cais’) em filas longas, paralelas e muitas vezes inclinadas de construções com frontões. Cada uma tem fundações de pedra empilhada ou madeira e uma construção reconstruída em tábuas rústicas.",
+                "es": "El barrio más antiguo de Bergen se extiende a lo largo de la orilla este del puerto de Vågen (bryggen significa ‘muelle’) en hileras largas, paralelas y a menudo inclinadas de edificios con frontones. Cada uno tiene cimientos de piedra apilada o madera y una construcción reconstruida con tablones rústicos."
+            },
+            "207_16.webp": {
+                "en": "The best place to get a feel for the city’s natural location is to take the funicular, Fløibanen, which climbs more than 300m in just 8 minutes from the centre to Fløyen, high above Bergen.",
+                "pt": "O melhor lugar para sentir a localização natural da cidade é pegando o funicular, Fløibanen, que sobe mais de 300m em apenas 8 minutos do centro até Fløyen, bem acima de Bergen.",
+                "es": "El mejor lugar para captar la ubicación natural de la ciudad es tomando el funicular, Fløibanen, que sube más de 300m en tan solo 8 minutos desde el centro hasta Fløyen, muy por encima de Bergen."
+            },
+            "207_22.webp": {
+                "en": "Bergen Harbour",
+                "pt": "Porto de Bergen",
+                "es": "Puerto de Bergen"
+            },
+            "207_23.webp": {
+                "en": "Bergen Harbour",
+                "pt": "Porto de Bergen",
+                "es": "Puerto de Bergen"
+            },
+            "207_24.webp": {
+                "en": "Bergen Harbour",
+                "pt": "Porto de Bergen",
+                "es": "Puerto de Bergen"
+            },
+            "207_25.webp": {
+                "en": "Bergen Harbour and a beautiful dog.",
+                "pt": "O Porto de Bergen e um cachorro lindo.",
+                "es": "El puerto de Bergen y un perro hermoso."
+            },
+            "207_26.webp": {
+                "en": "Bergen Harbour",
+                "pt": "Porto de Bergen",
+                "es": "Puerto de Bergen"
+            },
+            "207_27.webp": {
+                "en": "Fire has destroyed Bryggen at least seven times (notably in 1702 and again in 1955, when one-third of Bryggen was destroyed). The tilt of the structures was caused in 1944, when a Dutch munitions ship exploded in the harbour, blowing off the roofs and shifting the pilings. ",
+                "pt": "O fogo destruiu Bryggen pelo menos sete vezes (notadamente em 1702 e novamente em 1955, quando um terço de Bryggen foi destruído). A inclinação das estruturas foi causada em 1944, quando um navio holandês carregado de munições explodiu no porto, arrancando os telhados e deslocando as estacas.",
+                "es": "El fuego ha destruido Bryggen al menos siete veces (notablemente en 1702 y de nuevo en 1955, cuando un tercio de Bryggen fue destruido). La inclinación de las estructuras fue causada en 1944, cuando un barco holandés cargado de municiones explotó en el puerto, volando los techos y desplazando los pilotes."
+            },
+            "207_28.webp": {
+                "en": "The current 58 buildings (25% of the original, although some claim there are now 61) cover 13,000 m² and date from after the 1702 fire, although the charming building pattern is from the 12th century.",
+                "pt": "Os atuais 58 prédios (25% do original, embora alguns afirmem que agora são 61) cobrem 13.000 m² e datam de depois do incêndio de 1702, embora o charmoso traçado urbano seja do século XII.",
+                "es": "Los actuales 58 edificios (25% del original, aunque algunos afirman que ahora son 61) cubren 13.000 m² y datan de después del incendio de 1702, aunque el encantador trazado urbano es del siglo XII."
+            },
+            "207_29.webp": {
+                "en": "In the early 14th century, there were about 30 wooden buildings, each usually shared by several stuer (trading firms). They rose two or three stories above the wharf and combined business premises with living quarters and warehouses. Each building had a crane for loading and unloading ships, as well as a schøtstue (large assembly room) where employees met and ate.",
+                "pt": "No início do século XIV, havia cerca de 30 edifícios de madeira, cada um geralmente compartilhado por vários stuer (empresas comerciais). Eles se erguiam dois ou três andares acima do cais e combinavam espaços comerciais com moradias e armazéns. Cada edifício tinha um guindaste para carregar e descarregar os navios, além de um schøtstue (grande salão de reuniões) onde os funcionários se encontravam e faziam suas refeições.",
+                "es": "A principios del siglo XIV, había alrededor de 30 edificios de madera, cada uno generalmente compartido por varias stuer (empresas comerciales). Se elevaban dos o tres pisos por encima del muelle y combinaban locales comerciales con viviendas y almacenes. Cada edificio tenía una grúa para cargar y descargar los barcos, así como un schøtstue (gran sala de reuniones) donde los empleados se reunían y comían."
+            },
+            "207_39.webp": {
+                "en": "Lille Lungegårdsvannet",
+                "pt": "Lille Lungegårdsvannet",
+                "es": "Lille Lungegårdsvannet"
+            },
+            "207_40.webp": {
+                "en": "The octagonal natural lake Lille Lungegårdsvannet is in a city-centre park. There is a large decorative fountain located in the central part of the lake.",
+                "pt": "O lago natural octogonal Lille Lungegårdsvannet fica em um parque no centro da cidade. Há uma grande fonte decorativa localizada na parte central do lago.",
+                "es": "El lago natural octogonal Lille Lungegårdsvannet está en un parque en el centro de la ciudad. Hay una gran fuente decorativa ubicada en la parte central del lago."
+            },
+            "207_42.webp": {
+                "en": "The Kode museums, Bergen’s cultural hub.",
+                "pt": "Os museus Kode, o centro cultural de Bergen.",
+                "es": "Los museos Kode, el centro cultural de Bergen."
+            },
+            "207_43.webp": {
+                "en": "The Kode museums, Bergen’s cultural hub",
+                "pt": "Os museus Kode, o centro cultural de Bergen",
+                "es": "Los museos Kode, el centro cultural de Bergen"
+            },
+            "207_44.webp": {
+                "en": "The Kode museums, Bergen’s cultural hub",
+                "pt": "Os museus Kode, o centro cultural de Bergen",
+                "es": "Los museos Kode, el centro cultural de Bergen"
+            },
+            "207_46.webp": {
+                "en": "Early each weekday morning, Torget is the site of Bergen’s fish, fruit, and flower market. This busy scene is the heart of Bergen, where people linger to watch the transactions or peer into the boats tied up at the quay after a night’s fishing. Customers engage the fishermen in serious conversation about the day’s catch, watched by an interested circle, and the stalls sell gravlaks (cured salmon), lobster and klippfisk (dried cod).",
+                "pt": "Todo início de manhã, nos dias úteis, Torget é o palco do mercado de peixe, frutas e flores de Bergen. Essa cena agitada é o coração de Bergen, onde as pessoas se demoram para assistir às negociações ou espiar os barcos atracados no cais depois de uma noite de pesca. Os clientes puxam conversa séria com os pescadores sobre a pesca do dia, observados por um círculo interessado, e as barracas vendem gravlaks (salmão curado), lagosta e klippfisk (bacalhau seco).",
+                "es": "Cada mañana temprano, entre semana, Torget es el escenario del mercado de pescado, frutas y flores de Bergen. Esta escena animada es el corazón de Bergen, donde la gente se detiene a observar las transacciones o a espiar los botes amarrados en el muelle tras una noche de pesca. Los clientes entablan conversaciones serias con los pescadores sobre la pesca del día, observados por un círculo interesado, y los puestos venden gravlaks (salmón curado), langosta y klippfisk (bacalao seco)."
+            },
+            "207_47.webp": {
+                "en": "In summer, guides from the Bryggen Museum conduct tours through the row of Hansa houses that line Bryggen. These homes and warehouses were all built after the great fire of 1702, which destroyed many buildings, and they are on the UNESCO World Heritage list. ",
+                "pt": "No verão, guias do Museu Bryggen conduzem passeios pela fileira de casas hanseáticas que margeiam Bryggen. Essas casas e armazéns foram todos construídos após o grande incêndio de 1702, que destruiu muitos prédios, e hoje fazem parte da lista de Patrimônio Mundial da UNESCO.",
+                "es": "En verano, los guías del Museo Bryggen conducen recorridos por la hilera de casas hanseáticas que bordean Bryggen. Estas casas y almacenes fueron construidos después del gran incendio de 1702, que destruyó muchos edificios, y hoy forman parte de la lista de Patrimonio Mundial de la UNESCO."
+            }
+        }
     }
 ]
