@@ -16809,5 +16809,424 @@
                 "es": "Estación de Ferrocarril de Bergen"
             }
         }
+    },
+    {
+        "id": "208",
+        "name_en": "Chefchaouen",
+        "name_pt": "Chefchaouen",
+        "name_es": "Chefchauen",
+        "city_en": "",
+        "city_pt": "",
+        "city_es": "",
+        "country_en": "Morocco",
+        "country_pt": "Marrocos",
+        "country_es": "Marruecos",
+        "desc_en": "Built on a hillside high in the Rif mountains, the incredibly beautiful Chefchaouen, nicknamed the Blue City, is a world apart from its Spanish-style neighbors, with a slower pace of life that somehow seems to be in tune with the fertile valleys, the abundant natural springs, the wildflowers, and the low clouds that float over the surrounding mountains. From the Rifians dressed in earth-toned wool djellabas (long hooded tunics) and sweaters (ideal for the Rif's cold, damp winters) to the characteristic blue-painted houses lining its narrow streets, Chefchaouen has maintained its unique identity over the years. The photogenic medina has been walled since its earliest days and remains off-limits to cars.\nNot even the countless souvenir shops manage to dim the charm of this delightful town. Chaouen, as those of us who admire it and the locals call it, is an ideal place to stroll slowly through the super picturesque medina, climb up to the mountains that rise above the valley, and enjoy a Moroccan meal in one of its open squares. No other place in Morocco has this bohemian charm and bygone-world feel, which makes it one of the great favorites of my sister Claudia, my mom Lucía, and me.",
+        "desc_pt": "Construída numa encosta no alto das montanhas do Rif, a incrivelmente bela Chefchaouen, apelidada de Cidade Azul, é um mundo à parte de seus vizinhos de estilo espanhol, com um ritmo de vida mais lento que parece estar de alguma forma em sintonia com os vales férteis, as abundantes nascentes naturais, as flores silvestres e as nuvens baixas que flutuam sobre as montanhas ao redor. Dos rifenhos vestidos com djellabas de lã em tons terrosos (longas túnicas com capuz) e suéteres (ideais para os invernos frios e úmidos do Rif) às características casas pintadas de azul que margeiam suas ruas estreitas, Chefchaouen manteve sua identidade única ao longo dos anos. A fotogênica medina está murada desde seus primeiros dias e continua proibida para carros.\nNem mesmo as inúmeras lojas de souvenirs conseguem ofuscar o encanto desta deliciosa cidadezinha. Chaouen, como a chamamos quem a admira e os moradores locais, é um lugar ideal para passear lentamente pela medina super pitoresca, subir até as montanhas que se erguem sobre o vale e desfrutar de uma refeição marroquina em uma de suas praças abertas. Nenhum outro lugar em Marrocos tem esse encanto boêmio e de um mundo passado, o que o torna um dos grandes favoritos da minha irmã Claudia, da minha mãe Lucía e meu.",
+        "desc_es": "Construida en una ladera en lo alto de las montañas del Rif, la increíblemente hermosa Chefchaouen, apodada la Ciudad Azul, es un mundo aparte de sus vecinos de estilo español, con un ritmo de vida más lento que parece estar de alguna manera en sintonía con los valles fértiles, los abundantes manantiales naturales, las flores silvestres y las nubes bajas que flotan sobre las montañas circundantes. Desde los rifeños vestidos con yilabas de lana en tonos tierra (largas túnicas con capucha) y suéteres (ideales para los fríos y húmedos inviernos del Rif) hasta las características casas pintadas de azul que bordean sus calles estrechas, Chefchaouen ha mantenido su identidad única a lo largo de los años. La fotogénica medina ha estado amurallada desde sus primeros días y sigue estando prohibida para los autos.\nNi siquiera las innumerables tiendas de souvenirs logran opacar el encanto de este delicioso pueblo. Chaouen, como la llamamos quienes la admiramos y los lugareños, es un lugar ideal para pasear lentamente por la súper pintoresca medina, subir hasta las montañas que se alzan sobre el valle y disfrutar de una comida marroquí en una de sus plazas abiertas. Ningún otro lugar en Marruecos tiene este encanto bohemio y un mundo pasado, lo que lo convierte en uno de los grandes favoritos de mi hermana Claudia, de mi mamá Lucía y de mí.",
+        "lat": 35.17,
+        "lng": -5.27,
+        "images": [
+            "208_01.webp",
+            "208_02.webp",
+            "208_03.webp",
+            "208_04.webp",
+            "208_05.webp",
+            "208_06.webp",
+            "208_07.webp",
+            "208_08.webp",
+            "208_09.webp",
+            "208_10.webp",
+            "208_11.webp",
+            "208_12.webp",
+            "208_13.webp",
+            "208_14.webp",
+            "208_15.webp",
+            "208_16.webp",
+            "208_17.webp",
+            "208_18.webp",
+            "208_19.webp",
+            "208_20.webp",
+            "208_21.webp",
+            "208_22.webp",
+            "208_23.webp",
+            "208_24.webp",
+            "208_25.webp",
+            "208_26.webp",
+            "208_27.webp",
+            "208_28.webp",
+            "208_29.webp",
+            "208_30.webp",
+            "208_31.webp",
+            "208_32.webp",
+            "208_33.webp",
+            "208_34.webp",
+            "208_35.webp",
+            "208_36.webp",
+            "208_37.webp",
+            "208_38.webp",
+            "208_39.webp",
+            "208_40.webp",
+            "208_41.webp",
+            "208_42.webp",
+            "208_43.webp",
+            "208_44.webp",
+            "208_45.webp",
+            "208_46.webp",
+            "208_47.webp",
+            "208_48.webp",
+            "208_49.webp",
+            "208_50.webp",
+            "208_51.webp",
+            "208_52.webp",
+            "208_53.webp",
+            "208_54.webp",
+            "208_55.webp",
+            "208_56.webp",
+            "208_57.webp",
+            "208_58.webp",
+            "208_59.webp",
+            "208_60.webp",
+            "208_61.webp",
+            "208_62.webp",
+            "208_63.webp",
+            "208_64.webp",
+            "208_65.webp",
+            "208_66.webp",
+            "208_67.webp"
+        ],
+        "videos": [
+            "208_01.webm",
+            "208_02.webm",
+            "208_04.webm"
+        ],
+        "videos_audio": [
+            "208_03.webm"
+        ],
+        "media_order": [
+            "208_01.webp",
+            "208_02.webp",
+            "208_03.webp",
+            "208_04.webp",
+            "208_05.webp",
+            "208_06.webp",
+            "208_07.webp",
+            "208_08.webp",
+            "208_09.webp",
+            "208_10.webp",
+            "208_01.webm",
+            "208_11.webp",
+            "208_12.webp",
+            "208_13.webp",
+            "208_14.webp",
+            "208_15.webp",
+            "208_16.webp",
+            "208_17.webp",
+            "208_18.webp",
+            "208_19.webp",
+            "208_20.webp",
+            "208_21.webp",
+            "208_22.webp",
+            "208_23.webp",
+            "208_24.webp",
+            "208_25.webp",
+            "208_26.webp",
+            "208_27.webp",
+            "208_28.webp",
+            "208_29.webp",
+            "208_30.webp",
+            "208_31.webp",
+            "208_32.webp",
+            "208_33.webp",
+            "208_34.webp",
+            "208_35.webp",
+            "208_36.webp",
+            "208_37.webp",
+            "208_38.webp",
+            "208_39.webp",
+            "208_40.webp",
+            "208_41.webp",
+            "208_02.webm",
+            "208_42.webp",
+            "208_43.webp",
+            "208_44.webp",
+            "208_45.webp",
+            "208_46.webp",
+            "208_47.webp",
+            "208_48.webp",
+            "208_49.webp",
+            "208_50.webp",
+            "208_51.webp",
+            "208_52.webp",
+            "208_53.webp",
+            "208_54.webp",
+            "208_55.webp",
+            "208_56.webp",
+            "208_57.webp",
+            "208_03.webm",
+            "208_04.webm",
+            "208_58.webp",
+            "208_59.webp",
+            "208_60.webp",
+            "208_61.webp",
+            "208_62.webp",
+            "208_63.webp",
+            "208_64.webp",
+            "208_65.webp",
+            "208_66.webp",
+            "208_67.webp"
+        ],
+        "song_name": "Manic Star (feat. Marie Claire D'Ubaldo) — Conjure One",
+        "region": "Africa",
+        "visited_en": "December 2025",
+        "visited_es": "Diciembre 2025",
+        "visited_pt": "Dezembro 2025",
+        "wiki_en": "https://en.wikipedia.org/wiki/Chefchaouen",
+        "wiki_pt": "https://pt.wikipedia.org/wiki/Chefchaouen",
+        "wiki_es": "https://es.wikipedia.org/wiki/Chefchaouen",
+        "is_unesco": "no",
+        "unesco_url": "",
+        "captions": {
+            "208_01.webp": {
+                "en": "Chefchaouen boasts the most picturesque medina in Morocco, and arguably in the world. It’s a delight to explore, with almost every building along its tangle of highly decorated alleyways painted in a dazzling blue hue. Photo opportunities abound at every turn, and you may have to buy a new memory card for your camera.",
+                "pt": "Chefchaouen tem a medina mais pitoresca de Marrocos, e sem dúvida uma das mais bonitas do mundo. É um prazer explorá-la, com quase todos os prédios ao longo de seu emaranhado de vielas super decoradas pintados num azul deslumbrante. As oportunidades de fotos são infinitas a cada esquina, e talvez você precise comprar um cartão de memória novo para sua câmera.",
+                "es": "Chefchaouen tiene la medina más pintoresca de Marruecos, y posiblemente del mundo entero. Es un placer explorarla, con casi todos los edificios a lo largo de su enredo de callejones súper decorados pintados en un azul deslumbrante. Las oportunidades para sacar fotos abundan en cada esquina, y es posible que tengas que comprar una tarjeta de memoria nueva para tu cámara."
+            },
+            "208_02.webp": {
+                "en": "There is no single confirmed reason for the blue walls of Chefchaouen, but the most widely cited explanation links the color to Sephardic Jewish refugees who settled in the city in the 15th and 20th centuries. In Jewish tradition, blue symbolizes the sky and heaven, serving as a daily reminder of divinity and God.",
+                "pt": "Não existe uma única razão confirmada para as paredes azuis de Chefchaouen, mas a explicação mais citada relaciona a cor aos refugiados judeus sefarditas que se estabeleceram na cidade nos séculos XV e XX. Na tradição judaica, o azul simboliza o céu e o paraíso, servindo como um lembrete diário da divindade e de Deus.",
+                "es": "No existe una única razón confirmada para las paredes azules de Chefchaouen, pero la explicación más citada relaciona el color con los refugiados judíos sefardíes que se establecieron en la ciudad en los siglos XV y XX. En la tradición judía, el azul simboliza el cielo y el paraíso, sirviendo como un recordatorio diario de la divinidad y de Dios."
+            },
+            "208_03.webp": {
+                "en": "In Chefchaouen, you’ll be surrounded by picturesque doorways, loads of local cats wandering the walkways, and hundreds of vendors. Even when it’s filled with fellow tourists, it’s worth a wander. ",
+                "pt": "Em Chefchaouen, você vai se ver cercado por portas pitorescas, muitos gatos locais perambulando pelas vielas e centenas de vendedores. Mesmo quando está lotado de turistas, vale muito a pena dar uma voltinha por lá.",
+                "es": "En Chefchaouen, te vas a ver rodeado de puertas pintorescas, un montón de gatos locales paseando por los callejones y cientos de vendedores. Incluso cuando está lleno de turistas, vale la pena darse una vueltita."
+            },
+            "208_04.webp": {
+                "en": "A street running between the kasbah and the Grand Mosque leads to the Souïka district, the oldest in town with the finest houses. The name souïka, meaning “little market”, comes from the district’s kissaria, where there are many shops along its narrow streets.",
+                "pt": "Uma rua que passa entre a kasbah e a Grande Mesquita leva ao bairro de Souïka, o mais antigo da cidade e com as casas mais belas. O nome souïka, que significa \"pequeno mercado\", vem da kissaria do bairro, onde há muitas lojas ao longo de suas ruas estreitas.",
+                "es": "Una calle que pasa entre la kasbah y la Gran Mezquita lleva al barrio de Souïka, el más antiguo de la ciudad y con las casas más bellas. El nombre souïka, que significa \"pequeño mercado\", viene de la kissaria del barrio, donde hay muchas tiendas a lo largo de sus calles estrechas."
+            },
+            "208_05.webp": {
+                "en": "No matter what you end up doing, you’ll be treated to beautiful scenery all along the way. It’s impossible not to stop and take a photo or 20 when you’re strolling along the city’s streets. Getting a little lost among the saturated blue alleys is a sure-fire way to immerse yourself in this magical environment.",
+                "pt": "Não importa o que você acabe fazendo, você vai se deparar com paisagens lindas o caminho todo. É impossível não parar para tirar uma foto ou 20 quando você está caminhando pelas ruas da cidade. Se perder um pouco pelos becos azuis saturados é uma forma certeira de mergulhar nesse ambiente mágico.",
+                "es": "No importa lo que termines haciendo, vas a disfrutar de paisajes hermosos durante todo el camino. Es imposible no detenerse a tomar una foto, o 20, mientras caminas por las calles de la ciudad. Perderte un poco entre los callejones de azul saturado es una forma segura de sumergirte en este ambiente mágico."
+            },
+            "208_06.webp": {
+                "en": "Indigo walls. Azure staircases. Heavy cerulean doors set into cobalt archways. After a while, moving through the shifting blues of the medina in Chefchaouen can feel more like swimming in the sea than walking through a mountain town. ",
+                "pt": "Paredes índigo. Escadarias azul-celeste. Portas pesadas cerúleas emolduradas por arcos cobalto. Depois de um tempo, atravessar os tons de azul que mudam pela medina de Chefchaouen parece mais nadar no mar do que caminhar por uma cidade de montanha.",
+                "es": "Paredes índigo. Escaleras color azul cielo. Puertas pesadas de un azul cerúleo enmarcadas en arcos cobalto. Después de un rato, moverse entre los tonos cambiantes de azul de la medina de Chefchaouen se siente más como nadar en el mar que como caminar por un pueblo de montaña."
+            },
+            "208_07.webp": {
+                "en": "Founded in 1471 by Moulay Ali ben Rachid as a mountain base camp for launching attacks against the Portuguese at Ceuta, Chefchaouen was historically off-limits to Christians until the arrival of Spanish troops in 1920. Before then, it had allegedly only been visited by three Europeans.",
+                "pt": "Fundada em 1471 por Moulay Ali ben Rachid como uma base militar nas montanhas para lançar ataques contra os portugueses em Ceuta, Chefchaouen era historicamente proibida para cristãos até a chegada das tropas espanholas em 1920. Antes disso, supostamente havia sido visitada por apenas três europeus.",
+                "es": "Fundada en 1471 por Moulay Ali ben Rachid como un campamento base en las montañas para lanzar ataques contra los portugueses en Ceuta, Chefchaouen estuvo históricamente prohibida para los cristianos hasta la llegada de las tropas españolas en 1920. Antes de eso, supuestamente solo había sido visitada por tres europeos."
+            },
+            "208_08.webp": {
+                "en": "Remote Chefchaouen’s isolationism increased with the arrival of Muslims expelled from Spain at the end of the 15th century and again at the start of the 17th. Jews expelled from Spain with the Muslims chose various shades of blue for the facades of their houses, while the Muslim houses remained green or mauve. When the Spanish arrived, they were stunned to find Chefchaouen’s Sephardic Jews speaking and writing a medieval Spanish dialect that had been extinct in Spain for four centuries.",
+                "pt": "O isolamento da remota Chefchaouen aumentou com a chegada de muçulmanos expulsos da Espanha no final do século XV e novamente no início do século XVII. Os judeus expulsos da Espanha junto com os muçulmanos escolheram vários tons de azul para as fachadas de suas casas, enquanto as casas muçulmanas permaneceram verdes ou malva. Quando os espanhóis chegaram, ficaram espantados ao encontrar os judeus sefarditas de Chefchaouen falando e escrevendo um dialeto espanhol medieval que já estava extinto na Espanha havia quatro séculos.",
+                "es": "El aislamiento de la remota Chefchaouen aumentó con la llegada de musulmanes expulsados de España a finales del siglo XV y nuevamente a principios del siglo XVII. Los judíos expulsados de España junto con los musulmanes eligieron varios tonos de azul para las fachadas de sus casas, mientras que las casas musulmanas permanecieron verdes o malva. Cuando llegaron los españoles, quedaron atónitos al encontrar a los judíos sefardíes de Chefchaouen hablando y escribiendo un dialecto español medieval que llevaba cuatro siglos extinto en España."
+            },
+            "208_09.webp": {
+                "en": "The medina contains more than 100 weavers’ workshops. Indeed, Chefchaouen is famous for the woollen jellabas woven here, as well as for the red-and-white-striped fabrics worn by the women of the Jebala, a tribe of the western Rif. ",
+                "pt": "A medina abriga mais de 100 oficinas de tecelões. Na verdade, Chefchaouen é famosa pelas jelabas de lã tecidas aqui, assim como pelos tecidos listrados de vermelho e branco usados pelas mulheres do Jebala, uma tribo do Rif ocidental.",
+                "es": "La medina alberga más de 100 talleres de tejedores. De hecho, Chefchaouen es famosa por las chilabas de lana tejidas aquí, así como por las telas a rayas rojas y blancas que usan las mujeres del Jebala, una tribu del Rif occidental."
+            },
+            "208_11.webp": {
+                "en": "Some locals believe the blue paint, often containing natural ingredients, helps deter insects like mosquitoes. ",
+                "pt": "Alguns moradores locais acreditam que a tinta azul, que muitas vezes contém ingredientes naturais, ajuda a afastar insetos como os mosquitos.",
+                "es": "Algunos lugareños creen que la pintura azul, que a menudo contiene ingredientes naturales, ayuda a ahuyentar insectos como los mosquitos."
+            },
+            "208_15.webp": {
+                "en": "The blue walls in this Moroccan city are repainted every year; that's why they all look like they were painted yesterday.",
+                "pt": "As paredes azuis dessa cidade marroquina são repintadas todo ano; por isso parecem ter sido pintadas ontem.",
+                "es": "Las paredes azules de esta ciudad marroquí se repintan todos los años; por eso todas parecen que las hubieran pintado ayer."
+            },
+            "208_17.webp": {
+                "en": "Every spring, the local government hands out paintbrushes to help keep Chefchaouen’s signature look intact. Adding a fresh wash of color to their homes and alleys are Berbers, Muslims, and the Spanish-speaking descendants of 15th-century exiles from across the Strait of Gibraltar.",
+                "pt": "Toda primavera, o governo local distribui pincéis para ajudar a manter o visual característico de Chefchaouen intacto. Dando uma nova camada de cor às suas casas e vielas estão berberes, muçulmanos e os descendentes de língua espanhola de exilados do século XV vindos do outro lado do Estreito de Gibraltar.",
+                "es": "Cada primavera, el gobierno local reparte pinceles para ayudar a mantener intacto el look característico de Chefchaouen. Dándole una nueva capa de color a sus casas y callejones están los bereberes, musulmanes y los descendientes de habla hispana de los exiliados del siglo XV provenientes del otro lado del Estrecho de Gibraltar."
+            },
+            "208_19.webp": {
+                "en": "The light blue pigment reflects sunlight, keeping interiors cooler during hot summers. ",
+                "pt": "O pigmento azul claro reflete a luz do sol, mantendo os interiores mais frescos durante os verões quentes.",
+                "es": "El pigmento azul claro refleja la luz del sol, manteniendo los interiores más frescos durante los calurosos veranos."
+            },
+            "208_21.webp": {
+                "en": "The color blue represents water (life and purity) and has become a deliberate civic brand to attract tourism.",
+                "pt": "A cor azul representa a água (vida e pureza) e se tornou uma marca cívica deliberada para atrair turismo.",
+                "es": "El color azul representa el agua (vida y pureza) y se ha convertido en una marca cívica deliberada para atraer turismo."
+            },
+            "208_24.webp": {
+                "en": "Keep an eye open for beautifully tiled doors and entryways.",
+                "pt": "Fique de olho em portas e entradas lindamente decoradas com azulejos.",
+                "es": "Mantén los ojos abiertos para ver puertas y entradas con azulejos hermosos."
+            },
+            "208_25.webp": {
+                "en": "Place El Haouta",
+                "pt": "Place El Haouta",
+                "es": "Place El Haouta"
+            },
+            "208_26.webp": {
+                "en": "Place El Haouta is a central, historic square in the heart of the Medina, famous for its iconic blue-washed architecture and vibrant atmosphere. ⁠ It serves as a key social hub where locals and tourists gather around a functioning central fountain, surrounded by cafes, shops, and traditional buildings. ⁠",
+                "pt": "Place El Haouta é uma praça central e histórica no coração da Medina, famosa por sua icônica arquitetura pintada de azul e sua atmosfera vibrante. É um importante ponto de encontro social, onde moradores e turistas se reúnem ao redor de uma fonte central em funcionamento, cercada por cafés, lojas e construções tradicionais.",
+                "es": "Place El Haouta es una plaza central e histórica en el corazón de la Medina, famosa por su icónica arquitectura pintada de azul y su ambiente vibrante. Es un importante punto de encuentro social, donde los locales y turistas se reúnen alrededor de una fuente central en funcionamiento, rodeada de cafés, tiendas y edificios tradicionales."
+            },
+            "208_27.webp": {
+                "en": "Place El Haouta. There's a beautiful blue and white fountain, cute benches for resting, and stunning mountain views. ⁠ It is surrounded by numerous restaurants and souvenir shops, offering a glimpse into daily community life and local culture. ⁠",
+                "pt": "Place El Haouta. Há uma linda fonte azul e branca, bancos fofos para descansar e vistas deslumbrantes das montanhas. Fica cercada por inúmeros restaurantes e lojas de souvenirs, oferecendo um vislumbre da vida comunitária diária e da cultura local.",
+                "es": "Place El Haouta. Hay una hermosa fuente azul y blanca, bancas lindas para descansar y vistas impresionantes de las montañas. Está rodeada de numerosos restaurantes y tiendas de souvenirs, que ofrecen un vistazo a la vida comunitaria diaria y la cultura local."
+            },
+            "208_28.webp": {
+                "en": "Place El Haouta.",
+                "pt": "Place El Haouta.",
+                "es": "Place El Haouta."
+            },
+            "208_29.webp": {
+                "en": "Place El Haouta.",
+                "pt": "Place El Haouta.",
+                "es": "Place El Haouta."
+            },
+            "208_30.webp": {
+                "en": "Place El Haouta.",
+                "pt": "Place El Haouta.",
+                "es": "Place El Haouta."
+            },
+            "208_32.webp": {
+                "en": "Uta el-Hammam Square",
+                "pt": "Praça Uta el-Hammam",
+                "es": "Plaza Uta el-Hammam"
+            },
+            "208_33.webp": {
+                "en": "Place Uta el-Hammam. All the streets of the medina converge in this pleasant square, making it one of the focal points in the city. It is lined with trees and paved with stones and pebbles, and in the centre stands a fountain decorated with arches and crowned by a pavilion of green tiles. With a plethora of shops and cafés, this is an ideal place for a relaxed stroll.",
+                "pt": "Praça Uta el-Hammam. Todas as ruas da medina convergem para esta agradável praça, tornando-a um dos pontos centrais da cidade. Ela é cercada por árvores e pavimentada com pedras e seixos, e no centro se ergue uma fonte decorada com arcos e coroada por um pavilhão de telhas verdes. Com uma infinidade de lojas e cafés, este é um lugar ideal para um passeio tranquilo.",
+                "es": "Plaza Uta el-Hammam. Todas las calles de la medina convergen en esta agradable plaza, convirtiéndola en uno de los puntos focales de la ciudad. Está bordeada de árboles y pavimentada con piedras y guijarros, y en el centro se alza una fuente decorada con arcos y coronada por un pabellón de azulejos verdes. Con una gran variedad de tiendas y cafés, este es un lugar ideal para un paseo relajado."
+            },
+            "208_34.webp": {
+                "en": "The kasbah, with its crenellated walls of red beaten earth and ten bastions, is the heart of the town. The fortress was begun in the 15th century by Moulay Ali ben Rachid and completed by Moulay Ismaïl in the 17th century, showing an Andalusian influence. ",
+                "pt": "A kasbah, com suas muralhas ameadas de terra batida vermelha e dez bastiões, é o coração da cidade. A fortaleza foi iniciada no século XV por Moulay Ali ben Rachid e concluída por Moulay Ismaïl no século XVII, mostrando uma influência andaluza.",
+                "es": "La kasbah, con sus murallas almenadas de tierra batida roja y diez bastiones, es el corazón de la ciudad. La fortaleza fue iniciada en el siglo XV por Moulay Ali ben Rachid y terminada por Moulay Ismaïl en el siglo XVII, mostrando una influencia andaluza."
+            },
+            "208_35.webp": {
+                "en": "A delightful garden is laid out within the kasbah, with good views of the walls and the rampart walk. The Musée Ethnographique occupies the residence in the garden.",
+                "pt": "Um jardim encantador se estende dentro da kasbah, com boas vistas das muralhas e do caminho de ronda. O Musée Ethnographique ocupa a residência no jardim.",
+                "es": "Dentro de la kasbah se extiende un jardín encantador, con buenas vistas de las murallas y el camino de ronda. El Musée Ethnographique ocupa la residencia ubicada en el jardín."
+            },
+            "208_36.webp": {
+                "en": "The museum is a traditional Moroccan house with a courtyard and a gallery on the first floor. The museum contains displays of pottery, armour, embroidery, costumes, musical instruments, and palanquins, as well as a collection of painted wooden chests.",
+                "pt": "O museu é uma casa marroquina tradicional, com um pátio e uma galeria no primeiro andar. O museu reúne exposições de cerâmica, armaduras, bordados, trajes, instrumentos musicais e liteiras, além de uma coleção de baús de madeira pintados.",
+                "es": "El museo es una casa marroquí tradicional, con un patio y una galería en el primer piso. El museo reúne exhibiciones de cerámica, armaduras, bordados, trajes, instrumentos musicales y palanquines, además de una colección de baúles de madera pintados."
+            },
+            "208_38.webp": {
+                "en": "Handicraft Center (Ensemble Artisanal) of Chefchaouen",
+                "pt": "Centro de Artesanato (Ensemble Artisanal) de Chefchaouen",
+                "es": "Centro de Artesanía (Ensemble Artisanal) de Chefchaouen"
+            },
+            "208_39.webp": {
+                "en": "Delicious mini kitten and Claudia. Cats are everywhere in the medina.",
+                "pt": "Mini gatinho delicioso e a Claudia. Os gatos estão por toda parte na medina.",
+                "es": "Mini gatito delicioso y Claudia. Los gatos están por todas partes en la madina."
+            },
+            "208_40.webp": {
+                "en": "Some historians argue that the widespread blue hue developed during the Spanish Protectorate (1912–1956) as part of beautification efforts.",
+                "pt": "Alguns historiadores argumentam que o tom azul generalizado surgiu durante o Protetorado Espanhol (1912–1956) como parte de esforços de embelezamento.",
+                "es": "Algunos historiadores sostienen que el tono azul generalizado surgió durante el Protectorado Español (1912–1956) como parte de esfuerzos de embellecimiento."
+            },
+            "208_02.webm": {
+                "en": "Chefchaouen’s medina has no shortage of shops selling traditional crafts from around the country. Wool items and leather goods are the main local exports; look out for cozy striped blankets, rugs, bags, and shoes.",
+                "pt": "A medina de Chefchaouen não tem escassez de lojas vendendo artesanato tradicional de todo o país. Itens de lã e produtos de couro são as principais exportações locais; fique de olho em cobertores listrados bem aconchegantes, tapetes, bolsas e sapatos.",
+                "es": "La medina de Chefchaouen no tiene escasez de tiendas que venden artesanías tradicionales de todo el país. Los artículos de lana y los productos de cuero son las principales exportaciones locales; estén atentos a las acogedoras mantas a rayas, alfombras, bolsos y zapatos."
+            },
+            "208_42.webp": {
+                "en": "Sacks of colourful paint powder, in Chefchaouen.",
+                "pt": "Sacos de pó de tinta colorido, em Chefchaouen.",
+                "es": "Sacos de polvo de pintura colorido, en Chefchaouen."
+            },
+            "208_46.webp": {
+                "en": "Medina of Chefchaouen",
+                "pt": "Medina de Chefchaouen",
+                "es": "Medina de Chefchaouen"
+            },
+            "208_47.webp": {
+                "en": "If you follow the trail out of the medina’s east gate, walk across the river and up the hill to the Spanish Mosque, you'll be rewarded with terrific views of Chefchaouen below.",
+                "pt": "Se você seguir a trilha que sai do portão leste da medina, atravessar o rio e subir a colina até a Mesquita Espanhola, vai ser recompensado com vistas incríveis de Chefchaouen lá embaixo.",
+                "es": "Si seguís el sendero que sale por la puerta este de la medina, cruzás el río y subís la colina hasta la Mezquita Española, serás recompensado con vistas espectaculares de Chefchaouen allá abajo."
+            },
+            "208_48.webp": {
+                "en": "Ras el-Maa Waterfall",
+                "pt": "Cachoeira de Ras el-Maa",
+                "es": "Cascada de Ras el-Maa"
+            },
+            "208_50.webp": {
+                "en": "There were two girls dressed in traditional Berber clothing selling their goods. We asked them for a photo, but only the single one could take a photo with a handsome foreign tourist. The other one ran off.",
+                "pt": "Havia duas garotas vestidas com trajes tradicionais berberes vendendo suas mercadorias. Pedimos uma foto, mas só a que era solteira podia tirar uma foto com turista estrangeiro bonitão. A outra fugiu.",
+                "es": "Habían dos chicas vestidas con trajes tradicionales bereberes vendiendo sus mercancías. Les pedimos una foto, pero sólo la que era soltera podía sacarse una foto con turista extranjero buenmozo. La otra huyó."
+            },
+            "208_52.webp": {
+                "en": "Spectacular views of Chefchaouen from above.",
+                "pt": "Vistas espectaculares de Chefchaouen desde la cima.",
+                "es": ""
+            },
+            "208_53.webp": {
+                "en": "Spectacular views of Chefchaouen from above.",
+                "pt": "Vistas espetaculares de Chefchaouen vistas de cima.",
+                "es": "Vistas espectaculares de Chefchaouen desde arriba."
+            },
+            "208_54.webp": {
+                "en": "From Uta El Hammam square, you climb through the alleys to Bab Onsar and Ras El Ma, then take the trail that goes up the hillside. The slope is steady and manageable for most chubby hikers, with a few steeper stretches. The trail first passes by the last houses of the village, then crosses a hillside covered with pines and Mediterranean scrub. The views are extraordinary.",
+                "pt": "Desde a praça Uta El Hammam, você sobe pelos becos até Bab Onsar e Ras El Ma, depois pega a trilha que sobe pela encosta. A subida é constante e acessível para a maioria dos caminhantes gordinhos, com alguns trechos mais íngremes. A trilha primeiro passa pelas últimas casas do vilarejo, depois atravessa uma encosta coberta de pinheiros e vegetação mediterrânea. As vistas são extraordinárias.",
+                "es": "Desde la plaza Uta El Hammam, subes por los callejones hasta Bab Onsar y Ras El Ma, luego tomas el sendero que sube por la ladera. La pendiente es constante y accesible para la mayoría de los caminantes gorditos, con algunos tramos más empinados. El sendero primero pasa por las últimas casas del pueblo, luego cruza una ladera cubierta de pinos y matorral mediterráneo. Las vistas son extraordinarias."
+            },
+            "208_57.webp": {
+                "en": "What draws visitors up here is the amazing view. From the esplanade of the Bouzafer Mosque (or Spanish Mosque), the blue and white houses of the medina spread out below, with the Rif mountains behind.",
+                "pt": "O que atrai os visitantes até aqui é a vista incrível. Da esplanada da Mesquita Bouzafer (ou Mesquita Espanhola), as casas azuis e brancas da medina se estendem lá embaixo, com as montanhas do Rif ao fundo.",
+                "es": "Lo que atrae a los visitantes hasta aquí es la vista increíble. Desde la explanada de la Mezquita Bouzafer (o Mezquita Española), las casas azules y blancas de la medina se extienden abajo, con las montañas del Rif de fondo."
+            },
+            "208_03.webm": {
+                "en": "The Bouzafer Mosque, also widely known as the Spanish Mosque, is a prominent landmark located on a hilltop overlooking the blue city of Chefchaouen, Morocco. ⁠ It is primarily visited for its spectacular panoramic views of the city and surrounding mountains rather than for its architectural significance.",
+                "pt": "A Mesquita Bouzafer, também amplamente conhecida como Mesquita Espanhola, é um marco importante localizado no topo de uma colina com vista para a cidade azul de Chefchaouen, Marrocos. Eu a visitei principalmente por suas vistas panorâmicas espetaculares da cidade e das montanhas ao redor, mais do que pela sua relevância arquitetônica.",
+                "es": "La Mezquita Bouzafer, también ampliamente conocida como la Mezquita Española, es un hito importante ubicado en la cima de una colina con vista a la ciudad azul de Chefchaouen, Marruecos. La visité principalmente por sus espectaculares vistas panorámicas de la ciudad y las montañas circundantes, más que por su relevancia arquitectónica."
+            },
+            "208_04.webm": {
+                "en": "Spanish troops entered Chefchaouen in October 1920, lost the town during the Rif War in 1924, and retook it in 1926. The mosque dates from this period: it was built in the 1920s by the Spanish authorities, who were then equipping the town with administrative, school, and religious buildings.",
+                "pt": "As tropas espanholas entraram em Chefchaouen em outubro de 1920, perderam a cidade durante a Guerra do Rife em 1924, e a retomaram em 1926. A mesquita data desse período: foi construída na década de 1920 pelas autoridades espanholas, que estavam então equipando a cidade com edifícios administrativos, escolares e religiosos.",
+                "es": "Las tropas españolas entraron en Chefchaouen en octubre de 1920, perdieron la ciudad durante la Guerra del Rif en 1924, y la retomaron en 1926. La mezquita data de ese período: fue construida en la década de 1920 por las autoridades españolas, que en ese entonces estaban equipando la ciudad con edificios administrativos, escolares y religiosos."
+            },
+            "208_60.webp": {
+                "en": "At the heart of the medina is the cobbled main square, Place Outa el Hammam.",
+                "pt": "No coração da medina está a praça principal de pedras, a Place Outa el Hammam.",
+                "es": "En el corazón de la medina está la plaza principal empedrada, Place Outa el Hammam."
+            },
+            "208_61.webp": {
+                "en": " Uta el Hamman Square.",
+                "pt": "Praça Uta el Hamman.",
+                "es": "Plaza Uta el Hamman."
+            },
+            "208_62.webp": {
+                "en": "The kasbah and the Uta el Hamman Square.",
+                "pt": "A kasbah e a Praça Uta el Hamman.",
+                "es": "La kasbah y la Plaza Uta el Hamman."
+            },
+            "208_63.webp": {
+                "en": "The Grand Mosque of Chefchaouen and the Uta el Hamman Square.",
+                "pt": "A Grande Mesquita de Chefchaouen e a Praça Uta el Hamman.",
+                "es": "La Gran Mezquita de Chefchaouen y la Plaza Uta el Hamman."
+            },
+            "208_64.webp": {
+                "en": "Restaurant Bab Tarik",
+                "pt": "Restaurant Bab Tarik",
+                "es": "Restaurant Bab Tarik"
+            },
+            "208_65.webp": {
+                "en": "Restaurant Bab Tarik, a hidden gem. We ended up here almost by chance and, honestly, it's one of the best places we've been to in Morocco. The family that runs it is absolutely adorable, welcoming, and full of warmth. It's a tiny place where the kitchen is the real star, since it's located right in the main dining room. They prepare everything fresh on the spot, which guarantees both an excellent dining experience and a genuine pause of \"slow living.\"",
+                "pt": "Restaurant Bab Tarik, uma joia escondida. Chegamos aqui meio por acaso e, sinceramente, é um dos melhores lugares em que estivemos no Marrocos. A família que administra o local é absolutamente adorável, acolhedora e cheia de calor humano. É um lugarzinho pequeno onde a cozinha é a grande protagonista, já que fica bem na sala principal. Preparam tudo na hora, o que garante tanto uma experiência gastronômica excelente quanto um verdadeiro parêntese de \"vida pausada\".",
+                "es": "Restaurant Bab Tarik, una gema escondida. Llegamos aquí medio por casualidad y, la verdad, es uno de los mejores lugares en los que hemos estado en Marruecos. La familia que lo administra es absolutamente adorable, acogedora y llena de calidez. Es un local pequeñito donde la cocina es la gran protagonista, ya que se encuentra en el mismo comedor principal. Preparan todo al momento, lo que garantiza tanto una experiencia gastronómica excelente como un auténtico paréntesis de «vida pausada»."
+            },
+            "208_66.webp": {
+                "en": "In Chefchaouen, as it couldn't be any other way, our rooms are blue.",
+                "pt": "Em Chefchaouen, como não poderia ser diferente, nossos quartos são azuis.",
+                "es": "En Chefchaouen, como no podía ser de otra manera, nuestros cuartos son azules."
+            }
+        }
     }
 ]
