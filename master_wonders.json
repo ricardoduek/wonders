@@ -17228,5 +17228,233 @@
                 "es": "En Chefchaouen, como no podía ser de otra manera, nuestros cuartos son azules."
             }
         }
+    },
+    {
+        "id": "209",
+        "name_en": "Whale Watching in the Valdés Peninsula",
+        "name_pt": "Observação de Baleias na Península Valdés",
+        "name_es": "Avistamiento de Ballenas en la Península Valdés",
+        "city_en": "Puerto Pirámides",
+        "city_pt": "Puerto Pirámides",
+        "city_es": "Puerto Pirámides",
+        "country_en": "Argentina",
+        "country_pt": "Argentina",
+        "country_es": "Argentina",
+        "desc_en": "Peninsula Valdés is a UNESCO World Heritage Site and one of the most important marine life reserves on the planet, and one of the best, if not the best, places in the world to see southern right whales (an endangered species). A coastline lashed by the wind, where they come to breed and give birth between June and December each year. From the small fishing town of Puerto Pirámides, the only place on the peninsula where boats can launch directly into the bay, we watched with great amazement as these gentle, super curious giants, some up to 15 m long and 40 tons in weight, interacted with us, surfacing and leaping just a few meters from our small boat. Hearing their breathing echo over the water and watching a mother nursing her calf was an overwhelming and moving experience. This remote corner of Argentine Patagonia, shared with sea lions, elephant seals and Magellanic penguins, remains one of the purest encounters with nature we have ever had.",
+        "desc_pt": "A Península Valdés é Patrimônio da Humanidade pela UNESCO e uma das reservas de vida marinha mais importantes do planeta, e um dos melhores, senão o melhor lugar do mundo para ver as baleias francas austrais (em perigo de extinção). Uma costa açoitada pelo vento, onde elas chegam para se reproduzir e dar à luz entre junho e dezembro de cada ano. Partindo da pequena vila de pescadores de Puerto Pirámides, o único lugar da península onde os barcos podem ser lançados diretamente na baía, observamos com grande espanto essas gigantes gentis e supercuriosas, algumas com até 15 m de comprimento e 40 toneladas de peso, interagindo conosco, emergindo e saltando a poucos metros da nossa pequena embarcação. Ouvir sua respiração ressoar sobre a água e ver uma mãe amamentando seu filhote foi uma experiência avassaladora e comovente. Esse canto remoto da Patagônia argentina, compartilhado com leões-marinhos, elefantes-marinhos e pinguins-de-magalhães, continua sendo um dos encontros mais puros com a natureza que já vivemos.",
+        "desc_es": "La Península Valdés es un Patrimonio de la Humanidad por la UNESCO y una de las reservas de vida marina más importantes del planeta, y uno de los mejores, si no el mejor lugar del mundo para ver las ballenas francas australes (en peligro de extinción). Una costa azotada por el viento donde ellas llegan a reproducirse y parir entre junio y diciembre de cada año. Desde el pequeño pueblo pesquero de Puerto Pirámides, el único lugar de la península donde los barcos pueden botarse directamente en la bahía, observamos con gran asombro a estas gigantes gentiles y súper curiosas, algunas de hasta 15 m de largo y 40 toneladas de peso, interactuar con nosotros, emerger y saltar a pocos metros de nuestra pequeña embarcación. Escuchar su respiración resonar sobre el agua y ver a una madre amamantando a su cría fue una experiencia abrumadora y conmovedora. Este rincón remoto de la Patagonia argentina, compartido con lobos marinos, elefantes marinos y pingüinos de Magallanes, sigue siendo uno de los encuentros más puros con la naturaleza que hemos vivido.",
+        "lat": -42.5,
+        "lng": -64.3,
+        "images": [
+            "209_01.webp",
+            "209_02.webp",
+            "209_03.webp",
+            "209_04.webp",
+            "209_05.webp",
+            "209_06.webp",
+            "209_07.webp",
+            "209_08.webp",
+            "209_09.webp",
+            "209_10.webp",
+            "209_11.webp",
+            "209_12.webp",
+            "209_13.webp",
+            "209_14.webp",
+            "209_15.webp",
+            "209_16.webp",
+            "209_17.webp",
+            "209_18.webp",
+            "209_19.webp",
+            "209_20.webp",
+            "209_21.webp",
+            "209_22.webp",
+            "209_23.webp",
+            "209_24.webp",
+            "209_25.webp",
+            "209_26.webp",
+            "209_27.webp",
+            "209_28.webp",
+            "209_29.webp",
+            "209_30.webp",
+            "209_31.webp",
+            "209_32.webp",
+            "209_33.webp",
+            "209_34.webp",
+            "209_35.webp",
+            "209_36.webp",
+            "209_37.webp",
+            "209_38.webp",
+            "209_39.webp",
+            "209_40.webp",
+            "209_41.webp",
+            "209_42.webp",
+            "209_43.webp",
+            "209_44.webp",
+            "209_45.webp",
+            "209_46.webp",
+            "209_47.webp"
+        ],
+        "videos": [],
+        "media_order": [
+            "209_01.webp",
+            "209_02.webp",
+            "209_03.webp",
+            "209_04.webp",
+            "209_05.webp",
+            "209_06.webp",
+            "209_07.webp",
+            "209_08.webp",
+            "209_09.webp",
+            "209_10.webp",
+            "209_11.webp",
+            "209_12.webp",
+            "209_13.webp",
+            "209_14.webp",
+            "209_15.webp",
+            "209_16.webp",
+            "209_17.webp",
+            "209_18.webp",
+            "209_19.webp",
+            "209_20.webp",
+            "209_21.webp",
+            "209_22.webp",
+            "209_23.webp",
+            "209_24.webp",
+            "209_25.webp",
+            "209_26.webp",
+            "209_27.webp",
+            "209_28.webp",
+            "209_29.webp",
+            "209_30.webp",
+            "209_31.webp",
+            "209_32.webp",
+            "209_33.webp",
+            "209_34.webp",
+            "209_35.webp",
+            "209_36.webp",
+            "209_37.webp",
+            "209_38.webp",
+            "209_39.webp",
+            "209_40.webp",
+            "209_41.webp",
+            "209_42.webp",
+            "209_43.webp",
+            "209_44.webp",
+            "209_45.webp",
+            "209_46.webp",
+            "209_47.webp"
+        ],
+        "song_name": "Song To The Siren — Sinéad O'Connor",
+        "region": "Americas",
+        "visited_en": "August 2006",
+        "visited_es": "Agosto 2006",
+        "visited_pt": "Agosto 2006",
+        "wiki_en": "https://en.wikipedia.org/wiki/Pen%C3%ADnsula_Vald%C3%A9s",
+        "wiki_pt": "https://pt.wikipedia.org/wiki/Pen%C3%ADnsula_Vald%C3%A9s",
+        "wiki_es": "https://es.wikipedia.org/wiki/Pen%C3%ADnsula_Vald%C3%A9s",
+        "is_unesco": "yes",
+        "unesco_url": "https://whc.unesco.org/en/list/937",
+        "captions": {
+            "209_01.webp": {
+                "en": "A unique and unforgettable experience, the best place in the world to touch, see and admire the southern right whale is in Golfo Nuevo, on Península Valdés.",
+                "pt": "Uma experiência única e inesquecível, o melhor lugar do mundo para tocar, ver e admirar a baleia-franca-austral é no Golfo Nuevo, na Península Valdés.",
+                "es": "Una experiencia única e inolvidable, el mejor lugar del mundo para tocar, ver y admirar a la ballena franca austral es en el Golfo Nuevo, en la Península Valdés."
+            },
+            "209_02.webp": {
+                "en": "We traveled 1500 km by bus from the city of Mendoza to Puerto Madryn.",
+                "pt": "Viajamos 1500 km de ônibus desde a cidade de Mendoza até Puerto Madryn.",
+                "es": "Viajamos 1500 km en ómnibus desde la ciudad de Mendoza hasta Puerto Madryn."
+            },
+            "209_03.webp": {
+                "en": "We arrived at the Puerto Madryn bus terminal really early in the morning.",
+                "pt": "Chegamos ao terminal de ônibus de Puerto Madryn bem cedinho da manhã.",
+                "es": "LLegamos a la terminal de ómnibus de Puerto Madryn bien temprano en la mañana."
+            },
+            "209_04.webp": {
+                "en": "Monument to the Welsh Woman, Puerto Madryn.",
+                "pt": "Monumento à Mulher Galesa, Puerto Madryn.",
+                "es": "Monumento a la Mujer Galesa, Puerto Madryn."
+            },
+            "209_05.webp": {
+                "en": "Puerto Madryn Pier.",
+                "pt": "Píer de Puerto Madryn.",
+                "es": "Muelle de Puerto Madryn."
+            },
+            "209_06.webp": {
+                "en": "Puerto Madryn",
+                "pt": "Puerto Madryn",
+                "es": "Puerto Madryn"
+            },
+            "209_07.webp": {
+                "en": "Puerto Madryn",
+                "pt": "Puerto Madryn",
+                "es": "Puerto Madryn"
+            },
+            "209_08.webp": {
+                "en": "Puerto Madryn",
+                "pt": "Puerto Madryn",
+                "es": "Puerto Madryn"
+            },
+            "209_09.webp": {
+                "en": "Puerto Madryn",
+                "pt": "Puerto Madryn",
+                "es": "Puerto Madryn"
+            },
+            "209_10.webp": {
+                "en": "Puerto Madryn",
+                "pt": "Puerto Madryn",
+                "es": "Puerto Madryn"
+            },
+            "209_11.webp": {
+                "en": "Puerto Madryn",
+                "pt": "Puerto Madryn",
+                "es": "Puerto Madryn"
+            },
+            "209_13.webp": {
+                "en": "Carlos Ameghino Interpretation Center",
+                "pt": "Centro de Interpretação Carlos Ameghino",
+                "es": "Centro de Interpretación Carlos Ameghino"
+            },
+            "209_14.webp": {
+                "en": "Carlos Ameghino Interpretation Center",
+                "pt": "Centro de Interpretação Carlos Ameghino",
+                "es": "Centro de Interpretación Carlos Ameghino"
+            },
+            "209_15.webp": {
+                "en": "Carlos Ameghino Interpretation Center",
+                "pt": "Centro de Interpretação Carlos Ameghino",
+                "es": "Centro de Interpretación Carlos Ameghino"
+            },
+            "209_16.webp": {
+                "en": "Carlos Ameghino Interpretation Center",
+                "pt": "Centro de Interpretação Carlos Ameghino",
+                "es": "Centro de Interpretación Carlos Ameghino"
+            },
+            "209_17.webp": {
+                "en": "Carlos Ameghino Interpretation Center",
+                "pt": "Centro de Interpretação Carlos Ameghino",
+                "es": "Centro de Interpretación Carlos Ameghino"
+            },
+            "209_18.webp": {
+                "en": "From Puerto Pirámides, we excitedly set sail in search of the playful whales. The boat excursion lasts an hour and a half in the waters of Golfo Nuevo, where we were able to observe several southern right whales. The route takes place within a radius of 16 km, depending on the position of the little animals.",
+                "pt": "Saindo de Puerto Pirámides, embarcamos empolgados em busca das baleias brincalhonas. O passeio de barco dura uma hora e meia nas águas do Golfo Nuevo, onde conseguimos observar várias baleias-francas-austrais. O percurso acontece dentro de um raio de 16 km, dependendo da posição dos bichinhos.",
+                "es": "Desde Puerto Pirámides, nos embarcamos emocionados en busca de las juguetonas ballenas. La excursión embarcada dura una hora y media en las aguas del Golfo Nuevo, donde pudimos observar varias ballenas francas australes. El recorrido se realiza dentro de un radio de 16 km, dependiendo de la posición de los animalitos."
+            },
+            "209_19.webp": {
+                "en": "The whales arrive at the coast of Puerto Madryn and Península Valdés during the month of May and stay to breed and feed their calves until December. Although the whale season varies its dates each year, so it's not possible to know exactly when they'll arrive and leave.",
+                "pt": "As baleias chegam à costa de Puerto Madryn e Península Valdés durante o mês de maio e ficam para se reproduzir e alimentar os filhotes até o mês de dezembro. Porém, a temporada das baleias varia seus dias a cada ano e não é possível saber com exatidão o momento em que vão chegar e partir.",
+                "es": "Las ballenas llegan a la costa de Puerto Madryn y Península Valdés durante el mes de mayo y se quedan para reproducirse y alimentar a los ballenatos hasta el mes de diciembre. Aunque la temporada de ballenas varía sus días cada año y no es posible saber con exactitud el momento en que van a llegar y partir."
+            },
+            "209_20.webp": {
+                "en": "In high season, which runs from September 1st to December 15th, more than 1,100 southern right whales are recorded in the gulfs of the Valdés Peninsula.",
+                "pt": "Na alta temporada, que vai de 1º de setembro a 15 de dezembro, mais de 1.100 baleias-francas são registradas nos golfos da Península Valdés.",
+                "es": "En temporada alta, que va del 1 de septiembre al 15 de diciembre, se registran más de 1100 ballenas francas en los golfos de la Península Valdés."
+            },
+            "209_21.webp": {
+                "en": "The chance of seeing whales is greater from a boat, since with this method you go out looking for them (while on the coast you just wait for them to arrive).",
+                "pt": "A possibilidade de ver baleias é maior a partir de uma embarcação, já que com esse meio a gente vai em busca delas (enquanto na costa a gente espera que elas cheguem).",
+                "es": "La posibilidad de ver ballenas es mayor desde una embarcación, ya que con este medio se va en busca de ellas (mientras que en la costa se espera que lleguen)."
+            }
+        }
     }
 ]
