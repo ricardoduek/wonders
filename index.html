@@ -111,6 +111,9 @@
         .back-to-top { position: fixed; bottom: 32px; right: 32px; z-index: 1500; width: 44px; height: 44px; background: #0a0a0a; border: 1px solid var(--gold); color: var(--gold); font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity 0.35s, transform 0.35s, background 0.2s; transform: translateY(12px); }
         .back-to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
         .back-to-top:hover { background: rgba(197,160,89,0.12); }
+        .down-to-end { position: fixed; top: 32px; right: 32px; z-index: 1500; width: 44px; height: 44px; background: #0a0a0a; border: 1px solid var(--gold); color: var(--gold); font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity 0.35s, transform 0.35s, background 0.2s; transform: translateY(-12px); }
+        .down-to-end.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+        .down-to-end:hover { background: rgba(197,160,89,0.12); }
 
         /* Been There button */
         .been-there-btn { display: flex; align-items: center; justify-content: center; gap: 7px; background: transparent; border: 1px solid #444; color: #888; padding: 12px 20px; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: 0.3s; flex: 1; min-width: 110px; }
@@ -1445,6 +1448,7 @@
 
             /* Back to top */
             .back-to-top { bottom: 20px; right: 16px; width: 40px; height: 40px; }
+            .down-to-end { top: 20px; right: 16px; width: 40px; height: 40px; }
         }
 
         /* Phone/tablet rotated to landscape: viewport height is short, so the 55vh cap
@@ -1649,6 +1653,7 @@
 
             /* Back to top: smaller on phone */
             .back-to-top { bottom: 16px; right: 10px; width: 38px; height: 38px; font-size: 0.9rem; }
+            .down-to-end { top: 16px; right: 10px; width: 38px; height: 38px; font-size: 0.9rem; }
         }
     </style>
 </head>
@@ -3177,6 +3182,10 @@
     <button v-if="!selected" :class="['back-to-top', showBackToTop ? 'visible' : '']" @click="scrollToTop" title="Back to top">
         <i class="fa-solid fa-chevron-up"></i>
     </button>
+    <!-- Down to the end -->
+    <button v-if="!selected" :class="['down-to-end', showDownToEnd ? 'visible' : '']" @click="scrollToEnd" :title="lang === 'pt' ? 'Ir para o fim' : (lang === 'es' ? 'Ir al final' : 'Down to the end')">
+        <i class="fa-solid fa-chevron-down"></i>
+    </button>
 
 </div>
 
@@ -3193,7 +3202,7 @@ createApp({
             travelogueExpandedPhoto: null, travelogueExpandedGallery: [],
             musicSort: 'wonder', nextWondersSort: 'wonder', _returnToMusic: false,
             visitedWonders: JSON.parse(localStorage.getItem('wonders_visited') || '[]'),
-            beenThereConfirm: false, showBackToTop: false,
+            beenThereConfirm: false, showBackToTop: false, showDownToEnd: false,
             slideshowActive: false, slideshowIndex: 0, slideshowProgress: 0,
             fullscreenSupported: false, isFullscreen: false, galleryFs: false,
             showGames: false, currentGameInfo: null, gameActive: false, gameActiveInfo: null,
@@ -4696,7 +4705,11 @@ createApp({
             }
         };
         window.addEventListener('keydown', this._onKey);
-        this._onScroll = () => { this.showBackToTop = window.scrollY > 500; };
+        this._onScroll = () => {
+            this.showBackToTop = window.scrollY > 500;
+            const g = document.querySelector('.grid');
+            this.showDownToEnd = !!g && window.scrollY > 300 && (this.visibleCount < this.filteredWonders.length || g.getBoundingClientRect().bottom - window.innerHeight > 160);
+        };
         window.addEventListener('scroll', this._onScroll, { passive: true });
     },
     unmounted() {
@@ -7361,6 +7374,16 @@ createApp({
             const url = new URL(window.location); url.searchParams.set('id', w.id); window.history.pushState({}, '', url);
         },
         scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); },
+        scrollToEnd() {
+            this.visibleCount = this.filteredWonders.length;   // the grid loads 20 more at a time: show them all first
+            this.$nextTick(() => {
+                const target = () => { const g = document.querySelector('.grid'); return g ? Math.max(0, g.getBoundingClientRect().bottom + window.scrollY - window.innerHeight + 40) : null; };
+                const t0 = target();
+                if (t0 === null) return;
+                window.scrollTo({ top: t0, behavior: 'smooth' });
+                setTimeout(() => { const t = target(); if (t !== null && Math.abs(window.scrollY - t) < 600) window.scrollTo({ top: t, behavior: 'auto' }); }, 900);   // pictures that loaded on the way shift the end a little
+            });
+        },
         startSlideshow() {
             if (!this.slideshowAllMedia.length) return;
             const cur = this.slideshowAllMedia.indexOf(this.expandedMedia);
