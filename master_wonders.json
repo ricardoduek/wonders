@@ -17765,5 +17765,137 @@
                 "es": "Hora de salir del maravilloso cráter antes de que cierren los portones. Una experiencia inolvidable que quedará grabada a fuego en mis retinas."
             }
         }
+    },
+    {
+        "id": "211",
+        "name_en": "Humayun's Tomb",
+        "name_pt": "Tumba de Humayun",
+        "name_es": "Tumba de Humayun",
+        "city_en": "Delhi",
+        "city_pt": "Déli",
+        "city_es": "Delhi",
+        "country_en": "India",
+        "country_pt": "Índia",
+        "country_es": "India",
+        "desc_en": "This magnificent garden-tomb, built in 1570 for the Mughal Emperor Humayun, was the first structure in India to use the Persian-style charbagh garden layout and the first garden-tomb ever built on the Indian subcontinent. Its red sandstone and white marble dome rises some 47 meters into the sky, a design that would later inspire the Taj Mahal itself. Wandering through its perfectly symmetrical gardens and intricate lattice screens on a scorching May afternoon, I was struck by the serenity hidden just minutes from Delhi's chaotic streets. A UNESCO World Heritage Site since 1993, it remains one of the finest and most influential examples of Mughal architecture in all of India.",
+        "desc_pt": "Este magnífico túmulo-jardim, construído em 1570 para o imperador mogol Humayun, foi a primeira estrutura na Índia a usar o traçado persa de jardim charbagh e o primeiro túmulo-jardim já erguido no subcontinente indiano. Sua cúpula de arenito vermelho e mármore branco se eleva a cerca de 47 metros, um design que mais tarde inspiraria o próprio Taj Mahal. Caminhando por seus jardins perfeitamente simétricos e treliças intrincadas em uma tarde escaldante de maio, fiquei impressionado com a serenidade escondida a poucos minutos das ruas caóticas de Déli. Patrimônio Mundial da UNESCO desde 1993, continua sendo um dos exemplos mais belos e influentes da arquitetura mogol em toda a Índia.",
+        "desc_es": "Este magnífico mausoleo-jardín, construido en 1570 para el emperador mogol Humayun, fue la primera estructura en la India en utilizar el trazado persa de jardín charbagh y el primer mausoleo-jardín erigido en el subcontinente indio. Su cúpula de arenisca roja y mármol blanco se eleva unos 47 metros hacia el cielo, un diseño que más tarde inspiraría al propio Taj Mahal. Paseando por sus jardines perfectamente simétricos y sus intrincadas celosías en una tarde abrasadora de mayo, me impactó la serenidad escondida a solo minutos de las caóticas calles de Delhi. Patrimonio de la Humanidad por la UNESCO desde 1993, sigue siendo uno de los ejemplos más bellos e influyentes de la arquitectura mogol en toda la India.",
+        "lat": 28.59,
+        "lng": 77.25,
+        "images": [
+            "211_01.webp",
+            "211_02.webp",
+            "211_03.webp",
+            "211_04.webp",
+            "211_05.webp",
+            "211_06.webp",
+            "211_07.webp",
+            "211_08.webp",
+            "211_09.webp",
+            "211_10.webp",
+            "211_11.webp",
+            "211_12.webp",
+            "211_13.webp",
+            "211_14.webp"
+        ],
+        "videos": [],
+        "media_order": [
+            "211_01.webp",
+            "211_02.webp",
+            "211_03.webp",
+            "211_04.webp",
+            "211_05.webp",
+            "211_06.webp",
+            "211_07.webp",
+            "211_08.webp",
+            "211_09.webp",
+            "211_10.webp",
+            "211_11.webp",
+            "211_12.webp",
+            "211_13.webp",
+            "211_14.webp"
+        ],
+        "song_name": "",
+        "region": "Asia",
+        "visited_en": "May 2014",
+        "visited_es": "Mayo 2014",
+        "visited_pt": "Maio 2014",
+        "wiki_en": "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+        "wiki_pt": "https://pt.wikipedia.org/wiki/T%C3%BAmulo_de_Humayun",
+        "wiki_es": "https://es.wikipedia.org/wiki/Tumba_de_Humayun",
+        "is_unesco": "yes",
+        "unesco_url": "https://whc.unesco.org/en/list/232",
+        "captions": {
+            "211_01.webp": {
+                "en": "Humayun's Tomb, the most perfectly proportioned and symmetrically wonderful of all the mausoleums in Delhi.",
+                "pt": "Túmulo de Humayun, o mais perfeitamente proporcionado e simetricamente maravilhoso de todos os mausoléus de Delhi.",
+                "es": "Humayun's Tomb, el más perfectamente proporcionado y simétricamente maravilloso de todos los mausoleos de Delhi."
+            },
+            "211_02.webp": {
+                "en": "The tomb of Isa Khan is located in the center of a garden, where the remains of one of Humayun's subordinates rest. It is also an octagonal central hall surrounded by three arches. On one of its sides, you can see a minaret.",
+                "pt": "O túmulo de Isa Khan, localizado no centro de um jardim, onde repousam os restos mortais de um dos subalternos de Humayun. Trata-se também de uma sala central de forma octogonal cercada por três arcos. Em uma de suas laterais é possível ver um minarete.",
+                "es": "La tumba de Isa Khan, situada en el centro de un jardín, donde reposan los restos de uno de los subalternos de Humayun. Se trata también de una sala central de forma octogonal rodeada por tres arcos. En uno de sus laterales se puede ver un minarete."
+            },
+            "211_03.webp": {
+                "en": "Isa Khan's Tomb",
+                "pt": "O túmulo de Isa Khan",
+                "es": "La tumba de Isa Khan"
+            },
+            "211_04.webp": {
+                "en": "Isa Khan's Mosque",
+                "pt": "Mesquita de Isa Khan",
+                "es": "Mezquita de Isa Khan — Humayun's Tomb"
+            },
+            "211_05.webp": {
+                "en": "Afsarwala Tomb",
+                "pt": "Túmulo de Afsarwala",
+                "es": "Tumba de Afsarwala "
+            },
+            "211_06.webp": {
+                "en": "Humayun's Tomb, Persian and Mughal elements turn this mausoleum into an architectural marvel that later influenced the architects of the Taj Mahal.",
+                "pt": "Túmulo de Humayun, elementos persas e mogóis transformam este mausoléu em uma maravilha arquitetônica que influenciou posteriormente os arquitetos do Taj Mahal.",
+                "es": "Humayun's Tomb, elementos persas y mugalhs convierten este mausoleo en una maravilla arquitectónica que influenció posteriormewnte a los arquitectos del Taj Mahal."
+            },
+            "211_07.webp": {
+                "en": "Humayun's Tomb, the most perfectly proportioned and symmetrically wonderful of all the mausoleums in Delhi.",
+                "pt": "Humayun's Tomb, o mais perfeitamente proporcionado e simetricamente maravilhoso de todos os mausoléus de Delhi.",
+                "es": "Humayun's Tomb, el más perfectamente proporcionado y simétricamente maravilloso de todos los mausoleos de Delhi."
+            },
+            "211_08.webp": {
+                "en": "Humayun's Tomb",
+                "pt": "Túmulo de Humayun",
+                "es": "Tumba de Humayun "
+            },
+            "211_09.webp": {
+                "en": "Humayun's Tomb. Claudia is laughing because she thinks my zoom isn't powerful enough...",
+                "pt": "Túmulo de Humayun. Claudia está rindo porque acha que meu zoom não é potente o suficiente...",
+                "es": "Tumba de Humayun. Claudia se ríe porque cree que mi zoom no es lo suficientemente potente..."
+            },
+            "211_10.webp": {
+                "en": "Humayun's Tomb serves as the \"dormitory of the Mughals,\" containing the cenotaph of Emperor Humayun and the graves of other notable figures, including Dara Shikoh and Bahadur Shah II.",
+                "pt": "O Túmulo de Humayun serve como o \"dormitório dos mongóis\", contendo o cenotáfio do Imperador Humayun e os túmulos de outras figuras notáveis, incluindo Dara Shikoh e Bahadur Shah II.",
+                "es": "La Tumba de Humayun funciona como el \"dormitorio de los mogoles\", y contiene el cenotafio del emperador Humayun y las tumbas de otras figuras notables, incluyendo a Dara Shikoh y Bahadur Shah II."
+            },
+            "211_11.webp": {
+                "en": "Humayun's Tomb is surrounded by other structures that can be accessed through the garden in which the whole complex is nestled. In addition to other tombs, there are also several mosques.",
+                "pt": "O túmulo de Humayun é cercado por outras construções às quais se acessa através do jardim onde todo o conjunto está encravado. Além de outros túmulos, também há diversas mesquitas.",
+                "es": "La tumba de Humayun está rodeada de otras construcciones a las que se accede a través del jardín en el que está enclavado todo el conjunto. Además de otras tumbas, también se encuentran diversas mezquitas."
+            },
+            "211_12.webp": {
+                "en": "In this spectacular mausoleum, besides Humayun, his principal widow and his youngest wife are buried, along with other Mughal dignitaries. Nowadays, it's impossible to tell which tomb belongs to whom.",
+                "pt": "Neste mausoléu espetacular estão enterrados, além de Humayun, sua viúva principal e sua esposa mais jovem, assim como outros dignitários mogóis. Atualmente, é impossível distinguir a quem pertence cada um dos túmulos.",
+                "es": "En este espectacular mausoleo están enterrados, además de Humayun, su viuda principal y su esposa más joven, así como otros dignatarios mogoles. En la actualidad, resulta imposible distinguir a quién pertenece cada una de las sepulturas."
+            },
+            "211_13.webp": {
+                "en": "Humayun's Tomb floating above the gardens that surround it.",
+                "pt": "O Túmulo de Humayun flutuando sobre os jardins que o cercam.",
+                "es": "Humayun's Tomb flotando sobre los jardines que lo rodean."
+            },
+            "211_14.webp": {
+                "en": "Looking straight up at the grand entrance gate, I couldn't help but admire the intricate star motifs and the red sandstone contrasting against the clear blue sky.",
+                "pt": "Olhando diretamente para o grande portão de entrada, não pude deixar de admirar os intrincados motivos em estrela e a pedra arenito vermelha contrastando com o céu azul limpo.",
+                "es": "Mirando directamente hacia la gran puerta de entrada, no pude evitar admirar los intrincados motivos de estrella y la piedra arenisca roja contrastando con el cielo azul despejado."
+            }
+        }
     }
 ]
