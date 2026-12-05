@@ -17897,5 +17897,133 @@
                 "es": "Mirando directamente hacia la gran puerta de entrada, no pude evitar admirar los intrincados motivos de estrella y la piedra arenisca roja contrastando con el cielo azul despejado."
             }
         }
+    },
+    {
+        "id": "212",
+        "name_en": "Teide National Park",
+        "name_pt": "Parque Nacional do Teide",
+        "name_es": "Parque Nacional del Teide",
+        "city_en": "Tenerife, Canary Islands",
+        "city_pt": "Tenerife, Ilhas Canárias",
+        "city_es": "Tenerife, Islas Canarias",
+        "country_en": "Spain",
+        "country_pt": "Espanha",
+        "country_es": "España",
+        "desc_en": "The breathtaking Mount Teide on the island of Tenerife rises 3,715 meters above the Atlantic, making it the highest peak in the Canary Islands, in Spain, and on any land emerging from the Atlantic Ocean, as well as the third largest volcanic structure in the world when measured from its base on the ocean floor. This otherworldly national park, a UNESCO World Heritage Site, is a surreal lunar landscape of solidified lava flows, volcanic craters, and strange rock formations that NASA even used to test Mars rover equipment. It is the most visited national park in Spain, the most visited in Europe, the ninth most visited in the world, and one of Spain's 12 Treasures. The visual impact of driving up the winding road from Puerto de la Cruz through marvelous wooded landscapes and above the 'sea of clouds' was an unforgettable experience for us.",
+        "desc_pt": "O belíssimo Monte Teide, na ilha de Tenerife, eleva-se 3.715 metros acima do Atlântico, sendo o pico mais alto das Canárias, da Espanha e de qualquer terra emersa do oceano Atlântico, além de ser a terceira maior estrutura vulcânica do mundo quando medida a partir de sua base no fundo do oceano. Este parque nacional de outro mundo, Patrimônio da Humanidade pela UNESCO, é uma paisagem lunar surreal de fluxos de lava solidificada, crateras vulcânicas e estranhas formações rochosas que a NASA chegou a usar para testar equipamentos de rovers marcianos. É o parque nacional mais visitado da Espanha, o mais visitado da Europa, o nono mais visitado do mundo e um dos 12 Tesouros da Espanha. O impacto visual de subir pela estrada sinuosa desde Puerto de la Cruz, atravessando maravilhosas paisagens arborizadas e acima do 'mar de nuvens', foi uma experiência inesquecível para nós.",
+        "desc_es": "El bellísimo Monte Teide en la isla de Tenerife se eleva 3.715 metros sobre el Atlántico, siendo el pico más alto de Canarias, de España y de cualquier tierra emergida del océano Atlántico, y la tercera estructura volcánica más grande del mundo medida desde su base en el fondo del océano. Este parque nacional de otro mundo, Patrimonio de la Humanidad por la UNESCO, es un paisaje lunar surrealista de coladas de lava solidificada, cráteres volcánicos y formaciones rocosas extrañas que la NASA llegó a usar para probar equipos de rovers marcianos. Es el parque nacional más visitado de España, el más visitado de Europa, el noveno del mundo y uno de los 12 Tesoros de España. El impacto visual de ir subiendo por la carretera ondulante desde Puerto de la Cruz a través de maravillosos paisajes boscosos y por encima del 'mar de nubes' fue una experiencia inolvidable para nosotros.",
+        "lat": 28.2723,
+        "lng": -16.6423,
+        "images": [
+            "212_01.webp",
+            "212_02.webp",
+            "212_03.webp",
+            "212_04.webp",
+            "212_05.webp",
+            "212_06.webp",
+            "212_07.webp",
+            "212_08.webp",
+            "212_09.webp",
+            "212_10.webp",
+            "212_11.webp",
+            "212_12.webp",
+            "212_13.webp",
+            "212_14.webp",
+            "212_15.webp",
+            "212_16.webp"
+        ],
+        "videos": [
+            "212_01.webm",
+            "212_02.webm",
+            "212_03.webm",
+            "212_04.webm",
+            "212_05.webm",
+            "212_06.webm",
+            "212_07.webm",
+            "212_08.webm"
+        ],
+        "media_order": [
+            "212_01.webp",
+            "212_02.webp",
+            "212_01.webm",
+            "212_03.webp",
+            "212_04.webp",
+            "212_02.webm",
+            "212_03.webm",
+            "212_04.webm",
+            "212_05.webp",
+            "212_06.webp",
+            "212_05.webm",
+            "212_06.webm",
+            "212_07.webp",
+            "212_07.webm",
+            "212_08.webp",
+            "212_09.webp",
+            "212_08.webm",
+            "212_10.webp",
+            "212_11.webp",
+            "212_12.webp",
+            "212_13.webp",
+            "212_14.webp",
+            "212_15.webp",
+            "212_16.webp"
+        ],
+        "song_name": "Running up That Hill (A Deal With God) — Kate Bush",
+        "region": "Africa",
+        "visited_en": "December 2025",
+        "visited_es": "Diciembre 2025",
+        "visited_pt": "Dezembro 2025",
+        "wiki_en": "https://en.wikipedia.org/wiki/Teide_National_Park",
+        "wiki_pt": "https://pt.wikipedia.org/wiki/Parque_Nacional_do_Teide",
+        "wiki_es": "https://es.wikipedia.org/wiki/Parque_nacional_del_Teide",
+        "is_unesco": "yes",
+        "unesco_url": "https://whc.unesco.org/en/list/1258",
+        "captions": {
+            "212_01.webp": {
+                "en": "Standing in the parking area with Teide's snow-capped summit towering behind me, the volcano's scale really hits you against that deep blue sky.",
+                "pt": "Parado no estacionamento com o cume nevado do Teide se erguendo atrás de mim, a escala do vulcão realmente impressiona contra aquele céu azul profundo.",
+                "es": "De pie en el estacionamiento con la cima nevada del Teide elevándose detrás de mí, la escala del volcán realmente impacta contra ese cielo azul profundo."
+            },
+            "212_03.webp": {
+                "en": "The dominant structure in the park is Mount Teide, an imposing volcanic edifice that can be seen from much of the island of Tenerife and beyond (we saw it from Gran Canaria island too), and especially from the whole of the northern coast, which it watches over with its thousand faces. The view can be very different, depending on the season and the time of day. ",
+                "pt": "A estrutura dominante no parque é o Teide, um imponente edifício vulcânico que pode ser visto de grande parte da ilha de Tenerife e além (nós o vimos também da ilha de Gran Canaria), e especialmente de toda a costa norte, que ele vigia com suas mil faces. A vista pode ser muito diferente, dependendo da estação do ano e da hora do dia.",
+                "es": "La estructura dominante en el parque es el Teide, un imponente edificio volcánico que se puede ver desde gran parte de la isla de Tenerife y más allá (lo vimos también desde la isla de Gran Canaria), y especialmente desde toda la costa norte, a la que vigila con sus mil rostros. La vista puede ser muy diferente, dependiendo de la temporada y la hora del día."
+            },
+            "212_02.webm": {
+                "en": "The Teide National Park has become a popular training ground for top professional cyclists, as it allows them to train at altitude whilst also having access to sea-level terrain for high-intensity training, in stable weather conditions, with few distractions due to its isolated location.",
+                "pt": "O Parque Nacional do Teide se tornou um local de treino popular para ciclistas profissionais de elite, pois permite que treinem em altitude e, ao mesmo tempo, tenham acesso a terrenos ao nível do mar para treinos de alta intensidade, em condições climáticas estáveis e com poucas distrações devido à sua localização isolada.",
+                "es": "El Parque Nacional del Teide se ha convertido en un popular terreno de entrenamiento para ciclistas profesionales de élite, ya que les permite entrenar en altitud y, al mismo tiempo, tener acceso a terrenos a nivel del mar para entrenamientos de alta intensidad, en condiciones climáticas estables y con pocas distracciones debido a su ubicación aislada."
+            },
+            "212_05.webp": {
+                "en": "The Teide National Park offers one of the most striking natural landscapes in Tenerife, so a first visit lets you discover much more than the volcano itself. Its roads and trails cross volcanic terrain with geological formations, viewpoints, and iconic sites that reveal the sheer scale of this protected area. ",
+                "pt": "O Parque Nacional do Teide oferece uma das paisagens naturais mais marcantes de Tenerife, então uma primeira visita me deixa descobrir muito mais do que o próprio vulcão. Suas estradas e trilhas atravessam um terreno vulcânico com formações geológicas, mirantes e locais icônicos que revelam a verdadeira dimensão dessa área protegida.",
+                "es": "El Parque Nacional del Teide ofrece uno de los paisajes naturales más impresionantes de Tenerife, así que una primera visita me permite descubrir mucho más que el propio volcán. Sus carreteras y senderos atraviesan un terreno volcánico con formaciones geológicas, miradores y lugares emblemáticos que revelan la verdadera magnitud de esta área protegida."
+            },
+            "212_07.webp": {
+                "en": "Claudia was the official designated driver for this scenic climb, I was in charge of navigation and photography. On the way back, we switched roles. Lucía admired the landscapes and provided the juicy commentary from the back seat.",
+                "pt": "Claudia foi a motorista oficial designada para essa subida cênica, eu fiquei encarregado da navegação e da fotografia. Na volta, trocamos os papéis. Lucía admirava as paisagens e dava os comentários suculentos lá do banco de trás.",
+                "es": "Claudia fue la conductora oficial designada para esta escénica subida, yo estuve a cargo de la navegación y la fotografía. A la vuelta, cambiamos los roles. Lucía admiraba los paisajes y proporcionaba los jugosos comentarios desde el asiento de atrás."
+            },
+            "212_07.webm": {
+                "en": "Those beautiful rock formations...",
+                "pt": "Aquelas formações rochosas lindas...",
+                "es": "Esas formaciones rocosas tan hermosas..."
+            },
+            "212_11.webp": {
+                "en": "Teide Cable Car (upper station)",
+                "pt": "Teleférico do Teide (estação superior)",
+                "es": "Teleférico del Teide (estación superior)"
+            },
+            "212_13.webp": {
+                "en": "We paused outside the Cañada Blanca Visitor Centre, snow-capped Teide looming behind us under a flawless blue sky as fellow hikers gathered along the path.",
+                "pt": "Paramos em frente ao Centro de Visitantes de Cañada Blanca, com o Teide nevado ao fundo sob um céu azul perfeito, enquanto outros caminhantes se reuniam pelo caminho.",
+                "es": "Nos detuvimos frente al Centro de Visitantes de Cañada Blanca, con el Teide nevado de fondo bajo un cielo azul perfecto, mientras otros caminantes se reunían por el sendero."
+            },
+            "212_14.webp": {
+                "en": "An information panel explaining the site's history sits before the volcanic rock walls of the visitor center, with snow-dusted peaks rising sharply behind us under a brilliant blue sky.",
+                "pt": "Um painel informativo explicando a história do local fica diante das paredes de rocha vulcânica do centro de visitantes, com picos cobertos de neve se erguendo abruptamente atrás de nós sob um céu azul brilhante.",
+                "es": "Un panel informativo que explica la historia del lugar se encuentra frente a los muros de roca volcánica del centro de visitantes, con picos cubiertos de nieve alzándose abruptamente detrás de nosotros bajo un cielo azul brillante."
+            }
+        }
     }
 ]
