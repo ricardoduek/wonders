@@ -17456,5 +17456,314 @@
                 "es": "La posibilidad de ver ballenas es mayor desde una embarcación, ya que con este medio se va en busca de ellas (mientras que en la costa se espera que lleguen)."
             }
         }
+    },
+    {
+        "id": "210",
+        "name_en": "Ngorongoro Crater",
+        "name_pt": "Cratera de Ngorongoro",
+        "name_es": "Cráter del Ngorongoro",
+        "city_en": "Ngorongoro",
+        "city_pt": "Ngorongoro",
+        "city_es": "Ngorongoro",
+        "country_en": "Tanzania",
+        "country_pt": "Tanzânia",
+        "country_es": "Tanzania",
+        "desc_en": "Rightfully called the Garden of Eden of Africa, the fabulous Ngorongoro Crater is the largest inactive, intact, and unfilled volcanic caldera in the world, formed when a giant volcano exploded and collapsed on itself almost 2.5 million years ago. This dazzling Wonder, deservedly a UNESCO World Heritage Site since 1979, spans 260 km² and is 600 m deep, with a unique complete ecosystem where about 25,000 animals live, including one of the densest concentrations of lions and other predators in Africa, as well as the elusive black rhinoceros. Descending into the crater at dawn, with the mist still clinging to its steep, wooded walls, felt like entering an ancient world lost in time. Watching the endless herds of wildebeest, zebras, and buffalo grazing so closely against the backdrop of the crater's imposing walls was one of the most thrilling experiences of my life.",
+        "desc_pt": "Corretamente chamado de Jardim do Éden da África, o fabuloso Cratera de Ngorongoro é a maior caldeira vulcânica inativa, intacta e não preenchida do mundo, formada quando um vulcão gigante explodiu e desabou sobre si mesmo há quase 2,5 milhões de anos. Essa Maravilha deslumbrante, merecidamente Patrimônio Mundial da UNESCO desde 1979, abrange 260 km² e tem 600 m de profundidade, com um ecossistema único e completo onde vivem cerca de 25.000 animais, incluindo uma das concentrações mais densas de leões e outros predadores da África, além do elusivo rinoceronte-negro. Descer até a cratera ao amanhecer, com a neblina ainda agarrada às suas íngremes paredes arborizadas, pareceu entrar em um antiquíssimo mundo perdido no tempo. Observar tão de perto as intermináveis manadas de gnus, zebras e búfalos pastando contra o pano de fundo das imponentes paredes da cratera foi uma das experiências mais emocionantes da minha vida.",
+        "desc_es": "Acertadamente llamado el Jardín del Edén de África, el fabuloso Cráter de Ngorongoro es la caldera volcánica inactiva, intacta y sin rellenar más grande del mundo, formada cuando un volcán gigante explotó y colapsó sobre sí mismo hace casi 2,5 millones de años. Esta Maravilla deslumbrante, merecidamente Patrimonio Mundial de la UNESCO desde 1979, abarca 260 km² y tiene 600 m de profundidad, con un único ecosistema completo donde habitan unos 25.000 animales, incluyendo una de las concentraciones más densas de leones y otros depredadores de África, además del elusivo rinoceronte negro. Descender al cráter al amanecer, con la niebla todavía aferrada a sus empinadas paredes boscosas, se sintió como entrar en un antiquísimo mundo perdido en el tiempo. Observar tan de cerca las interminables manadas de ñus, cebras y búfalos pastando contra el telón de fondo de las imponentes paredes del cráter fue una de las experiencias más emocionantes de mi vida.",
+        "lat": -3.18,
+        "lng": 35.59,
+        "images": [
+            "210_01.webp",
+            "210_02.webp",
+            "210_03.webp",
+            "210_04.webp",
+            "210_05.webp",
+            "210_06.webp",
+            "210_07.webp",
+            "210_08.webp",
+            "210_09.webp",
+            "210_10.webp",
+            "210_11.webp",
+            "210_12.webp",
+            "210_13.webp",
+            "210_14.webp",
+            "210_15.webp",
+            "210_16.webp",
+            "210_17.webp",
+            "210_18.webp",
+            "210_19.webp",
+            "210_20.webp",
+            "210_21.webp",
+            "210_22.webp",
+            "210_23.webp",
+            "210_24.webp",
+            "210_25.webp",
+            "210_26.webp",
+            "210_27.webp",
+            "210_28.webp",
+            "210_29.webp",
+            "210_30.webp",
+            "210_31.webp",
+            "210_32.webp",
+            "210_33.webp",
+            "210_34.webp",
+            "210_35.webp",
+            "210_36.webp",
+            "210_37.webp",
+            "210_38.webp",
+            "210_39.webp",
+            "210_40.webp"
+        ],
+        "videos": [
+            "210_01.webm",
+            "210_02.webm",
+            "210_03.webm",
+            "210_04.webm",
+            "210_05.webm",
+            "210_06.webm",
+            "210_07.webm",
+            "210_08.webm",
+            "210_09.webm",
+            "210_10.webm",
+            "210_11.webm",
+            "210_12.webm"
+        ],
+        "media_order": [
+            "210_01.webp",
+            "210_02.webp",
+            "210_03.webp",
+            "210_04.webp",
+            "210_05.webp",
+            "210_01.webm",
+            "210_06.webp",
+            "210_07.webp",
+            "210_02.webm",
+            "210_08.webp",
+            "210_09.webp",
+            "210_10.webp",
+            "210_11.webp",
+            "210_12.webp",
+            "210_03.webm",
+            "210_04.webm",
+            "210_13.webp",
+            "210_14.webp",
+            "210_15.webp",
+            "210_16.webp",
+            "210_17.webp",
+            "210_18.webp",
+            "210_19.webp",
+            "210_20.webp",
+            "210_21.webp",
+            "210_22.webp",
+            "210_05.webm",
+            "210_06.webm",
+            "210_07.webm",
+            "210_23.webp",
+            "210_08.webm",
+            "210_24.webp",
+            "210_25.webp",
+            "210_26.webp",
+            "210_27.webp",
+            "210_28.webp",
+            "210_29.webp",
+            "210_30.webp",
+            "210_31.webp",
+            "210_09.webm",
+            "210_10.webm",
+            "210_32.webp",
+            "210_33.webp",
+            "210_34.webp",
+            "210_35.webp",
+            "210_36.webp",
+            "210_37.webp",
+            "210_38.webp",
+            "210_11.webm",
+            "210_39.webp",
+            "210_40.webp",
+            "210_12.webm"
+        ],
+        "song_name": "Song Of Forgiveness — Saint Of Sin",
+        "region": "Africa",
+        "visited_en": "December 2023",
+        "visited_es": "Diciembre 2023",
+        "visited_pt": "Dezembro 2023",
+        "wiki_en": "https://en.wikipedia.org/wiki/Ngorongoro_Crater",
+        "wiki_pt": "https://pt.wikipedia.org/wiki/Cratera_de_Ngorongoro",
+        "wiki_es": "https://es.wikipedia.org/wiki/Cr%C3%A1ter_del_Ngorongoro",
+        "is_unesco": "yes",
+        "unesco_url": "https://whc.unesco.org/en/list/39",
+        "captions": {
+            "210_01.webp": {
+                "en": "Ngorongoro Crater ranks right up there among Africa’s must-visit wildlife destinations, and it is often called the Eighth Wonder of the World. But as wonderful as the views are from above, the real magic happens when you get down inside and drive among an unparalleled concentration of wildlife, including the highest density of both lions and overall predators in Africa. One of the continent's premier attractions, this renowned natural wonder is deservedly a UNESCO World Heritage Site.",
+                "pt": "A Cratera de Ngorongoro está entre os destinos de vida selvagem mais imperdíveis da África, e muitas vezes é chamada de Oitava Maravilha do Mundo. Mas por mais maravilhosas que sejam as vistas de cima, a verdadeira magia acontece quando você desce até lá dentro e dirige em meio a uma concentração incomparável de animais selvagens, incluindo a maior densidade tanto de leões quanto de predadores em geral de toda a África. Uma das principais atrações do continente, essa renomada maravilha natural é, com toda justiça, Patrimônio Mundial da UNESCO.",
+                "es": "El Cráter de Ngorongoro está entre los destinos de vida silvestre imprescindibles de África, y muchas veces se le llama la Octava Maravilla del Mundo. Pero por más maravillosas que sean las vistas desde arriba, la verdadera magia ocurre cuando bajas hasta adentro y conduces en medio de una concentración incomparable de vida silvestre, incluyendo la mayor densidad tanto de leones como de depredadores en general de toda África. Una de las principales atracciones del continente, esta reconocida maravilla natural es, merecidamente, Patrimonio de la Humanidad de la UNESCO."
+            },
+            "210_02.webp": {
+                "en": "The night before visiting the iconic crater, we slept at a classic and fitting campsite with luxurious individual tents.",
+                "pt": "Na noite anterior à visita à icônica cratera, dormimos em um camping clássico e apropriado, com luxuosas barracas individuais.",
+                "es": "La noche anterior a la visita al icónico cráter, dormimos en un clásico y apropiado camping con lujosas carpas individuales."
+            },
+            "210_03.webp": {
+                "en": "Lodoare Gate, the entrance to the Ngorongoro Conservation Area (NCA).",
+                "pt": "Portão de Lodoare, a entrada da Área de Conservação de Ngorongoro (NCA).",
+                "es": "Puerta de Lodoare, la entrada al Área de Conservación de Ngorongoro (NCA)."
+            },
+            "210_04.webp": {
+                "en": "Lodoare Gate, the entrance to the Ngorongoro Conservation Area (NCA).",
+                "pt": "Portão de Lodoare, a entrada da Área de Conservação de Ngorongoro (NCA).",
+                "es": "Puerta de Lodoare, la entrada al Área de Conservación de Ngorongoro (NCA)."
+            },
+            "210_05.webp": {
+                "en": "Lodoare Gate, the entrance to the Ngorongoro Conservation Area (NCA). Visiting here can be an expensive (if infinitely rewarding) proposition. If you're here as part of a pre-paid organised tour, the costs will likely be absorbed into the fees you paid for the overall trip.",
+                "pt": "Portão de Lodoare, a entrada para a Área de Conservação de Ngorongoro (NCA). Visitar esse lugar pode ser uma proposta cara (ainda que infinitamente recompensadora). Se você estiver aqui como parte de um tour organizado e pré-pago, os custos provavelmente já estarão incluídos nas taxas que você pagou pela viagem completa.",
+                "es": "Puerta de Lodoare, la entrada al Área de Conservación de Ngorongoro (NCA). Visitar este lugar puede ser una propuesta costosa (aunque infinitamente gratificante). Si estás aquí como parte de un tour organizado y prepagado, es probable que los costos ya estén incluidos en las tarifas que pagaste por el viaje completo."
+            },
+            "210_01.webm": {
+                "en": "From the Lodoare entrance gate, the road climbs steeply up through the thick montane forest to a T-junction and Heroes’ Point, from which you get your first, mind-blowing view of the crater itself. ",
+                "pt": "A partir do portão de entrada de Lodoare, a estrada sobe de forma íngreme por uma densa floresta montana até chegar a um cruzamento em T e ao Heroes' Point, de onde eu tenho minha primeira vista alucinante da própria cratera.",
+                "es": "Desde la puerta de entrada de Lodoare, el camino sube de forma empinada a través del denso bosque montano hasta llegar a una bifurcación en T y al Heroes' Point, desde donde tengo mi primera vista alucinante del propio cráter."
+            },
+            "210_06.webp": {
+                "en": "From the top, it is impossible to see the animals down on the plains without binoculars, but the ever-changing play of light across the flowing grasslands can be hypnotic.",
+                "pt": "Lá do alto, é impossível ver os animais nas planícies sem binóculos, mas o jogo de luz sempre em mudança sobre as pastagens ondulantes pode ser hipnotizante.",
+                "es": "Desde arriba, es imposible ver a los animales en las llanuras sin binoculares, pero el juego de luz siempre cambiante sobre los pastizales ondulantes puede ser hipnotizante."
+            },
+            "210_07.webp": {
+                "en": "Believed to have formed some 2 million years ago, the Crater harbors an astonishing variety of landscapes—forests, peaks, craters, valleys, rivers, lakes, and plains—including the world-famous Olduvai Gorge, where some of our earliest human ancestors once hunted and gathered.",
+                "pt": "Acredita-se que tenha se formado há cerca de 2 milhões de anos, e a Cratera abriga uma variedade impressionante de paisagens—florestas, picos, crateras, vales, rios, lagos e planícies—incluindo o mundialmente famoso Desfiladeiro de Olduvai, onde alguns dos nossos primeiros ancestrais humanos já caçaram e coletaram alimentos.",
+                "es": "Se cree que se formó hace unos 2 millones de años, y el Cráter alberga una variedad asombrosa de paisajes—bosques, picos, cráteres, valles, ríos, lagos y llanuras—incluyendo la mundialmente famosa Garganta de Olduvai, donde algunos de nuestros primeros ancestros humanos alguna vez cazaron y recolectaron alimentos."
+            },
+            "210_11.webp": {
+                "en": "Although this lush highland forest looks exactly like a rain forest, it’s not. It’s a mist forest, which depends on a regular and abundant amount of mist and drizzle. If you look closely enough, you’ll see particles of mist swirling like raindrops among the ancient trees.",
+                "pt": "Embora esta exuberante floresta de altitude pareça exatamente uma floresta tropical, não é. É uma floresta de neblina, que depende de uma quantidade regular e abundante de neblina e garoa. Se você olhar com atenção suficiente, verá partículas de neblina rodopiando como gotas de chuva entre as árvores centenárias.",
+                "es": "Aunque este exuberante bosque de altura se ve exactamente como una selva tropical, no lo es. Es un bosque de niebla, que depende de una cantidad regular y abundante de neblina y llovizna. Si miras con suficiente atención, verás partículas de niebla arremolinándose como gotas de lluvia entre los árboles centenarios."
+            },
+            "210_12.webp": {
+                "en": "Perhaps the truest indication of how busy the crater can get is that the two main access roads operate as a one-way system. The crater is open only between 6 am and 6 pm, and most of us tourists prefer to spend the whole day there.",
+                "pt": "Talvez o maior indício de quão movimentada a cratera pode ficar seja o fato de as duas principais estradas de acesso funcionarem em sistema de mão única. A cratera só fica aberta das 6h às 18h, e a maioria de nós, turistas, prefere passar o dia inteiro por lá.",
+                "es": "Quizás la mejor señal de lo concurrido que puede estar el cráter es que los dos caminos de acceso principales funcionan como un sistema de un solo sentido. El cráter solo abre de 6 am a 6 pm, y la mayoría de nosotros, los turistas, preferimos pasar el día entero dentro del cráter."
+            },
+            "210_03.webm": {
+                "en": "This is the main descent road that twists down the western wall, near the Seneto Springs, used by the Maasai to water their cattle. The crater floor is a true Shangri-La, one of the most densely crowded game areas in the world, home to an estimated 30,000 animals.",
+                "pt": "Esta é a principal estrada de descida que serpenteia pela parede oeste, perto das Nascentes de Seneto, usadas pelos Maasai para dar água ao gado. O chão da cratera é um verdadeiro Shangri-Lá, uma das áreas de vida selvagem mais densamente povoadas do mundo, lar de cerca de 30.000 animais.",
+                "es": "Este es el camino principal de descenso que serpentea por la pared occidental, cerca de los Manantiales de Seneto, utilizados por los Maasái para dar de beber a su ganado. El piso del cráter es un verdadero Shangri-Lá, una de las áreas de vida silvestre más densamente pobladas del mundo, hogar de aproximadamente 30.000 animales."
+            },
+            "210_04.webm": {
+                "en": "Because it is enclosed and the flat crater floor is largely made up of open grassland, it is easy to police, with the result that this is a stronghold for endangered species including black rhino and, increasingly, cheetah. ",
+                "pt": "Como é fechada e o fundo plano da cratera é formado principalmente por pastagens abertas, é fácil de fiscalizar, o que faz dela um refúgio para espécies ameaçadas, incluindo o rinoceronte-negro e, cada vez mais, a chita.",
+                "es": "Como está cerrado y el fondo plano del cráter está compuesto en gran parte por pastizales abiertos, es fácil de vigilar, lo que lo convierte en un bastión para especies en peligro de extinción, incluyendo el rinoceronte negro y, cada vez más, el guepardo."
+            },
+            "210_13.webp": {
+                "en": "Many Maasai boys spend their days hanging around on the roadside dressed in their full tribal finery, waiting for people to take their picture. This is technically illegal in the Conservation Area. ",
+                "pt": "Muitos meninos maasai passam os dias por ali, à beira da estrada, vestidos com toda a sua indumentária tribal, esperando que as pessoas tirem fotos deles. Isso é, tecnicamente, ilegal na Área de Conservação.",
+                "es": "Muchos chicos masái pasan sus días merodeando al borde del camino, vestidos con todo su atuendo tribal, esperando a que la gente les tome fotos. Esto es, técnicamente, ilegal en el Área de Conservación."
+            },
+            "210_14.webp": {
+                "en": "Ngorongoro is a Maasai word; some say it mimics the clatter of cowbells; others say that it is a traditional name for a type of bowl, similar in shape to the crater. The Maasai are the traditional owners of the area, although they are relative newcomers, having forced the Mbulu and Datoga out around 200 years ago.",
+                "pt": "Ngorongoro é uma palavra maasai; alguns dizem que imita o som dos sinos de gado; outros dizem que é um nome tradicional para um tipo de tigela, parecida em formato com a cratera. Os maasai são os donos tradicionais da área, embora sejam relativamente recém-chegados, tendo expulsado os mbulu e os datoga de lá há cerca de 200 anos.",
+                "es": "Ngorongoro es una palabra maasai; algunos dicen que imita el sonido de los cencerros del ganado; otros dicen que es un nombre tradicional para un tipo de cuenco, parecido en forma al cráter. Los maasai son los dueños tradicionales de la zona, aunque son relativamente recién llegados, habiendo expulsado a los mbulu y los datoga de allí hace unos 200 años."
+            },
+            "210_15.webp": {
+                "en": "A small herd of buffalo grazes quietly on the vast, lush crater floor, with a lone safari vehicle just a speck in the distance.",
+                "pt": "Um pequeno grupo de búfalos pasta tranquilamente na vasta e exuberante planície da cratera, com um veículo de safári solitário quase imperceptível ao longe.",
+                "es": "Una pequeña manada de búfalos pasta tranquilamente en la vasta y exuberante llanura del cráter, con un solitario vehículo de safari casi imperceptible a lo lejos."
+            },
+            "210_16.webp": {
+                "en": "The Ngorongoro Crater lies in a cluster of other volcanoes (sometimes seen rather ominously smoking) that borders the Serengeti National Park to the north and west. It’s actually a collapsed volcano or caldera. The original volcano, which may have been higher than Kilimanjaro, collapsed in on itself over time and now forms a perfect basin. Once inside you’ll feel like you’re at the bottom of a deep soup bowl with very steep sides.",
+                "pt": "A Cratera de Ngorongoro fica em um aglomerado de outros vulcões (às vezes vistos soltando fumaça de um jeito meio sinistro) que faz fronteira com o Parque Nacional do Serengeti ao norte e a oeste. Na verdade, é um vulcão colapsado, uma caldeira. O vulcão original, que pode ter sido mais alto que o Kilimanjaro, foi desabando sobre si mesmo com o tempo e hoje forma uma bacia perfeita. Uma vez lá dentro, você vai se sentir como se estivesse no fundo de uma tigela de sopa bem funda, com paredes muito íngremes.",
+                "es": "El Cráter de Ngorongoro se encuentra en un grupo de otros volcanes (a veces vistos echando humo de forma bastante inquietante) que bordea el Parque Nacional Serengeti al norte y al oeste. En realidad, es un volcán colapsado o caldera. El volcán original, que pudo haber sido más alto que el Kilimanjaro, fue colapsando sobre sí mismo con el tiempo y ahora forma una cuenca perfecta. Una vez adentro, vas a sentir que estás en el fondo de un tazón de sopa bien profundo, con paredes muy empinadas."
+            },
+            "210_17.webp": {
+                "en": "There are no giraffe, topis, or impala in the crater – they find it too difficult to negotiate the cliffs, and there is insufficient grazing for large herds of antelope. The usual prey animals are wildebeest, zebra, and buffalo.",
+                "pt": "Não há girafas, topis ou impalas na cratera – eles acham muito difícil enfrentar os penhascos, e não há pasto suficiente para grandes rebanhos de antílopes. Os animais de presa mais comuns são gnus, zebras e búfalos.",
+                "es": "No hay jirafas, topis ni impalas en el cráter – les resulta demasiado difícil sortear los acantilados, y no hay suficiente pastura para grandes manadas de antílopes. Los animales de presa habituales son ñus, cebras y búfalos."
+            },
+            "210_19.webp": {
+                "en": "A lone wildebeest sauntered right across our path as we watched from the safari jeep, utterly unbothered by our presence.",
+                "pt": "Um gnu solitário atravessou bem na nossa frente enquanto observávamos do jipe de safári, completamente indiferente à nossa presença.",
+                "es": "Un ñu solitario cruzó justo frente a nosotros mientras observábamos desde el jeep de safari, totalmente indiferente a nuestra presencia."
+            },
+            "210_21.webp": {
+                "en": "A restorative nap after the delicious lunch.",
+                "pt": "Uma soneca reparadora depois do suculento almoço.",
+                "es": "Una siesta reparadora después del suculento almuerzo."
+            },
+            "210_22.webp": {
+                "en": "You can see here a pride of bloated lions lying on their backs, paws in the air, stuffed and totally damaging their noble image as the King of Beasts.",
+                "pt": "Dá pra ver aqui um bando de leões empanturrados deitados de costas, com as patas pro alto, cheios de comida e destruindo totalmente a imagem nobre deles como Reis da Selva.",
+                "es": "Aquí se puede ver a un grupo de leones hinchados tirados de espaldas, con las patas en el aire, repletos de comida y arruinando totalmente su noble imagen como Reyes de la Selva."
+            },
+            "210_06.webm": {
+                "en": "Our convoy of safari jeeps wound through a striking gully of red and black volcanic earth, its layered walls looking almost otherworldly in the sunlight.",
+                "pt": "Nosso comboio de jipes de safári serpenteou por um vale impressionante de terra vulcânica vermelha e preta, com paredes em camadas que pareciam quase de outro mundo sob o sol.",
+                "es": "Nuestra caravana de jeeps de safari serpenteó por una llamativa quebrada de tierra volcánica roja y negra, con paredes en capas que parecían casi de otro mundo bajo el sol."
+            },
+            "210_07.webm": {
+                "en": "Lions sleeping up close and personal!",
+                "pt": "Leões dormindo bem de pertinho!",
+                "es": "¡Leones durmiendo bien de cerca!"
+            },
+            "210_26.webp": {
+                "en": "The crater is thought to support the world’s densest populations of lions and spotted hyenas, and it is here that researchers first realised that, contrary to popular perceptions, lions will scavenge hyena kills as often as theirs are scavenged by hyenas.",
+                "pt": "Acredita-se que a cratera abriga as populações mais densas do mundo de leões e hienas-malhadas, e foi aqui que pesquisadores perceberam pela primeira vez que, ao contrário do que se pensa popularmente, os leões saqueiam as presas das hienas com a mesma frequência com que têm as suas saqueadas por elas.",
+                "es": "Se cree que el cráter alberga las poblaciones más densas del mundo de leones y hienas manchadas, y fue aquí donde los investigadores se dieron cuenta por primera vez de que, contrariamente a la percepción popular, los leones carroñean las presas de las hienas con la misma frecuencia con que las suyas son carroñeadas por ellas."
+            },
+            "210_28.webp": {
+                "en": "Birdlife is also spectacular in the crater, with some endemic species: the Rufous-tailed weaver, Schalow’s wheatear, and large flocks of the incredibly beautiful crowned cranes. Because this is a continuous killing ground, you’ll quickly become a vulture expert.",
+                "pt": "A vida das aves também é espetacular na cratera, com algumas espécies endêmicas: o tecelão-de-cauda-ruiva, a fasciante de Schalow, e grandes bandos dos incrivelmente belos grous-coroados. Como este é um terreno de caça contínuo, você rapidamente vai virar um especialista em abutres.",
+                "es": "La vida de las aves también es espectacular en el cráter, con algunas especies endémicas: el tejedor de cola rufa, la collalba de Schalow, y grandes bandadas de las increíblemente hermosas grullas coronadas. Como este es un terreno de caza continuo, rápidamente te convertirás en un experto en buitres."
+            },
+            "210_29.webp": {
+                "en": "A quiet watering hole with a line of dark storks wading along the shore, the crater's rim rising hazy in the distance.",
+                "pt": "Um bebedouro tranquilo com uma fileira de cegonhas escuras vadeando pela margem, com a borda da cratera erguendo-se nebulosa ao fundo.",
+                "es": "Un tranquilo abrevadero con una fila de cigüeñas oscuras vadeando por la orilla, con el borde del cráter elevándose brumoso a lo lejos."
+            },
+            "210_30.webp": {
+                "en": "Around 20% of the wildebeest and zebras migrate annually between the crater and the Serengeti.",
+                "pt": "Cerca de 20% dos gnus e zebras migram anualmente entre a cratera e o Serengeti.",
+                "es": "Alrededor del 20% de los ñus y cebras migran anualmente entre el cráter y el Serengeti."
+            },
+            "210_31.webp": {
+                "en": "Our safari jeeps crawled along the dusty crater floor track as a distant herd of buffalo grazed peacefully against the vast grassy plain, the misty crater walls standing guard in the background.",
+                "pt": "Nossos jipes de safári seguiam devagar pela trilha empoeirada no fundo da cratera, enquanto uma manada distante de búfalos pastava tranquilamente na vasta planície verde, com as paredes enevoadas da cratera ao fundo.",
+                "es": "Nuestros jeeps de safari avanzaban lentamente por el camino polvoriento en el fondo del cráter, mientras una manada distante de búfalos pastaba tranquilamente en la vasta llanura verde, con las paredes brumosas del cráter como telón de fondo."
+            },
+            "210_34.webp": {
+                "en": "The Ngoitokitok Picnic Area is where most of the drivers stop for lunch. There are restrooms, and it is allowed to get out of the car for pictures. In this lake lives a huge Hippo family. Nearly every day you have a high chance of spotting them next to your lunch break, but I couldn't get any of them.",
+                "pt": "A Área de Piquenique Ngoitokitok é onde a maioria dos motoristas para para almoçar. Há banheiros, e é permitido sair do carro para tirar fotos. Nesse lago vive uma enorme família de hipopótamos. Quase todos os dias você tem grandes chances de avistá-los bem perto da sua pausa para o almoço, mas eu não consegui ver nenhum deles.",
+                "es": "El Área de Picnic Ngoitokitok es donde la mayoría de los conductores se detienen para almorzar. Hay baños, y está permitido bajarse del auto para tomar fotos. En ese lago vive una enorme familia de hipopótamos. Casi todos los días tienes muchas posibilidades de verlos justo al lado de tu pausa para almorzar, pero yo no logré ver ninguno."
+            },
+            "210_35.webp": {
+                "en": "Ngoitokitok Picnic Area,",
+                "pt": "Área de Piquenique Ngoitokitok,",
+                "es": "Área de Picnic Ngoitokitok,"
+            },
+            "210_36.webp": {
+                "en": "There are two picnic and toilet spots: Lerai Forest and Ngoitokitok Springs in the southeast (photo). At the latter, watch out for the dive-bombing black kites, which have discovered that chicken sandwiches taste better and are easier to catch than mice.",
+                "pt": "Há dois pontos de piquenique e banheiro: Lerai Forest e Ngoitokitok Springs, no sudeste (foto). Neste último, cuidado com os milhafres-pretos que mergulham em voo rasante — eles descobriram que sanduíches de frango são mais saborosos e mais fáceis de pegar do que ratos.",
+                "es": "Hay dos sitios para picnic y baños: Lerai Forest y Ngoitokitok Springs, al sureste (foto). En este último, cuidado con los milanos negros que se lanzan en picada, pues han descubierto que los sándwiches de pollo saben mejor y son más fáciles de atrapar que los ratones."
+            },
+            "210_38.webp": {
+                "en": "The critically endangered black rhino – around 30 inhabit the crater floor.",
+                "pt": "O rinoceronte-negro, criticamente ameaçado de extinção – cerca de 30 deles habitam o fundo da cratera.",
+                "es": "El rinoceronte negro, en peligro crítico de extinción – alrededor de 30 habitan el fondo del cráter."
+            },
+            "210_39.webp": {
+                "en": "This is the reason for all this abundance of wildlife in the crater: the ubiquitous presence of water, both from the permanent springs that sustain the swamps and the permanent streams and rivers fed by runoff from the crater-rim forests.",
+                "pt": "Esse é o motivo de toda essa abundância de vida selvagem na cratera: a presença onipresente da água, tanto das nascentes permanentes que sustentam os pântanos quanto dos córregos e rios perenes alimentados pelo escoamento das florestas na borda da cratera.",
+                "es": "Esta es la razón de toda esta abundancia de vida silvestre en el cráter: la presencia omnipresente del agua, tanto de los manantiales permanentes que sostienen los pantanos como de los arroyos y ríos perennes alimentados por la escorrentía de los bosques del borde del cráter."
+            },
+            "210_40.webp": {
+                "en": "The Crater floor, dominated by a huge flamingo-filled alkaline lake, holds the highest concentration of predators in the world—lions, hyenas, jackals, and leopards.",
+                "pt": "O fundo da Cratera, dominado por um enorme lago alcalino repleto de flamingos, abriga a maior concentração de predadores do mundo — leões, hienas, chacais e leopardos.",
+                "es": "El fondo del Cráter, dominado por un enorme lago alcalino repleto de flamencos, alberga la mayor concentración de depredadores del mundo: leones, hienas, chacales y leopardos."
+            },
+            "210_12.webm": {
+                "en": "Time to leave the wonderful crater before they close the gates. An unforgettable experience that will stay burned into my mind forever.",
+                "pt": "Hora de sair da maravilhosa cratera antes que fechem os portões. Uma experiência inesquecível que ficará gravada a fogo nas minhas retinas.",
+                "es": "Hora de salir del maravilloso cráter antes de que cierren los portones. Una experiencia inolvidable que quedará grabada a fuego en mis retinas."
+            }
+        }
     }
 ]
