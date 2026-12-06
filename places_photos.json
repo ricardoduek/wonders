@@ -280,6 +280,28 @@
       }
     ]
   },
+  "CROATIA": {
+    "Zagreb": [
+      {
+        "file": "croatia_zagreb.webp"
+      }
+    ],
+    "Dubrovnik": [
+      {
+        "file": "croatia_dubrovnik.webp"
+      }
+    ],
+    "Split": [
+      {
+        "file": "croatia_split.webp"
+      }
+    ],
+    "Trogir": [
+      {
+        "file": "croatia_trogir.webp"
+      }
+    ]
+  },
   "FRANCE": {
     "Biarritz": [
       {
@@ -323,6 +345,13 @@
       }
     ]
   },
+  "MONTENEGRO": {
+    "Kotor": [
+      {
+        "file": "montenegro_kotor.webp"
+      }
+    ]
+  },
   "PUERTO RICO": {
     "San Juan": [
       {
@@ -354,6 +383,13 @@
           "pt": "Praça da Liberdade com a Prefeitura de Novi Sad.",
           "es": "Plaza de la Libertad con el Ayuntamiento de Novi Sad."
         }
+      }
+    ]
+  },
+  "SLOVENIA": {
+    "Ljubljana": [
+      {
+        "file": "slovenia_ljubljana.webp"
       }
     ]
   },
