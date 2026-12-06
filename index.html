@@ -449,6 +449,25 @@
         .city-detail-item.capital { background: rgba(197,160,89,0.09); border: 1px solid rgba(197,160,89,0.4); border-radius: 0; padding: 5px 8px 5px 6px; }
         .city-detail-item.capital .city-detail-name { color: #fff; font-weight: 600; letter-spacing: 0.3px; }
         .city-detail-item.capital .city-detail-num { color: var(--gold); }
+        .city-detail-photo-note { padding: 12px 28px 0; font-size: 12px; letter-spacing: 0.5px; color: var(--gold); font-family: 'Inter', sans-serif; line-height: 1.5; }
+        .city-detail-photo-note i { margin-right: 8px; }
+        .city-detail-item.has-photo { cursor: pointer; }
+        .city-detail-item.has-photo .city-detail-name { color: var(--gold); }
+        .city-detail-item.has-photo:hover { background: rgba(197,160,89,0.12); }
+        .city-detail-cam { font-size: 0.72em; margin-left: 8px; opacity: 0.9; }
+        .place-photo-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 10001; display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; }
+        .place-photo-box { position: relative; background: #080808; border: 1px solid var(--gold); box-shadow: 0 0 60px rgba(197,160,89,0.2); width: min(92vw, 1000px); max-height: 94vh; display: flex; flex-direction: column; }
+        .place-photo-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 18px 26px 14px; border-bottom: 1px solid #1a1a1a; }
+        .place-photo-name { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--gold); font-weight: 300; line-height: 1.1; margin: 0; }
+        .place-photo-country { margin-top: 6px; font-size: 11px; letter-spacing: 3px; color: var(--grey); text-transform: uppercase; font-family: 'Inter', sans-serif; display: flex; align-items: center; gap: 8px; }
+        .place-photo-stage { position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; background: #000; padding: 10px; overflow: hidden; }
+        .place-photo-img { max-width: 100%; max-height: 70vh; object-fit: contain; display: block; }
+        .place-photo-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; background: rgba(0,0,0,0.65); border: 1px solid var(--gold); color: var(--gold); cursor: pointer; font-size: 1rem; z-index: 2; }
+        .place-photo-nav.prev { left: 12px; } .place-photo-nav.next { right: 12px; }
+        .place-photo-nav:hover { background: rgba(197,160,89,0.18); }
+        .place-photo-caption { padding: 12px 26px 4px; font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; color: #ddd; font-style: italic; text-align: center; line-height: 1.4; }
+        .place-photo-count { padding: 6px 26px 14px; text-align: center; font-size: 10px; letter-spacing: 3px; color: var(--grey); font-family: 'Inter', sans-serif; }
+        @media (max-width: 768px) { .place-photo-overlay { padding: 8px; } .place-photo-box { width: 98vw; } .place-photo-head { padding: 12px 14px 10px; } .place-photo-name { font-size: 1.6rem; } .place-photo-img { max-height: 58vh; } .place-photo-nav { width: 36px; height: 36px; } .place-photo-nav.prev { left: 6px; } .place-photo-nav.next { right: 6px; } .place-photo-caption { font-size: 1.1rem; padding: 10px 14px 2px; } .city-detail-photo-note { padding: 10px 14px 0; } }
 
         /* ── About Me Modal ── */
         .aboutme-modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.97); z-index: 9999; display: flex; align-items: center; justify-content: center; }
@@ -2072,14 +2091,36 @@
                 </div>
                 <button class="city-detail-close" @click="selectedCityCountry = null">&times;</button>
             </div>
+            <div class="city-detail-photo-note" v-if="placePhotoList(selectedCityCountry.name).length"><i class="fa-solid fa-camera"></i>{{ content[lang].placesPhotoNote }}</div>
             <div class="city-detail-list"
                 :style="isMobile ? {} : { gridTemplateRows: 'repeat(' + Math.ceil(getCities(selectedCityCountry.name).length / 3) + ', auto)' }">
                 <div v-for="(city, idx) in getCities(selectedCityCountry.name)" :key="idx"
-                    :class="['city-detail-item', isCapital(city, selectedCityCountry.name) ? 'capital' : '']">
+                    :class="['city-detail-item', isCapital(city, selectedCityCountry.name) ? 'capital' : '', hasPlacePhoto(selectedCityCountry.name, city) ? 'has-photo' : '']"
+                    @click="hasPlacePhoto(selectedCityCountry.name, city) && openPlacePhoto(selectedCityCountry, city)">
                     <span class="city-detail-num">{{ idx + 1 }}</span>
-                    <span class="city-detail-name">{{ city }}</span>
+                    <span class="city-detail-name">{{ city }}<i v-if="hasPlacePhoto(selectedCityCountry.name, city)" class="fa-solid fa-camera city-detail-cam"></i></span>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- Place photo window (third layer, above the list of places) -->
+    <div v-if="placePhotoView && placePhotoCurrent" class="place-photo-overlay" @click.self="closePlacePhoto">
+        <div class="place-photo-box">
+            <div class="place-photo-head">
+                <div>
+                    <h3 class="place-photo-name">{{ placePhotoView.city }}</h3>
+                    <div class="place-photo-country"><span :class="['fi', 'fi-' + placePhotoView.country.code]"></span>{{ placePhotoView.country.name }}</div>
+                </div>
+                <button class="city-detail-close" @click="closePlacePhoto">&times;</button>
+            </div>
+            <div class="place-photo-stage">
+                <button v-if="placePhotoCurrent.total > 1" class="place-photo-nav prev" @click="placePhotoNav(-1)">&#9664;</button>
+                <img class="place-photo-img" :key="placePhotoCurrent.src" :src="placePhotoCurrent.src" :alt="placePhotoView.city">
+                <button v-if="placePhotoCurrent.total > 1" class="place-photo-nav next" @click="placePhotoNav(1)">&#9654;</button>
+            </div>
+            <div class="place-photo-caption" v-if="placePhotoCurrent.caption">{{ placePhotoCurrent.caption }}</div>
+            <div class="place-photo-count" v-if="placePhotoCurrent.total > 1">{{ placePhotoCurrent.pos }} / {{ placePhotoCurrent.total }}</div>
         </div>
     </div>
 
@@ -3226,7 +3267,7 @@ createApp({
             // never mixed with Wonder songs or the Random Song feature above).
             randomBgSongFiles: [], randomBgPlaying: false, randomBgTitle: '', randomBgArtist: '', _randomBgAudio: null, randomBgVolume: 0.7, randomBgMuted: false,
             slideshowPaused: false, _slideshowRaf: null, _slideshowStart: null, _slideshowElapsed: 0,
-            selectedCityCountry: null, shareStatus: null,
+            selectedCityCountry: null, shareStatus: null, placesPhotos: {}, placePhotoView: null,
             trips: [], selectedTrip: null, openYearGroups: new Set(),
             mediaBase: 'https://media.ricardoduek.com/',
             // Local testing before rclone-ing to R2: whether you're running a Python
@@ -3652,7 +3693,7 @@ createApp({
                     statsVisitedByYou: "visited by you",
                     beenThereBtn: "Been there", beenThereDone: "✓ Been there", beenThereConfirmMsg: "Remove from your visited list?", beenThereYes: "Yes, remove", beenThereNo: "Keep it",
                     seeTimeline: "See my wonders timeline", timelineTitle: "My Wonders Timeline", timelineUndated: "Date Unknown",
-                    citiesTitle: "Cities & Places Visited", citiesHint: "Click on a country to see all cities & places visited", citiesLabel: "cities & places",
+                    citiesTitle: "Cities & Places Visited", citiesHint: "Click on a country to see all cities & places visited", citiesLabel: "cities & places", placesPhotoNote: "Places marked with a camera have a photo: click on them to see it.",
                     seeAboutMe: "About me",
                     seeMusic: "See the music list",
                     musicTitle: "The Music List", randomPhotoNext: "Next Photo", randomVideoNext: "Next Video", randomSongNext: "Next Song", randomSongPlay: "Continuous Play", randomSongStop: "Stop", randomSongMute: "Mute", randomSongUnmute: "Unmute", randomSongSeeWonder: "See Wonder",
@@ -3757,7 +3798,7 @@ createApp({
                     statsVisitedByYou: "visitadas por você",
                     beenThereBtn: "Já estive aqui", beenThereDone: "✓ Já estive aqui", beenThereConfirmMsg: "Remover da sua lista de visitas?", beenThereYes: "Sim, remover", beenThereNo: "Manter",
                     seeTimeline: "Ver linha do tempo das maravilhas", timelineTitle: "Linha do Tempo das Maravilhas", timelineUndated: "Data Desconhecida",
-                    citiesTitle: "Cidades e Lugares Visitados", citiesHint: "Clique num país para ver todas as cidades e lugares visitados", citiesLabel: "cidades e lugares",
+                    citiesTitle: "Cidades e Lugares Visitados", citiesHint: "Clique num país para ver todas as cidades e lugares visitados", citiesLabel: "cidades e lugares", placesPhotoNote: "Os lugares marcados com uma câmera têm uma foto: clique neles para vê-la.",
                     seeAboutMe: "Ver meu perfil",
                     seeMusic: "Ver a lista de músicas",
                     musicTitle: "A Lista de Músicas", randomPhotoNext: "Próxima Foto", randomVideoNext: "Próximo Vídeo", randomSongNext: "Próxima Música", randomSongPlay: "Tocar Contínuo", randomSongStop: "Parar", randomSongMute: "Mudo", randomSongUnmute: "Ativar Som", randomSongSeeWonder: "Ver Maravilha",
@@ -3859,7 +3900,7 @@ createApp({
                     statsVisitedByYou: "visitadas por ti",
                     beenThereBtn: "Ya estuve aquí", beenThereDone: "✓ Ya estuve aquí", beenThereConfirmMsg: "¿Quitar de tu lista de visitas?", beenThereYes: "Sí, quitar", beenThereNo: "Conservar",
                     seeTimeline: "Ver línea de tiempo de maravillas", timelineTitle: "Línea de Tiempo de Maravillas", timelineUndated: "Fecha Desconocida",
-                    citiesTitle: "Ciudades y Lugares Visitados", citiesHint: "Haz clic en un país para ver todas las ciudades y lugares visitados", citiesLabel: "ciudades y lugares",
+                    citiesTitle: "Ciudades y Lugares Visitados", citiesHint: "Haz clic en un país para ver todas las ciudades y lugares visitados", citiesLabel: "ciudades y lugares", placesPhotoNote: "Los lugares marcados con una cámara tienen una foto: haz clic en ellos para verla.",
                     seeAboutMe: "Ver mi perfil",
                     seeMusic: "Ver la lista de música",
                     musicTitle: "La Lista de Música", randomPhotoNext: "Siguiente Foto", randomVideoNext: "Siguiente Video", randomSongNext: "Siguiente Canción", randomSongPlay: "Reproducción Continua", randomSongStop: "Detener", randomSongMute: "Silenciar", randomSongUnmute: "Activar Sonido", randomSongSeeWonder: "Ver Maravilla",
@@ -4336,6 +4377,13 @@ createApp({
             return this.filteredWonders.slice(0, this.visibleCount);
         },
         isMobile() { return window.innerWidth <= 768; },
+        placePhotoCurrent() {
+            const v = this.placePhotoView; if (!v) return null;
+            const p = this.placePhotosOf(v.country.name, v.city)[0]; if (!p) return null;
+            const list = this.placePhotoList(v.country.name);
+            const cap = p.caption ? (p.caption[this.lang] || p.caption.en || '') : '';
+            return { src: this.mediaBase + 'Gallery/Places/' + p.file, caption: cap, pos: list.indexOf(v.city) + 1, total: list.length };
+        },
         visitedCitiesCount() {
             return Object.values(this.visitedCities).reduce((sum, c) => sum + (c.cities ? c.cities.length : 0), 0);
         },
@@ -4639,6 +4687,10 @@ createApp({
             this.visitedCities = await cityRes.json();
         } catch(e) {}
         try {
+            const placesRes = await fetch('places_photos.json');
+            if (placesRes.ok) this.placesPhotos = await placesRes.json();
+        } catch(e) {}
+        try {
             const rbRes = await fetch('random_songs.json');
             this.randomBgSongFiles = await rbRes.json();
         } catch(e) {}
@@ -4678,6 +4730,7 @@ createApp({
         document.addEventListener('webkitfullscreenchange', this._onFsChange);
         this._onKey = (e) => {
             if ((e.key === 'f' || e.key === 'F') && this.slideshowActive && !e.ctrlKey && !e.metaKey && !e.altKey) { this.toggleSlideshowFullscreen(); return; }
+            if (this.placePhotoView && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { e.preventDefault(); this.placePhotoNav(e.key === 'ArrowRight' ? 1 : -1); return; }
             if (e.key === 'Escape') {
                 if      (this.mobileNavOpen)        this.mobileNavOpen = false;
                 else if (this.slideshowActive)     this.stopSlideshow();
@@ -4686,6 +4739,7 @@ createApp({
                 else if (this.showRandomSong)      this.closeRandomSong();
                 else if (this.expandedMedia)       this.expandedMedia = null;
                 else if (this.selectedWonderCountry) this.selectedWonderCountry = null;
+                else if (this.placePhotoView)      this.closePlacePhoto();
                 else if (this.selectedCityCountry) this.selectedCityCountry = null;
                 else if (this.showCitiesList)      this.showCitiesList = false;
                 else if (this.showAboutMe)         this.showAboutMe = false;
@@ -5013,6 +5067,26 @@ createApp({
         },
         openCityDetail(country) {
             this.selectedCityCountry = country;
+        },
+        placePhotosOf(countryName, city) {
+            const key = Object.keys(this.placesPhotos).find(k => k.toLowerCase() === String(countryName).toLowerCase());
+            const arr = key && this.placesPhotos[key] ? this.placesPhotos[key][city] : null;
+            return Array.isArray(arr) ? arr.filter(p => p && p.file) : [];
+        },
+        hasPlacePhoto(countryName, city) { return this.placePhotosOf(countryName, city).length > 0; },
+        placePhotoList(countryName) { return this.getCities(countryName).filter(c => this.hasPlacePhoto(countryName, c)); },
+        openPlacePhoto(country, city) { this.placePhotoView = { country, city }; this.preloadPlaceNeighbors(); },
+        closePlacePhoto() { this.placePhotoView = null; },
+        placePhotoNav(d) {
+            const v = this.placePhotoView; if (!v) return;
+            const list = this.placePhotoList(v.country.name); if (list.length < 2) return;
+            this.placePhotoView = { country: v.country, city: list[(list.indexOf(v.city) + d + list.length) % list.length] };
+            this.preloadPlaceNeighbors();
+        },
+        preloadPlaceNeighbors() {
+            const v = this.placePhotoView; if (!v) return;
+            const list = this.placePhotoList(v.country.name), i = list.indexOf(v.city);
+            [1, -1].forEach(d => { const c = list[(i + d + list.length) % list.length]; const p = this.placePhotosOf(v.country.name, c)[0]; if (p && c !== v.city) new Image().src = this.mediaBase + 'Gallery/Places/' + p.file; });
         },
         getCaption(wonder, filename) {
             if (!wonder || !filename || !wonder.captions) return '';
