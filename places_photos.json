@@ -1,4 +1,191 @@
 {
+  "ARGENTINA": {
+    "Cafayate": [
+      {
+        "file": "argentina_cafayate.webp",
+        "caption": {
+          "en": "Bodega Nanni, Cafayate, Salta",
+          "pt": "Bodega Nanni, Cafayate, Salta",
+          "es": "Bodega Nanni, Cafayate, Salta"
+        }
+      }
+    ],
+    "Catamarca": [
+      {
+        "file": "argentina_catamarca.webp",
+        "caption": {
+          "en": "Our Lady of the Valley Basilica Cathedral, Catamarca",
+          "pt": "Catedral Basílica Nossa Senhora do Vale, Catamarca",
+          "es": "Catedral Basílica Nuestra Señora del Valle, Catamarca"
+        }
+      }
+    ],
+    "Cuesta de Miranda": [
+      {
+        "file": "argentina_cuesta-de-miranda.webp",
+        "caption": {
+          "en": "Cuesta de Miranda, La Rioja",
+          "pt": "Cuesta de Miranda, La Rioja",
+          "es": "Cuesta de Miranda, La Rioja"
+        }
+      }
+    ],
+    "Cuesta del Portezuelo": [
+      {
+        "file": "argentina_cuesta-del-portezuelo.webp",
+        "caption": {
+          "en": "Cuesta del Portezuelo, Catamarca",
+          "pt": "Cuesta del Portezuelo, Catamarca",
+          "es": "Cuesta del Portezuelo, Catamarca"
+        }
+      }
+    ],
+    "Famatina": [
+      {
+        "file": "argentina_famatina.webp",
+        "caption": {
+          "en": "Famatina Valley, La Rioja",
+          "pt": "Vale de Famatina, La Rioja",
+          "es": "Valle de Famatina, La Rioja"
+        }
+      }
+    ],
+    "Humauaca": [
+      {
+        "file": "argentina_humauaca.webp",
+        "caption": {
+          "en": "Humahuaca, Quebrada de Humahuaca, Jujuy",
+          "pt": "Humahuaca, Quebrada de Humahuaca, Jujuy",
+          "es": "Humahuaca, Quebrada de Humahuaca, Jujuy"
+        }
+      }
+    ],
+    "Ischigualasto": [
+      {
+        "file": "argentina_ischigualasto.webp",
+        "caption": {
+          "en": "Ischigualasto (Valley of the Moon), San Juan",
+          "pt": "Ischigualasto (Vale da Lua), San Juan",
+          "es": "Ischigualasto (Valle de la Luna), San Juan"
+        }
+      }
+    ],
+    "Jujuy": [
+      {
+        "file": "argentina_jujuy.webp",
+        "caption": {
+          "en": "Plaza Gral. Belgrano, San Salvador de Jujuy",
+          "pt": "Plaza Gral. Belgrano, San Salvador de Jujuy",
+          "es": "Plaza Gral. Belgrano, San Salvador de Jujuy"
+        }
+      }
+    ],
+    "Maimará": [
+      {
+        "file": "argentina_maimara.webp",
+        "caption": {
+          "en": "Painter's Palette Hill, Maimará, Quebrada de Humahuaca, Jujuy.",
+          "pt": "Cerro Paleta del Pintor, Maimará, Quebrada de Humahuaca, Jujuy.",
+          "es": "Cerro Paleta del Pintor, Maimará, Quebrada de Humahuaca, Jujuy."
+        }
+      }
+    ],
+    "Purmamarca": [
+      {
+        "file": "argentina_purmamarca.webp",
+        "caption": {
+          "en": "Purmamarca, Quebrada de Humahuaca, Jujuy",
+          "pt": "Purmamarca, Quebrada de Humahuaca, Jujuy",
+          "es": "Purmamarca, Quebrada de Humahuaca, Jujuy"
+        }
+      }
+    ],
+    "Quebrada de las Conchas": [
+      {
+        "file": "argentina_quebrada-de-las-conchas.webp",
+        "caption": {
+          "en": "Quebrada de las Conchas, Salta",
+          "pt": "Quebrada de las Conchas, Salta",
+          "es": "Quebrada de las Conchas, Salta"
+        }
+      }
+    ],
+    "Ruinas de Quilmes": [
+      {
+        "file": "argentina_ruinas-de-quilmes.webp",
+        "caption": {
+          "en": "Ruins of Quilmes, Tucumán",
+          "pt": "Ruínas de Quilmes, Tucumán",
+          "es": "Ruinas de Quilmes, Tucumán"
+        }
+      }
+    ],
+    "Salta": [
+      {
+        "file": "argentina_salta.webp",
+        "caption": {
+          "en": "San Bernardo Convent, Salta",
+          "pt": "Convento de San Bernardo, Salta",
+          "es": "Convento de San Bernardo, Salta"
+        }
+      }
+    ],
+    "San Juan": [
+      {
+        "file": "argentina_san-juan.webp"
+      }
+    ],
+    "Tafí del Valle": [
+      {
+        "file": "argentina_tafi-del-valle.webp",
+        "caption": {
+          "en": "Tafí del Valle, Tucumán",
+          "pt": "Tafí del Valle, Tucumán",
+          "es": "Tafí del Valle, Tucumán"
+        }
+      }
+    ],
+    "Talampaya": [
+      {
+        "file": "argentina_talampaya.webp",
+        "caption": {
+          "en": "Talampaya, La Rioja",
+          "pt": "Talampaya, La Rioja",
+          "es": "Talampaya, La Rioja"
+        }
+      }
+    ],
+    "Tilcara": [
+      {
+        "file": "argentina_tilcara.webp",
+        "caption": {
+          "en": "Pucará, Tilcara, Quebrada de Humahuaca, Jujuy",
+          "pt": "Pucará, Tilcara, Quebrada de Humahuaca, Jujuy",
+          "es": "Pucará, Tilcara, Quebrada de Humahuaca, Jujuy"
+        }
+      }
+    ],
+    "Tucumán": [
+      {
+        "file": "argentina_tucuman.webp",
+        "caption": {
+          "en": "Historic House of Independence, Tucumán",
+          "pt": "Casa Histórica da Independência, Tucumán",
+          "es": "Casa Histórica de la Independencia, Tucumán"
+        }
+      }
+    ],
+    "Volcán": [
+      {
+        "file": "argentina_volcan.webp",
+        "caption": {
+          "en": "Volcán, Jujuy",
+          "pt": "Volcán, Jujuy",
+          "es": "Volcán, Jujuy"
+        }
+      }
+    ]
+  },
   "BRAZIL": {
     "Arraial do Cabo": [
       {
