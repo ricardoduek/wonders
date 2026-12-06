@@ -196,6 +196,21 @@
       {
         "file": "austria_bregenz.webp"
       }
+    ],
+    "Hall in Tirol": [
+      {
+        "file": "austria_hall-in-tirol.webp"
+      }
+    ],
+    "Wattens": [
+      {
+        "file": "austria_wattens.webp",
+        "caption": {
+          "en": "Swarovski Kristallwelten, Wattens",
+          "pt": "Swarovski Kristallwelten, Wattens",
+          "es": "Swarovski Kristallwelten, Wattens"
+        }
+      }
     ]
   },
   "BOSNIA AND HERZEGOVINA": {
@@ -322,6 +337,31 @@
     ]
   },
   "GERMANY": {
+    "Aachen": [
+      {
+        "file": "germany_aachen.webp"
+      }
+    ],
+    "Bad Reichenhall": [
+      {
+        "file": "germany_bad-reichenhall.webp"
+      }
+    ],
+    "Berchtesgaden": [
+      {
+        "file": "germany_berchtesgaden.webp"
+      }
+    ],
+    "Burghausen": [
+      {
+        "file": "germany_burghausen.webp"
+      }
+    ],
+    "Erlangen": [
+      {
+        "file": "germany_erlangen.webp"
+      }
+    ],
     "Hamburg": [
       {
         "file": "germany_hamburg.webp",
@@ -337,9 +377,34 @@
         "file": "germany_kempten.webp"
       }
     ],
+    "Konigssee": [
+      {
+        "file": "germany_konigssee.webp"
+      }
+    ],
+    "Landshut": [
+      {
+        "file": "germany_landshut.webp"
+      }
+    ],
+    "München": [
+      {
+        "file": "germany_munchen.webp"
+      }
+    ],
     "Oberstdorf": [
       {
         "file": "germany_oberstdorf.webp"
+      }
+    ],
+    "Seefeld in Tirol": [
+      {
+        "file": "germany_seefeld-in-tirol.webp"
+      }
+    ],
+    "Trier": [
+      {
+        "file": "germany_trier.webp"
       }
     ]
   },
@@ -371,6 +436,13 @@
     "Vaduz": [
       {
         "file": "liechtenstein_vaduz.webp"
+      }
+    ]
+  },
+  "LUXEMBOURG": {
+    "Luxembourg": [
+      {
+        "file": "luxembourg_luxembourg.webp"
       }
     ]
   },
@@ -588,6 +660,11 @@
         }
       }
     ],
+    "Segovia": [
+      {
+        "file": "spain_segovia.webp"
+      }
+    ],
     "Sevilla": [
       {
         "file": "spain_sevilla.webp",
@@ -645,6 +722,11 @@
         "file": "switzerland_bern.webp"
       }
     ],
+    "Basel": [
+      {
+        "file": "switzerland_basel.webp"
+      }
+    ],
     "Geneva": [
       {
         "file": "switzerland_geneva.webp"
@@ -678,6 +760,23 @@
     "Zürich": [
       {
         "file": "switzerland_zurich.webp"
+      }
+    ]
+  },
+  "TURKEY": {
+    "Istanbul": [
+      {
+        "file": "turkey_istanbul.webp",
+        "caption": {
+          "en": "Hagia Sophia, Istanbul, Turkey",
+          "pt": "Hagia Sophia, Istambul, Turquia",
+          "es": "Santa Sofía, Estambul, Turquía"
+        }
+      }
+    ],
+    "Sariyer": [
+      {
+        "file": "turkey_sariyer.webp"
       }
     ]
   }
