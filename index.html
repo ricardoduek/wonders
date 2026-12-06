@@ -2070,7 +2070,7 @@
                     class="cities-country-card"
                     @click="openCityDetail(c)">
                     <span :class="['fi', 'fi-' + c.code, 'cities-card-flag']"></span>
-                    <span class="cities-card-name">{{ c.name }}</span>
+                    <span class="cities-card-name">{{ lang === 'pt' ? c.name_pt : lang === 'es' ? c.name_es : c.name }}</span>
                     <span class="cities-card-count">{{ getCityCount(c.name) }} {{ content[lang].citiesLabel }}</span>
                 </div>
             </div>
@@ -2084,7 +2084,7 @@
                 <div>
                     <h3 class="city-detail-country">
                         <span :class="['fi', 'fi-' + selectedCityCountry.code, 'city-detail-flag']"></span>
-                        {{ selectedCityCountry.name }}
+                        {{ lang === 'pt' ? selectedCityCountry.name_pt : lang === 'es' ? selectedCityCountry.name_es : selectedCityCountry.name }}
                         <span style="font-size:1.3rem; color: var(--grey); font-weight:300;"> ({{ getCityCount(selectedCityCountry.name) }})</span>
                     </h3>
                     <div class="city-detail-sub">{{ content[lang].citiesLabel }}</div>
@@ -2110,7 +2110,7 @@
             <div class="place-photo-head">
                 <div>
                     <h3 class="place-photo-name">{{ placePhotoView.city }}</h3>
-                    <div class="place-photo-country"><span :class="['fi', 'fi-' + placePhotoView.country.code]"></span>{{ placePhotoView.country.name }}</div>
+                    <div class="place-photo-country"><span :class="['fi', 'fi-' + placePhotoView.country.code]"></span>{{ lang === 'pt' ? placePhotoView.country.name_pt : lang === 'es' ? placePhotoView.country.name_es : placePhotoView.country.name }}</div>
                 </div>
                 <button class="city-detail-close" @click="closePlacePhoto">&times;</button>
             </div>

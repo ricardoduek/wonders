@@ -1,4 +1,16 @@
 {
+  "GERMANY": {
+    "Hamburg": [
+      {
+        "file": "germany_hamburg.webp",
+        "caption": {
+          "en": "The Hamburger Rathaus (Hamburg City Hall) is located at Rathausmarkt 1 in the city center.",
+          "pt": "O Hamburger Rathaus (Prefeitura de Hamburgo) fica na Rathausmarkt 1, no centro da cidade.",
+          "es": "El Hamburger Rathaus (Ayuntamiento de Hamburgo) está ubicado en Rathausmarkt 1, en el centro de la ciudad."
+        }
+      }
+    ]
+  },
   "SWITZERLAND": {
     "Lucerne": [
       {
