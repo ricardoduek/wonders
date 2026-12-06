@@ -80,6 +80,11 @@
         }
       }
     ],
+    "Las Leñas": [
+      {
+        "file": "argentina_las-lenas.webp"
+      }
+    ],
     "Maimará": [
       {
         "file": "argentina_maimara.webp",
@@ -186,6 +191,13 @@
       }
     ]
   },
+  "AUSTRIA": {
+    "Bregenz": [
+      {
+        "file": "austria_bregenz.webp"
+      }
+    ]
+  },
   "BRAZIL": {
     "Arraial do Cabo": [
       {
@@ -278,6 +290,23 @@
           "es": "El Hamburger Rathaus (Ayuntamiento de Hamburgo) está ubicado en Rathausmarkt 1, en el centro de la ciudad."
         }
       }
+    ],
+    "Kempten": [
+      {
+        "file": "germany_kempten.webp"
+      }
+    ],
+    "Oberstdorf": [
+      {
+        "file": "germany_oberstdorf.webp"
+      }
+    ]
+  },
+  "LIECHTENSTEIN": {
+    "Vaduz": [
+      {
+        "file": "liechtenstein_vaduz.webp"
+      }
     ]
   },
   "PUERTO RICO": {
@@ -323,6 +352,11 @@
           "pt": "A icônica Kapellbrücke (Ponte da Capela), uma histórica ponte de madeira para pedestres que atravessa o Rio Reuss.",
           "es": "El icónico Kapellbrücke (Puente de la Capilla), un histórico puente peatonal de madera que cruza el río Reuss."
         }
+      }
+    ],
+    "Sankt Gallen": [
+      {
+        "file": "switzerland_sankt-gallen.webp"
       }
     ]
   }
