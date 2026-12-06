@@ -280,6 +280,13 @@
       }
     ]
   },
+  "FRANCE": {
+    "Biarritz": [
+      {
+        "file": "france_biarritz.webp"
+      }
+    ]
+  },
   "GERMANY": {
     "Hamburg": [
       {
@@ -299,6 +306,13 @@
     "Oberstdorf": [
       {
         "file": "germany_oberstdorf.webp"
+      }
+    ]
+  },
+  "GIBRALTAR": {
+    "Gibraltar": [
+      {
+        "file": "gibraltar_gibraltar.webp"
       }
     ]
   },
@@ -340,6 +354,223 @@
           "pt": "Praça da Liberdade com a Prefeitura de Novi Sad.",
           "es": "Plaza de la Libertad con el Ayuntamiento de Novi Sad."
         }
+      }
+    ]
+  },
+  "SPAIN": {
+    "Antequera": [
+      {
+        "file": "spain_antequera.webp",
+        "caption": {
+          "en": "Antequera Castle",
+          "pt": "Castelo de Antequera",
+          "es": "Castillo de Antequera"
+        }
+      }
+    ],
+    "Arcos de la Frontera": [
+      {
+        "file": "spain_arcos-de-la-frontera.webp"
+      }
+    ],
+    "Ávila": [
+      {
+        "file": "spain_avila.webp",
+        "caption": {
+          "en": "Walls of Ávila",
+          "pt": "Muralhas de Ávila",
+          "es": "Murallas de Ávila"
+        }
+      }
+    ],
+    "Baeza": [
+      {
+        "file": "spain_baeza.webp",
+        "caption": {
+          "en": "Plaza de la Constitución, Baeza",
+          "pt": "Plaza de la Constitución, Baeza",
+          "es": "Plaza de la Constitución, Baeza"
+        }
+      }
+    ],
+    "Benidorm": [
+      {
+        "file": "spain_benidorm.webp"
+      }
+    ],
+    "Bilbao": [
+      {
+        "file": "spain_bilbao.webp",
+        "caption": {
+          "en": "Zubizuri Bridge, Bilbao",
+          "pt": "Ponte Zubizuri, Bilbao",
+          "es": "Puente Zubizuri, Bilbao"
+        }
+      }
+    ],
+    "Cádiz": [
+      {
+        "file": "spain_cadiz.webp"
+      }
+    ],
+    "Córdoba": [
+      {
+        "file": "spain_cordoba.webp",
+        "caption": {
+          "en": "Mosque-Cathedral of Córdoba",
+          "pt": "Mesquita-Catedral de Córdoba",
+          "es": "Mezquita-Catedral de Córdoba"
+        }
+      }
+    ],
+    "Cuenca": [
+      {
+        "file": "spain_cuenca.webp"
+      }
+    ],
+    "Fuengirola": [
+      {
+        "file": "spain_fuengirola.webp"
+      }
+    ],
+    "Granada": [
+      {
+        "file": "spain_granada.webp",
+        "caption": {
+          "en": "Partal Palace, La Alhambra, Granada",
+          "pt": "Palácio do Partal, La Alhambra, Granada",
+          "es": "Palacio del Partal, La Alhambra, Granada"
+        }
+      }
+    ],
+    "Hondarribia": [
+      {
+        "file": "spain_hondarribia.webp"
+      }
+    ],
+    "Jaén": [
+      {
+        "file": "spain_jaen.webp",
+        "caption": {
+          "en": "Santa Catalina Castle, Jaén",
+          "pt": "Castelo de Santa Catalina, Jaén",
+          "es": "Castillo de Santa Catalina, Jaén"
+        }
+      }
+    ],
+    "Jerez de la Frontera": [
+      {
+        "file": "spain_jerez-de-la-frontera.webp",
+        "caption": {
+          "en": "Jerez de la Frontera Cathedral",
+          "pt": "Catedral de Jerez de la Frontera",
+          "es": "Catedral de Jerez de la Frontera"
+        }
+      }
+    ],
+    "Lekeitio": [
+      {
+        "file": "spain_lekeitio.webp"
+      }
+    ],
+    "Málaga": [
+      {
+        "file": "spain_malaga.webp",
+        "caption": {
+          "en": "Gibralfaro Castle, Málaga",
+          "pt": "Castelo de Gibralfaro, Málaga",
+          "es": "Castillo de Gilbralfaro, Málaga"
+        }
+      }
+    ],
+    "Pamplona": [
+      {
+        "file": "spain_pamplona.webp",
+        "caption": {
+          "en": "Plaza del Castillo, Pamplona",
+          "pt": "Plaza del Castillo, Pamplona",
+          "es": "Plaza del Castillo, Pamplona"
+        }
+      }
+    ],
+    "Puerto Banús": [
+      {
+        "file": "spain_puerto-banus.webp"
+      }
+    ],
+    "Ronda": [
+      {
+        "file": "spain_ronda.webp"
+      }
+    ],
+    "Salamanca": [
+      {
+        "file": "spain_salamanca.webp",
+        "caption": {
+          "en": "Cathedral, Salamanca",
+          "pt": "Catedral, Salamanca",
+          "es": "Catedral, Salamanca"
+        }
+      }
+    ],
+    "San Sebastián": [
+      {
+        "file": "spain_san-sebastian.webp",
+        "caption": {
+          "en": "View from Monte Urgull, San Sebastián",
+          "pt": "Vista do Monte Urgull, San Sebastián",
+          "es": "Vista desde el Monte Urgull, San Sebastián"
+        }
+      }
+    ],
+    "Sevilla": [
+      {
+        "file": "spain_sevilla.webp",
+        "caption": {
+          "en": "Seville Cathedral",
+          "pt": "Catedral de Sevilha",
+          "es": "Catedral de Sevilla"
+        }
+      }
+    ],
+    "Sitges": [
+      {
+        "file": "spain_sitges.webp"
+      }
+    ],
+    "Tarifa": [
+      {
+        "file": "spain_tarifa.webp"
+      }
+    ],
+    "Toledo": [
+      {
+        "file": "spain_toledo.webp",
+        "caption": {
+          "en": "Cathedral and Town Hall Square, Toledo",
+          "pt": "Catedral e Praça da Prefeitura, Toledo",
+          "es": "Catedral y Plaza del Ayuntamiento, Toledo"
+        }
+      }
+    ],
+    "Torremolinos": [
+      {
+        "file": "spain_torremolinos.webp"
+      }
+    ],
+    "Valencia": [
+      {
+        "file": "spain_valencia.webp",
+        "caption": {
+          "en": "Ayuntamiento Square, Valencia",
+          "pt": "Praça do Ayuntamiento, Valência",
+          "es": "Plaza del Ayuntamiento, Valencia"
+        }
+      }
+    ],
+    "Vejer de la Frontera": [
+      {
+        "file": "spain_vejer-de-la-frontera.webp"
       }
     ]
   },
