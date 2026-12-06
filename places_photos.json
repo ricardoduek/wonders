@@ -115,6 +115,16 @@
           "es": "Catedral Conmemorativa de San Sava"
         }
       }
+    ],
+    "Novi Sad": [
+      {
+        "file": "serbia_novi-sad.webp",
+        "caption": {
+          "en": "Freedom Square with Novi Sad City Hall.",
+          "pt": "Praça da Liberdade com a Prefeitura de Novi Sad.",
+          "es": "Plaza de la Libertad con el Ayuntamiento de Novi Sad."
+        }
+      }
     ]
   },
   "SWITZERLAND": {
