@@ -105,6 +105,18 @@
       }
     ]
   },
+  "SERBIA": {
+    "Belgrade": [
+      {
+        "file": "serbia_belgrade.webp",
+        "caption": {
+          "en": "Saint Sava Memorial Cathedral",
+          "pt": "Catedral Memorial de São Sava",
+          "es": "Catedral Conmemorativa de San Sava"
+        }
+      }
+    ]
+  },
   "SWITZERLAND": {
     "Lucerne": [
       {
