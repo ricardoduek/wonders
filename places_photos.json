@@ -93,6 +93,18 @@
       }
     ]
   },
+  "PUERTO RICO": {
+    "San Juan": [
+      {
+        "file": "puerto-rico_san-juan.webp",
+        "caption": {
+          "en": "Castillo San Felipe del Morro (known as El Morro).",
+          "pt": "Castillo San Felipe del Morro (conhecido como El Morro).",
+          "es": "Castillo San Felipe del Morro (conocido como El Morro)."
+        }
+      }
+    ]
+  },
   "SWITZERLAND": {
     "Lucerne": [
       {
