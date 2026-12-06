@@ -1705,7 +1705,7 @@
                 <a href="https://facebook.com/ricardo.duek" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
                 <a href="/cdn-cgi/l/email-protection#99ebf0faf8ebfdf6b7fdecfcf2d9fef4f8f0f5b7faf6f4" title="Email"><i class="fa-solid fa-envelope"></i></a>
             </div>
-            <span class="last-update-tag" style="margin-top: 16px;">{{ content[lang].lastUpdate }}: 5 Dec 2026</span>
+            <span class="last-update-tag" style="margin-top: 16px;">{{ content[lang].lastUpdate }}: 6 Dec 2026</span>
         </div>
     </div>
 
@@ -1726,7 +1726,7 @@
             <a href="https://facebook.com/ricardo.duek" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
             <a href="/cdn-cgi/l/email-protection#99ebf0faf8ebfdf6b7fdecfcf2d9fef4f8f0f5b7faf6f4" title="Email"><i class="fa-solid fa-envelope"></i></a>
         </div>
-        <span class="last-update-tag">{{ content[lang].lastUpdate }}: 5 Dec 2026</span>
+        <span class="last-update-tag">{{ content[lang].lastUpdate }}: 6 Dec 2026</span>
         <div class="next-trip-card next-trip-clickable" @click="openTravelogue()" :title="content[lang].travelogueOpenLink">
             <span class="next-trip-label">{{ content[lang].lastTripLabel }}</span>
             <div class="next-trip-dest">
@@ -2066,12 +2066,12 @@
                 <span class="cities-modal-hint">{{ content[lang].citiesHint }}</span>
             </div>
             <div class="cities-country-grid">
-                <div v-for="c in visitedCountries" :key="c.name"
+                <div v-for="c in sortedVisitedCountries" :key="c.name"
                     class="cities-country-card"
                     @click="openCityDetail(c)">
                     <span :class="['fi', 'fi-' + c.code, 'cities-card-flag']"></span>
                     <span class="cities-card-name">{{ lang === 'pt' ? c.name_pt : lang === 'es' ? c.name_es : c.name }}</span>
-                    <span class="cities-card-count">{{ getCityCount(c.name) }} {{ content[lang].citiesLabel }}</span>
+                    <span class="cities-card-count">{{ getCityCount(c.name) }} {{ content[lang].citiesLabel }}<i v-if="placePhotoList(c.name).length" class="fa-solid fa-camera city-detail-cam"></i></span>
                 </div>
             </div>
         </div>
@@ -4387,9 +4387,12 @@ createApp({
         visitedCitiesCount() {
             return Object.values(this.visitedCities).reduce((sum, c) => sum + (c.cities ? c.cities.length : 0), 0);
         },
+        placePhotosTotal() {
+            return Object.values(this.placesPhotos).reduce((s, pm) => s + Object.values(pm || {}).reduce((t, arr) => t + (Array.isArray(arr) ? arr.filter(p => p && p.file).length : 0), 0), 0);
+        },
         totalPhotos() {
             const wonderCount = this.wonders.reduce((sum, w) => sum + (w.images ? w.images.length : 0), 0);
-            return wonderCount + this.travelogueMediaTotals.photos;
+            return wonderCount + this.travelogueMediaTotals.photos + this.placePhotosTotal;
         },
         totalVideos() {
             const wonderCount = this.wonders.reduce((sum, w) => sum + (w.videos ? w.videos.length : 0) + (w.videos_audio ? w.videos_audio.length : 0), 0);
@@ -4565,7 +4568,6 @@ createApp({
                 {wonder_en:"Peles Castle",                           wonder_pt:"Castelo de Peleș",                           wonder_es:"Castillo de Peleș",                      country_en:"Romania",   country_pt:"Romênia",         country_es:"Rumanía"},
                 {wonder_en:"Drakensberg Mountains",                   wonder_pt:"Montanhas Drakensberg",                      wonder_es:"Montañas Drakensberg",                   country_en:"South Africa", country_pt:"África do Sul",  country_es:"Sudáfrica"},
                 {wonder_en:"Park Güell",                              wonder_pt:"Parque Güell",                               wonder_es:"Parque Güell",                           country_en:"Spain",     country_pt:"Espanha",         country_es:"España"},
-                {wonder_en:"Canary Islands",                          wonder_pt:"Ilhas Canárias",                             wonder_es:"Islas Canarias",                         country_en:"Spain",     country_pt:"Espanha",         country_es:"España"},
                 {wonder_en:"Cuenca Old Town",                         wonder_pt:"Cidade Velha de Cuenca",                     wonder_es:"Casco Antiguo de Cuenca",                country_en:"Spain",     country_pt:"Espanha",         country_es:"España"},
                 {wonder_en:"Costa del Sol",                           wonder_pt:"Costa del Sol",                              wonder_es:"Costa del Sol",                          country_en:"Spain",     country_pt:"Espanha",         country_es:"España"},
                 {wonder_en:"Ibiza",                                   wonder_pt:"Ibiza",                                      wonder_es:"Ibiza",                                  country_en:"Spain",     country_pt:"Espanha",         country_es:"España"},
@@ -6419,6 +6421,12 @@ createApp({
                     st.media.forEach(m => { if (!this.travelogueIsVideo(m)) pool.push({ wonder: this._travelogueAsWonder(m, ch, st), img: m.img, _travelogue: true }); });
                 });
             });
+            Object.keys(this.placesPhotos).forEach(ck => {
+                const c = this.visitedCountries.find(v => v.name.toLowerCase() === ck.toLowerCase());
+                Object.keys(this.placesPhotos[ck] || {}).forEach(place => {
+                    (this.placesPhotos[ck][place] || []).forEach(p => { if (p && p.file) pool.push({ wonder: this._placeAsWonder(place, c, ck, p), img: p.file, _place: true }); });
+                });
+            });
             if (!pool.length) return;
             this.randomPhoto = pool[Math.floor(Math.random() * pool.length)];
             this.showRandomPhoto = true;
@@ -6426,7 +6434,7 @@ createApp({
         },
         randomPhotoSrc(rp) {
             if (!rp) return '';
-            return rp._travelogue ? (this.travelogueMediaBase + rp.img) : (this.mediaBase + 'Gallery/' + rp.img);
+            return rp._place ? (this.mediaBase + 'Gallery/Places/' + rp.img) : (rp._travelogue ? (this.travelogueMediaBase + rp.img) : (this.mediaBase + 'Gallery/' + rp.img));
         },
 
         // ── Random Video ──
@@ -6487,6 +6495,15 @@ createApp({
         // on the right rather than repeating the side trip's full name there too. Country
         // is always Bolivia; the "visited" date is the chapter's dateRange (side trips
         // don't have their own), reformatted to match wonders' "Month Year" convention.
+        _placeAsWonder(place, c, ck, p) {
+            const cap = p.caption || {};
+            return {
+                name_en: place, name_pt: place, name_es: place, visited_en: '', visited_pt: '', visited_es: '',
+                city_en: '', city_pt: '', city_es: '',
+                country_en: c ? c.name : ck, country_pt: c ? c.name_pt : ck, country_es: c ? c.name_es : ck,
+                captions: { [p.file]: { en: cap.en || '', pt: cap.pt || '', es: cap.es || '' } }
+            };
+        },
         _travelogueAsWonder(item, chapter, sideTrip) {
             const place = sideTrip || chapter;
             return {
@@ -6803,7 +6820,6 @@ createApp({
                 {wonder_en:"Transylvanian Cities",                    lat:45.80,  lng:24.15},
                 {wonder_en:"Drakensberg Mountains",                   lat:-29.00, lng:29.40},
                 {wonder_en:"Park Güell",                              lat:41.41,  lng:2.15},
-                {wonder_en:"Canary Islands",                          lat:28.29,  lng:-16.63},
                 {wonder_en:"Cuenca Old Town",                         lat:40.07,  lng:-2.13},
                 {wonder_en:"Costa del Sol",                           lat:36.72,  lng:-4.42},
                 {wonder_en:"Ibiza",                                   lat:38.91,  lng:1.43},
