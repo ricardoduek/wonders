@@ -1,4 +1,76 @@
 {
+  "BRAZIL": {
+    "Arraial do Cabo": [
+      {
+        "file": "brazil_arraial-do-cabo.webp"
+      }
+    ],
+    "Belo Horizonte": [
+      {
+        "file": "brazil_belo-horizonte.webp"
+      }
+    ],
+    "Canela": [
+      {
+        "file": "brazil_canela.webp"
+      }
+    ],
+    "Diamantina": [
+      {
+        "file": "brazil_diamantina.webp"
+      }
+    ],
+    "Gramado": [
+      {
+        "file": "brazil_gramado.webp"
+      }
+    ],
+    "Maceió": [
+      {
+        "file": "brazil_maceio.webp"
+      }
+    ],
+    "Mariana": [
+      {
+        "file": "brazil_mariana.webp"
+      }
+    ],
+    "Morro de São Paulo": [
+      {
+        "file": "brazil_morro-de-sao-paulo.webp"
+      }
+    ],
+    "Natal": [
+      {
+        "file": "brazil_natal.webp"
+      }
+    ],
+    "Ouro Preto": [
+      {
+        "file": "brazil_ouro-preto.webp"
+      }
+    ],
+    "Porto Alegre": [
+      {
+        "file": "brazil_porto-alegre.webp"
+      }
+    ],
+    "Porto Seguro": [
+      {
+        "file": "brazil_porto-seguro.webp"
+      }
+    ],
+    "Salvador": [
+      {
+        "file": "brazil_salvador.webp"
+      }
+    ],
+    "Tiradentes": [
+      {
+        "file": "brazil_tiradentes.webp"
+      }
+    ]
+  },
   "GERMANY": {
     "Hamburg": [
       {
