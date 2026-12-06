@@ -198,6 +198,18 @@
       }
     ]
   },
+  "BOSNIA AND HERZEGOVINA": {
+    "Sarajevo": [
+      {
+        "file": "bosnia-and-herzegovina_sarajevo.webp"
+      }
+    ],
+    "Mostar": [
+      {
+        "file": "bosnia-and-herzegovina_mostar.webp"
+      }
+    ]
+  },
   "BRAZIL": {
     "Arraial do Cabo": [
       {
@@ -335,6 +347,23 @@
     "Gibraltar": [
       {
         "file": "gibraltar_gibraltar.webp"
+      }
+    ]
+  },
+  "ITALY": {
+    "Firenze": [
+      {
+        "file": "italy_firenze.webp"
+      }
+    ],
+    "Pisa": [
+      {
+        "file": "italy_pisa.webp"
+      }
+    ],
+    "Siena": [
+      {
+        "file": "italy_siena.webp"
       }
     ]
   },
@@ -611,6 +640,16 @@
     ]
   },
   "SWITZERLAND": {
+    "Bern": [
+      {
+        "file": "switzerland_bern.webp"
+      }
+    ],
+    "Geneva": [
+      {
+        "file": "switzerland_geneva.webp"
+      }
+    ],
     "Lucerne": [
       {
         "file": "switzerland_lucerne.webp",
@@ -621,9 +660,24 @@
         }
       }
     ],
+    "Montreux": [
+      {
+        "file": "switzerland_montreux.webp",
+        "caption": {
+          "en": "Chateau de Chillon, Montreux, Switzerland",
+          "pt": "Château de Chillon, Montreux, Suíça",
+          "es": "Château de Chillon, Montreux, Suiza"
+        }
+      }
+    ],
     "Sankt Gallen": [
       {
         "file": "switzerland_sankt-gallen.webp"
+      }
+    ],
+    "Zürich": [
+      {
+        "file": "switzerland_zurich.webp"
       }
     ]
   }
