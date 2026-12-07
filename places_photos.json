@@ -415,6 +415,118 @@
       }
     ]
   },
+  "INDIA": {
+    "New Delhi": [
+      {
+        "file": "india_new-delhi.webp"
+      }
+    ],
+    "Ahmedabad": [
+      {
+        "file": "india_ahmedabad.webp"
+      }
+    ],
+    "Amber": [
+      {
+        "file": "india_amber.webp",
+        "caption": {
+          "en": "Ganesh Pol. Amber Palace., Amber",
+          "pt": "Ganesh Pol. Palácio de Amber, Amber",
+          "es": "Ganesh Pol. Palacio de Amber, Amber"
+        }
+      }
+    ],
+    "Amritsar": [
+      {
+        "file": "india_amritsar.webp",
+        "caption": {
+          "en": "Golden Temple, Amritsar",
+          "pt": "Templo Dourado, Amritsar",
+          "es": "Templo Dorado, Amritsar"
+        }
+      }
+    ],
+    "Jaipur": [
+      {
+        "file": "india_jaipur.webp",
+        "caption": {
+          "en": "Albert Hall Museum, Jaipur",
+          "pt": "Museu Albert Hall, Jaipur",
+          "es": "Museo Albert Hall, Jaipur"
+        }
+      }
+    ],
+    "Jaiselmer": [
+      {
+        "file": "india_jaiselmer.webp",
+        "caption": {
+          "en": "Patwa-ki-Haveli, Jaiselmer",
+          "pt": "Patwa-ki-Haveli, Jaisalmer",
+          "es": "Patwa-ki-Haveli, Jaisalmer"
+        }
+      }
+    ],
+    "Jodhpur": [
+      {
+        "file": "india_jodhpur.webp",
+        "caption": {
+          "en": "Mehrangarh Fort, Jodhpur",
+          "pt": "Forte Mehrangarh, Jodhpur",
+          "es": "Fuerte Mehrangarh, Jodhpur"
+        }
+      }
+    ],
+    "Kumbhalgarh": [
+      {
+        "file": "india_kumbhalgarh.webp",
+        "caption": {
+          "en": "Kumbhalgarh Fort",
+          "pt": "Forte de Kumbhalgarh",
+          "es": "Fuerte de Kumbhalgarh"
+        }
+      }
+    ],
+    "McLeod Ganj": [
+      {
+        "file": "india_mcleod-ganj.webp"
+      }
+    ],
+    "Mumbai": [
+      {
+        "file": "india_mumbai.webp"
+      }
+    ],
+    "Ranakpur": [
+      {
+        "file": "india_ranakpur.webp",
+        "caption": {
+          "en": "Ranakpur Shwetambar Jain Derasar Teerth, Ranakpur Temple",
+          "pt": "Ranakpur Shwetambar Jain Derasar Teerth, Templo de Ranakpur",
+          "es": "Ranakpur Shwetambar Jain Derasar Teerth, Templo de Ranakpur"
+        }
+      }
+    ],
+    "Udaipur": [
+      {
+        "file": "india_udaipur.webp",
+        "caption": {
+          "en": "Bagore ki Haveli , Udaipur",
+          "pt": "Bagore ki Haveli, Udaipur",
+          "es": "Bagore ki Haveli, Udaipur"
+        }
+      }
+    ],
+    "Wagah": [
+      {
+        "file": "india_wagah.webp",
+        "caption": {
+          "en": "Border closing ceremony with Pakistan, Wagah",
+          "pt": "Cerimônia de fechamento da fronteira com o Paquistão, Wagah",
+          "es": "Ceremonia de cierre de la frontera coh Pakistán, Wagah"
+        }
+      }
+    ]
+  },
   "ITALY": {
     "Firenze": [
       {
@@ -730,6 +842,11 @@
     "Geneva": [
       {
         "file": "switzerland_geneva.webp"
+      }
+    ],
+    "Gstaad": [
+      {
+        "file": "switzerland_gstaad.webp"
       }
     ],
     "Lucerne": [
