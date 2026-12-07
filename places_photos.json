@@ -305,6 +305,16 @@
       {
         "file": "brazil_tiradentes.webp"
       }
+    ],
+    "Torres": [
+      {
+        "file": "brazil_torres.webp",
+        "caption": {
+          "en": "Mampituba River, Torres",
+          "pt": "Rio Mampituba, Torres",
+          "es": "Río Mampituba, Torres"
+        }
+      }
     ]
   },
   "CROATIA": {
@@ -421,6 +431,16 @@
         "file": "india_new-delhi.webp"
       }
     ],
+    "Agra": [
+      {
+        "file": "india_agra.webp",
+        "caption": {
+          "en": "Taj Mahal, Agra",
+          "pt": "Taj Mahal, Agra",
+          "es": "Taj Mahal, Agra"
+        }
+      }
+    ],
     "Ahmedabad": [
       {
         "file": "india_ahmedabad.webp"
@@ -444,6 +464,26 @@
           "pt": "Templo Dourado, Amritsar",
           "es": "Templo Dorado, Amritsar"
         }
+      }
+    ],
+    "Aurangabad": [
+      {
+        "file": "india_aurangabad.webp",
+        "caption": {
+          "en": "Bibi Ka Maqbara, Aurangabad (Chhatrapati Sambhajinagar)",
+          "pt": "Bibi Ka Maqbara, Aurangabad (Chhatrapati Sambhajinagar)",
+          "es": "Bibi Ka Maqbara, Aurangabad (Chhatrapati Sambhajinagar)"
+        }
+      }
+    ],
+    "Fatehpur Sikri": [
+      {
+        "file": "india_fatehpur-sikri.webp"
+      }
+    ],
+    "Hyderabad": [
+      {
+        "file": "india_hyderabad.webp"
       }
     ],
     "Jaipur": [
@@ -481,6 +521,21 @@
         "file": "india_khajuraho.webp"
       }
     ],
+    "Kolkata": [
+      {
+        "file": "india_kolkata.webp"
+      }
+    ],
+    "Konark": [
+      {
+        "file": "india_konark.webp",
+        "caption": {
+          "en": "Konark Sun Temple, Konark",
+          "pt": "Templo do Sol de Konark, Konark",
+          "es": "Templo del Sol de Konark, Konark"
+        }
+      }
+    ],
     "Kumbhalgarh": [
       {
         "file": "india_kumbhalgarh.webp",
@@ -501,6 +556,16 @@
         "file": "india_mumbai.webp"
       }
     ],
+    "Puri": [
+      {
+        "file": "india_puri.webp",
+        "caption": {
+          "en": "Puri Swargadwar Beach, Puri",
+          "pt": "Praia Puri Swargadwar, Puri",
+          "es": "Playa Puri Swargadwar, Puri"
+        }
+      }
+    ],
     "Ranakpur": [
       {
         "file": "india_ranakpur.webp",
@@ -519,6 +584,11 @@
           "pt": "Bagore ki Haveli, Udaipur",
           "es": "Bagore ki Haveli, Udaipur"
         }
+      }
+    ],
+    "Varanasi": [
+      {
+        "file": "india_varanasi.webp"
       }
     ],
     "Wagah": [
