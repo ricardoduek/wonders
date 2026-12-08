@@ -349,6 +349,18 @@
       }
     ]
   },
+  "CAMBODIA": {
+    "Phnom Penh": [
+      {
+        "file": "cambodia_phnom-penh.webp"
+      }
+    ],
+    "Siem Reap": [
+      {
+        "file": "cambodia_siem-reap.webp"
+      }
+    ]
+  },
   "CROATIA": {
     "Zagreb": [
       {
@@ -684,6 +696,18 @@
       }
     ]
   },
+  "HONG KONG": {
+    "Hong Kong": [
+      {
+        "file": "hong-kong_hong-kong.webp",
+        "caption": {
+          "en": "Victoria Peak, Hong Kong",
+          "pt": "Victoria Peak, Hong Kong",
+          "es": "Victoria Peak, Hong Kong"
+        }
+      }
+    ]
+  },
   "HUNGARY": {
     "Budapest": [
       {
@@ -913,6 +937,13 @@
       }
     ]
   },
+  "INDONESIA": {
+    "Jakarta": [
+      {
+        "file": "indonesia_jakarta.webp"
+      }
+    ]
+  },
   "ITALY": {
     "Bergamo": [
       {
@@ -994,6 +1025,20 @@
       }
     ]
   },
+  "MACAU": {
+    "Macau": [
+      {
+        "file": "macau_macau.webp"
+      }
+    ]
+  },
+  "MALAYSIA": {
+    "Kuala Lumpur": [
+      {
+        "file": "malaysia_kuala-lumpur.webp"
+      }
+    ]
+  },
   "MONTENEGRO": {
     "Kotor": [
       {
@@ -1037,6 +1082,13 @@
           "pt": "Castillo San Felipe del Morro (conhecido como El Morro).",
           "es": "Castillo San Felipe del Morro (conocido como El Morro)."
         }
+      }
+    ]
+  },
+  "QATAR": {
+    "Doha": [
+      {
+        "file": "qatar_doha.webp"
       }
     ]
   },
@@ -1375,6 +1427,38 @@
       }
     ]
   },
+  "THAILAND": {
+    "Bangkok": [
+      {
+        "file": "thailand_bangkok.webp"
+      }
+    ],
+    "Ayutthaya": [
+      {
+        "file": "thailand_ayutthaya.webp"
+      }
+    ],
+    "Chiang Mai": [
+      {
+        "file": "thailand_chiang-mai.webp"
+      }
+    ],
+    "Ko Phi Phi": [
+      {
+        "file": "thailand_ko-phi-phi.webp",
+        "caption": {
+          "en": "Ko Phi Phi Don, Phi Phi Islands, Thailand",
+          "pt": "Ko Phi Phi Don, Ilhas Phi Phi, Tailândia",
+          "es": "Ko Phi Phi Don, Islas Phi Phi, Tailandia"
+        }
+      }
+    ],
+    "Phuket": [
+      {
+        "file": "thailand_phuket.webp"
+      }
+    ]
+  },
   "TURKEY": {
     "Istanbul": [
       {
@@ -1389,6 +1473,33 @@
     "Sariyer": [
       {
         "file": "turkey_sariyer.webp"
+      }
+    ]
+  },
+  "VIETNAM": {
+    "Hanoi": [
+      {
+        "file": "vietnam_hanoi.webp"
+      }
+    ],
+    "Ho Chi Minh City": [
+      {
+        "file": "vietnam_ho-chi-minh-city.webp"
+      }
+    ],
+    "Hoi An": [
+      {
+        "file": "vietnam_hoi-an.webp"
+      }
+    ],
+    "Ha Long": [
+      {
+        "file": "vietnam_ha-long.webp"
+      }
+    ],
+    "Hue": [
+      {
+        "file": "vietnam_hue.webp"
       }
     ]
   }
