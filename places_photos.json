@@ -212,6 +212,11 @@
         "file": "austria_hall-in-tirol.webp"
       }
     ],
+    "Innsbruck": [
+      {
+        "file": "austria_innsbruck.webp"
+      }
+    ],
     "Salzburg": [
       {
         "file": "austria_salzburg.webp"
@@ -431,9 +436,19 @@
         "file": "germany_aachen.webp"
       }
     ],
+    "Augsburg": [
+      {
+        "file": "germany_augsburg.webp"
+      }
+    ],
     "Bad Reichenhall": [
       {
         "file": "germany_bad-reichenhall.webp"
+      }
+    ],
+    "Baden-Baden": [
+      {
+        "file": "germany_baden-baden.webp"
       }
     ],
     "Berchtesgaden": [
@@ -449,6 +464,11 @@
           "pt": "Memorial, Bergen-Belsen",
           "es": "Memorial, Bergen-Belsen"
         }
+      }
+    ],
+    "Biberach": [
+      {
+        "file": "germany_biberach.webp"
       }
     ],
     "Burghausen": [
@@ -469,6 +489,11 @@
     "Erlangen": [
       {
         "file": "germany_erlangen.webp"
+      }
+    ],
+    "Freudenstadt": [
+      {
+        "file": "germany_freudenstadt.webp"
       }
     ],
     "Garmisch-Partenkirchen": [
@@ -509,6 +534,11 @@
           "pt": "Ruínas do Castelo, Heidelberg",
           "es": "Ruinas del Castillo, Heidelberg"
         }
+      }
+    ],
+    "Hohenzollern": [
+      {
+        "file": "germany_hohenzollern.webp"
       }
     ],
     "Kempten": [
@@ -561,9 +591,39 @@
         "file": "germany_oberstdorf.webp"
       }
     ],
+    "Ochsenhausen": [
+      {
+        "file": "germany_ochsenhausen.webp"
+      }
+    ],
     "Osnabrück": [
       {
         "file": "germany_osnabruck.webp"
+      }
+    ],
+    "Peterzell": [
+      {
+        "file": "germany_peterzell.webp"
+      }
+    ],
+    "Rastatt": [
+      {
+        "file": "germany_rastatt.webp",
+        "caption": {
+          "en": "Schloß Favorite, Rastatt",
+          "pt": "Schloß Favorite, Rastatt",
+          "es": "Schloß Favorite, Rastatt"
+        }
+      }
+    ],
+    "Schiltach": [
+      {
+        "file": "germany_schiltach.webp"
+      }
+    ],
+    "Schluchsee": [
+      {
+        "file": "germany_schluchsee.webp"
       }
     ],
     "Seefeld in Tirol": [
@@ -571,9 +631,39 @@
         "file": "germany_seefeld-in-tirol.webp"
       }
     ],
+    "Sigmaringen": [
+      {
+        "file": "germany_sigmaringen.webp"
+      }
+    ],
+    "Stuttgart": [
+      {
+        "file": "germany_stuttgart.webp"
+      }
+    ],
+    "Titisee-Neustadt": [
+      {
+        "file": "germany_titisee-neustadt.webp"
+      }
+    ],
+    "Triberg": [
+      {
+        "file": "germany_triberg.webp"
+      }
+    ],
     "Trier": [
       {
         "file": "germany_trier.webp"
+      }
+    ],
+    "Tübingen": [
+      {
+        "file": "germany_tubingen.webp"
+      }
+    ],
+    "Ulm": [
+      {
+        "file": "germany_ulm.webp"
       }
     ],
     "Wolfsburg": [
