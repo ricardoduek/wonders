@@ -914,9 +914,44 @@
     ]
   },
   "ITALY": {
+    "Bergamo": [
+      {
+        "file": "italy_bergamo.webp"
+      }
+    ],
+    "Bressanone": [
+      {
+        "file": "italy_bressanone.webp"
+      }
+    ],
+    "Como": [
+      {
+        "file": "italy_como.webp"
+      }
+    ],
     "Firenze": [
       {
         "file": "italy_firenze.webp"
+      }
+    ],
+    "Iseo": [
+      {
+        "file": "italy_iseo.webp"
+      }
+    ],
+    "Lago di Garda": [
+      {
+        "file": "italy_lago-di-garda.webp"
+      }
+    ],
+    "Milano": [
+      {
+        "file": "italy_milano.webp"
+      }
+    ],
+    "Padova": [
+      {
+        "file": "italy_padova.webp"
       }
     ],
     "Pisa": [
@@ -927,6 +962,21 @@
     "Siena": [
       {
         "file": "italy_siena.webp"
+      }
+    ],
+    "Venezia": [
+      {
+        "file": "italy_venezia.webp"
+      }
+    ],
+    "Verona": [
+      {
+        "file": "italy_verona.webp"
+      }
+    ],
+    "Vicenza": [
+      {
+        "file": "italy_vicenza.webp"
       }
     ]
   },
@@ -1272,6 +1322,16 @@
     "Gstaad": [
       {
         "file": "switzerland_gstaad.webp"
+      }
+    ],
+    "Locarno": [
+      {
+        "file": "switzerland_locarno.webp"
+      }
+    ],
+    "Lugano": [
+      {
+        "file": "switzerland_lugano.webp"
       }
     ],
     "Lucerne": [
