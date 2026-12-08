@@ -192,6 +192,16 @@
     ]
   },
   "AUSTRIA": {
+    "Vienna": [
+      {
+        "file": "austria_vienna.webp",
+        "caption": {
+          "en": "Schönbrunn Palace, Vienna",
+          "pt": "Palácio de Schönbrunn, Viena",
+          "es": "Palacio de Schönbrunn, Viena"
+        }
+      }
+    ],
     "Bregenz": [
       {
         "file": "austria_bregenz.webp"
@@ -200,6 +210,11 @@
     "Hall in Tirol": [
       {
         "file": "austria_hall-in-tirol.webp"
+      }
+    ],
+    "Salzburg": [
+      {
+        "file": "austria_salzburg.webp"
       }
     ],
     "Wattens": [
@@ -339,14 +354,66 @@
       }
     ]
   },
+  "CZECH REPUBLIC": {
+    "Prague": [
+      {
+        "file": "czech-republic_prague.webp",
+        "caption": {
+          "en": "Gothic Astronomical Clock, Old Town Square, Prague",
+          "pt": "Relógio Astronômico Gótico, Praça da Cidade Velha, Praga",
+          "es": "Reloj Astronómico Gótico, Plaza de la Ciudad Vieja, Praga"
+        }
+      }
+    ],
+    "Brno": [
+      {
+        "file": "czech-republic_brno.webp",
+        "caption": {
+          "en": "Old Town, Brno",
+          "pt": "Centro Histórico, Brno",
+          "es": "Casco Antiguo, Brno"
+        }
+      }
+    ],
+    "Kutna Hora": [
+      {
+        "file": "czech-republic_kutna-hora.webp",
+        "caption": {
+          "en": "Cathedral of St. Barbara, Kutná Hora",
+          "pt": "Catedral de Santa Bárbara, Kutná Hora",
+          "es": "Catedral de Santa Bárbara, Kutná Hora"
+        }
+      }
+    ]
+  },
   "FRANCE": {
     "Biarritz": [
       {
         "file": "france_biarritz.webp"
       }
+    ],
+    "Strasburg": [
+      {
+        "file": "france_strasburg.webp",
+        "caption": {
+          "en": "Petite-France, Strasbourg",
+          "pt": "Petite-France, Estrasburgo",
+          "es": "Petite-France, Estrasburgo"
+        }
+      }
     ]
   },
   "GERMANY": {
+    "Berlin": [
+      {
+        "file": "germany_berlin.webp",
+        "caption": {
+          "en": "Love Parade, Berlin",
+          "pt": "Love Parade, Berlim",
+          "es": "Love Parade, Berlín"
+        }
+      }
+    ],
     "Aachen": [
       {
         "file": "germany_aachen.webp"
@@ -372,6 +439,16 @@
         "file": "germany_erlangen.webp"
       }
     ],
+    "Garmisch-Partenkirchen": [
+      {
+        "file": "germany_garmisch-partenkirchen.webp",
+        "caption": {
+          "en": "Olympic Ski Stadium, Garmisch-Partenkirchen",
+          "pt": "Estádio Olímpico de Esqui, Garmisch-Partenkirchen",
+          "es": "Estadio Olímpico de Esquí, Garmisch-Partenkirchen"
+        }
+      }
+    ],
     "Hamburg": [
       {
         "file": "germany_hamburg.webp",
@@ -379,6 +456,16 @@
           "en": "The Hamburger Rathaus (Hamburg City Hall) is located at Rathausmarkt 1 in the city center.",
           "pt": "O Hamburger Rathaus (Prefeitura de Hamburgo) fica na Rathausmarkt 1, no centro da cidade.",
           "es": "El Hamburger Rathaus (Ayuntamiento de Hamburgo) está ubicado en Rathausmarkt 1, en el centro de la ciudad."
+        }
+      }
+    ],
+    "Heidelberg": [
+      {
+        "file": "germany_heidelberg.webp",
+        "caption": {
+          "en": "Castle Ruins, Heidelberg",
+          "pt": "Ruínas do Castelo, Heidelberg",
+          "es": "Ruinas del Castillo, Heidelberg"
         }
       }
     ],
@@ -397,6 +484,11 @@
         "file": "germany_landshut.webp"
       }
     ],
+    "Lindau": [
+      {
+        "file": "germany_lindau.webp"
+      }
+    ],
     "München": [
       {
         "file": "germany_munchen.webp"
@@ -405,6 +497,11 @@
     "Oberstdorf": [
       {
         "file": "germany_oberstdorf.webp"
+      }
+    ],
+    "Osnabrück": [
+      {
+        "file": "germany_osnabruck.webp"
       }
     ],
     "Seefeld in Tirol": [
@@ -422,6 +519,58 @@
     "Gibraltar": [
       {
         "file": "gibraltar_gibraltar.webp"
+      }
+    ]
+  },
+  "HUNGARY": {
+    "Budapest": [
+      {
+        "file": "hungary_budapest.webp"
+      }
+    ],
+    "Balaton": [
+      {
+        "file": "hungary_balaton.webp",
+        "caption": {
+          "en": "Balatonfüred, Lake Balaton, Hungary",
+          "pt": "Balatonfüred, Lago Balaton, Hungria",
+          "es": "Balatonfüred, Lago Balaton, Hungría"
+        }
+      }
+    ],
+    "Esztergom": [
+      {
+        "file": "hungary_esztergom.webp",
+        "caption": {
+          "en": "The Danube River Bridge from Štúrovo (Slovakia), Esztergom",
+          "pt": "A Ponte do Rio Danúbio vista de Štúrovo (Eslováquia), Esztergom",
+          "es": "El Puente del Río Danubio desde Štúrovo (Eslovaquia), Esztergom"
+        }
+      }
+    ],
+    "Fertöd": [
+      {
+        "file": "hungary_fertod.webp",
+        "caption": {
+          "en": "Esterházy Palace, Fertöd",
+          "pt": "Palácio Esterházy, Fertöd",
+          "es": "Palacio Esterházy, Fertöd"
+        }
+      }
+    ],
+    "Györ": [
+      {
+        "file": "hungary_gyor.webp"
+      }
+    ],
+    "Sopron": [
+      {
+        "file": "hungary_sopron.webp",
+        "caption": {
+          "en": "Holy Trinity Column, Fö Tér, Sopron",
+          "pt": "Coluna da Santíssima Trindade, Fö Tér, Sopron",
+          "es": "Columna de la Santísima Trinidad, Fö Tér, Sopron"
+        }
       }
     ]
   },
@@ -670,6 +819,18 @@
           "en": "Freedom Square with Novi Sad City Hall.",
           "pt": "Praça da Liberdade com a Prefeitura de Novi Sad.",
           "es": "Plaza de la Libertad con el Ayuntamiento de Novi Sad."
+        }
+      }
+    ]
+  },
+  "SLOVAKIA": {
+    "Bratislava": [
+      {
+        "file": "slovakia_bratislava.webp",
+        "caption": {
+          "en": "Maximilian Fountain, Main Square, Bratislava",
+          "pt": "Fonte Maximilian, Praça Principal, Bratislava",
+          "es": "Fuente Maximilian, Plaza Principal, Bratislava"
         }
       }
     ]
@@ -947,6 +1108,16 @@
     "Sankt Gallen": [
       {
         "file": "switzerland_sankt-gallen.webp"
+      }
+    ],
+    "Schaffhausen": [
+      {
+        "file": "switzerland_schaffhausen.webp",
+        "caption": {
+          "en": "Rhine Falls, Schaffhausen",
+          "pt": "Cataratas do Reno, Schaffhausen",
+          "es": "Cataratas del Rin, Schaffhausen"
+        }
       }
     ],
     "Zürich": [
