@@ -228,6 +228,18 @@
       }
     ]
   },
+  "BELGIUM": {
+    "Bruges": [
+      {
+        "file": "belgium_bruges.webp",
+        "caption": {
+          "en": "Stadhuis, Bruges",
+          "pt": "Stadhuis, Bruges",
+          "es": "Stadhuis, Brujas"
+        }
+      }
+    ]
+  },
   "BOSNIA AND HERZEGOVINA": {
     "Sarajevo": [
       {
@@ -429,9 +441,29 @@
         "file": "germany_berchtesgaden.webp"
       }
     ],
+    "Bergen Belsen": [
+      {
+        "file": "germany_bergen-belsen.webp",
+        "caption": {
+          "en": "Gedenkstätte, Bergen-Belsen",
+          "pt": "Memorial, Bergen-Belsen",
+          "es": "Memorial, Bergen-Belsen"
+        }
+      }
+    ],
     "Burghausen": [
       {
         "file": "germany_burghausen.webp"
+      }
+    ],
+    "Dresden": [
+      {
+        "file": "germany_dresden.webp",
+        "caption": {
+          "en": "Zwinger, Dresden",
+          "pt": "Zwinger, Dresden",
+          "es": "Zwinger, Dresde"
+        }
       }
     ],
     "Erlangen": [
@@ -446,6 +478,16 @@
           "en": "Olympic Ski Stadium, Garmisch-Partenkirchen",
           "pt": "Estádio Olímpico de Esqui, Garmisch-Partenkirchen",
           "es": "Estadio Olímpico de Esquí, Garmisch-Partenkirchen"
+        }
+      }
+    ],
+    "Goslar": [
+      {
+        "file": "germany_goslar.webp",
+        "caption": {
+          "en": "Kaiserpfalz, Goslar",
+          "pt": "Kaiserpfalz, Goslar",
+          "es": "Kaiserpfalz, Goslar"
         }
       }
     ],
@@ -474,6 +516,16 @@
         "file": "germany_kempten.webp"
       }
     ],
+    "Köln": [
+      {
+        "file": "germany_koln.webp",
+        "caption": {
+          "en": "Dom, Cologne",
+          "pt": "Catedral de Colônia",
+          "es": "Catedral de Colonia"
+        }
+      }
+    ],
     "Konigssee": [
       {
         "file": "germany_konigssee.webp"
@@ -487,6 +539,16 @@
     "Lindau": [
       {
         "file": "germany_lindau.webp"
+      }
+    ],
+    "Lübeck": [
+      {
+        "file": "germany_lubeck.webp",
+        "caption": {
+          "en": "Holstentor, Lübeck",
+          "pt": "Holstentor, Lübeck",
+          "es": "Holstentor, Lübeck"
+        }
       }
     ],
     "München": [
@@ -512,6 +574,16 @@
     "Trier": [
       {
         "file": "germany_trier.webp"
+      }
+    ],
+    "Wolfsburg": [
+      {
+        "file": "germany_wolfsburg.webp",
+        "caption": {
+          "en": "VW Autostadt, Wolfsburg",
+          "pt": "VW Autostadt, Wolfsburg",
+          "es": "VW Autostadt, Wolfsburgo"
+        }
       }
     ]
   },
@@ -786,6 +858,33 @@
     "Kotor": [
       {
         "file": "montenegro_kotor.webp"
+      }
+    ]
+  },
+  "NETHERLANDS": {
+    "Amsterdam": [
+      {
+        "file": "netherlands_amsterdam.webp"
+      }
+    ],
+    "The Hague": [
+      {
+        "file": "netherlands_the-hague.webp",
+        "caption": {
+          "en": "Palais Noordeinde, The Hague",
+          "pt": "Palácio Noordeinde, Haia",
+          "es": "Palacio Noordeinde, La Haya"
+        }
+      }
+    ],
+    "Rotterdam": [
+      {
+        "file": "netherlands_rotterdam.webp",
+        "caption": {
+          "en": "Beursplein, Rotterdam",
+          "pt": "Beursplein, Roterdã",
+          "es": "Beursplein, Róterdam"
+        }
       }
     ]
   },
