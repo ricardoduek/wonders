@@ -626,6 +626,54 @@
         .trips-travelogue-link { display: flex; align-items: center; gap: 7px; color: var(--gold); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; padding: 8px 0 10px; border-bottom: 1px solid rgba(197,160,89,0.2); margin-bottom: 6px; transition: 0.2s; }
         .trips-travelogue-link:hover { color: #fff; }
         .trips-travelogue-link i { font-size: 12px; }
+        /* ── Instagram trip travelogue ── */
+        .igt-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.97); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+        .igt-box { position: relative; width: 96%; max-width: 1400px; height: 92vh; background: #060606; border: 1px solid var(--gold); box-shadow: 0 0 80px rgba(197,160,89,0.1); display: flex; flex-direction: column; overflow: hidden; }
+        .igt-close { position: absolute; top: 14px; right: 18px; z-index: 20; color: var(--gold); font-size: 2.2rem; cursor: pointer; line-height: 1; background: rgba(0,0,0,0.4); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: 0.2s; }
+        .igt-close:hover { color: #fff; background: rgba(0,0,0,0.7); }
+        .igt-title-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 18px 68px 16px 40px; border-bottom: 1px solid #1a1a1a; flex-shrink: 0; }
+        .igt-title-row h2 { grid-column: 2; font-family: 'Cormorant Garamond', serif; font-size: 3.3rem; font-weight: 300; letter-spacing: 0.5px; background: linear-gradient(135deg, #f0dba8 0%, #c5a059 45%, #96742f 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin: 0; white-space: nowrap; text-align: center; line-height: 1.05; }
+        .igt-count { grid-column: 3; justify-self: end; font-size: 11px; letter-spacing: 1px; color: var(--gold); border: 1px solid rgba(197,160,89,0.4); border-radius: 20px; padding: 4px 12px; white-space: nowrap; font-family: 'Inter', sans-serif; }
+        .igt-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(320px, 40%) 1fr; }
+        .igt-side { display: flex; flex-direction: column; border-right: 1px solid #1a1a1a; min-height: 0; }
+        .igt-map { flex: 1; min-height: 240px; background: #0d0d11; }
+        .igt-chips { max-height: 34%; overflow: auto; padding: 8px 10px; border-top: 1px solid #1a1a1a; display: flex; flex-wrap: wrap; gap: 6px; }
+        .igt-chip { display: flex; align-items: center; gap: 6px; border: 1px solid rgba(197,160,89,0.3); background: #101010; color: #ddd; border-radius: 18px; padding: 4px 10px; font-size: 12px; cursor: pointer; white-space: nowrap; font-family: 'Inter', sans-serif; transition: 0.2s; }
+        .igt-chip:hover, .igt-chip.active { border-color: var(--gold); color: #f0dba8; }
+        .igt-main { overflow: auto; padding: 4px 24px 40px; scroll-behavior: smooth; }
+        .igt-chap { padding-top: 22px; }
+        .igt-chap h3 { display: flex; align-items: center; gap: 10px; margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 2rem; color: #f0dba8; }
+        .igt-meta { font-size: 12px; color: var(--grey); margin: 2px 0 12px; font-family: 'Inter', sans-serif; }
+        .igt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 6px; }
+        .igt-tile { position: relative; aspect-ratio: 1; border-radius: 7px; overflow: hidden; background: #1a1a20; cursor: pointer; border: 1px solid transparent; padding: 0; }
+        .igt-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s; }
+        .igt-tile:hover img { transform: scale(1.05); }
+        .igt-tile span { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 6px 4px; font-size: 10.5px; color: #eee; background: linear-gradient(transparent, rgba(0,0,0,0.8)); text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: 'Inter', sans-serif; }
+        .igt-tile.hl { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold); }
+        .igt-hint { font-size: 12px; color: var(--grey); margin: 14px 0 0; font-family: 'Inter', sans-serif; }
+        .igt-loading { flex: 1; display: flex; align-items: center; justify-content: center; color: var(--grey); }
+        .igt-cap-place { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: #f0dba8; margin-top: 8px; }
+        .igt-cap-date { font-size: 11px; color: var(--grey); text-align: center; margin-bottom: 4px; font-family: 'Inter', sans-serif; }
+        .igt-card-flags { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 6px; font-size: 1rem; }
+        .igt-pin-tip { background: #111; color: #f0dba8; border: 1px solid rgba(197,160,89,0.4); font-size: 12px; }
+        .igt-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -62%); width: 38px; height: 38px; border-radius: 50%; background: rgba(0,0,0,0.55); border: 1px solid rgba(240,219,168,0.8); color: #f0dba8; display: flex; align-items: center; justify-content: center; font-size: 14px; padding-left: 2px; box-sizing: border-box; pointer-events: none; }
+        /* igt-lightbox-fix: image takes the leftover height, everything else is always visible */
+        .igt-box .expanded-overlay { padding: 14px 16px 12px; justify-content: flex-start; overflow: hidden; gap: 6px; box-sizing: border-box; }
+        .igt-box .expanded-overlay .expanded-img { flex: 1 1 0; min-height: 0; width: 100%; max-width: 100%; max-height: none !important; object-fit: contain; border: 0; }
+        .igt-box .expanded-overlay .igt-cap-place, .igt-box .expanded-overlay .igt-cap-date { flex: none; margin-top: 0; }
+        .igt-box .expanded-overlay .photo-caption { flex: 0 1 auto; max-height: 26%; overflow-y: auto; margin-top: 2px; }
+        .igt-box .expanded-overlay .photo-nav-row { flex: none; margin-top: 4px; padding-bottom: 2px; flex-wrap: nowrap; }
+        @media (max-width: 900px) {
+            .igt-box { width: 100%; height: 100%; border: none; }
+            .igt-title-row { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 58px 20px 12px; }
+            .igt-title-row h2 { font-size: 1.6rem; white-space: normal; }
+            .igt-body { display: block; overflow: auto; }
+            .igt-side { border-right: 0; }
+            .igt-map { height: 260px; flex: none; }
+            .igt-chips { max-height: none; }
+            .igt-main { overflow: visible; padding: 4px 12px 40px; }
+            .igt-grid { grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); }
+        }
         .trips-stop-item { display: flex; align-items: baseline; gap: 8px; padding: 3px 0; border-bottom: 1px solid #0d0d0d; }
         .trips-stop-item:last-child { border-bottom: none; }
         .trips-stop-num { font-family: 'Cormorant Garamond', serif; font-size: 0.95rem; color: #fff; width: 22px; text-align: right; flex-shrink: 0; }
@@ -1750,6 +1798,14 @@
             </div>
             <span class="next-trip-dates">{{ content[lang].lastTripDates }}</span>
         </div>
+        <div v-for="it in igTrips" :key="it.id" class="next-trip-card next-trip-clickable" @click="openIgTravelogue(it.id)" :title="igT('open')">
+            <span class="next-trip-label">{{ igT('label') }}</span>
+            <div class="next-trip-dest">
+                <span class="next-trip-country">{{ it['name_' + lang] || it.name_en }}</span>
+            </div>
+            <div class="igt-card-flags"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
+            <span class="next-trip-dates">{{ it['dates_' + lang] || it.dates_en }}</span>
+        </div>
     </div>
 
     <div class="page-flow">
@@ -1810,6 +1866,14 @@
                 <span class="next-trip-country">Bolivia 2026</span>
             </div>
             <span class="next-trip-dates">{{ content[lang].lastTripDates }}</span>
+        </div>
+        <div v-for="it in igTrips" :key="it.id" class="next-trip-card next-trip-clickable top-controls-trip-card" @click="openIgTravelogue(it.id)" :title="igT('open')">
+            <span class="next-trip-label">{{ igT('label') }}</span>
+            <div class="next-trip-dest">
+                <span class="next-trip-country">{{ it['name_' + lang] || it.name_en }}</span>
+            </div>
+            <div class="igt-card-flags"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
+            <span class="next-trip-dates">{{ it['dates_' + lang] || it.dates_en }}</span>
         </div>
     </div>
 
@@ -2425,6 +2489,9 @@
                             <a v-if="trip.name_en === 'Bolivia 2026'" class="trips-travelogue-link" @click="closeTripsModal(); openTravelogue()">
                                 <i class="fa-solid fa-book-open"></i> {{ content[lang].travelogueOpenLink }}
                             </a>
+                            <a v-if="igTripFor(trip)" class="trips-travelogue-link" @click="closeTripsModal(); openIgTravelogue(igTripFor(trip).id)">
+                                <i class="fa-solid fa-book-open"></i> {{ igT('open') }}
+                            </a>
                             <div v-for="(stop, idx) in trip.stops" :key="idx" class="trips-stop-item">
                                 <span class="trips-stop-num">{{ idx + 1 }}</span>
                                 <span class="trips-stop-name">{{ stop.name }}</span>
@@ -2438,6 +2505,56 @@
                     <div id="trips-map"></div>
                 </div>
 
+            </div>
+        </div>
+    </div>
+
+    <!-- ── Instagram trip travelogue (generic; trips listed in ig_trips.json) ── -->
+    <div v-if="showIgTravelogue" class="igt-overlay" @click.self="closeIgTravelogue()">
+        <div class="igt-box">
+            <span class="igt-close" @click="closeIgTravelogue()">&times;</span>
+            <div class="igt-title-row">
+                <h2>{{ igCur ? (igCur['title_' + lang] || igCur.title_en) : '' }}</h2>
+                <span class="igt-count">{{ igPhotoCount }} {{ igT('photos') }}<template v-if="igVideoCount"> · {{ igVideoCount }} {{ igT('videos') }}</template></span>
+            </div>
+            <div class="igt-body" v-if="igData">
+                <div class="igt-side">
+                    <div id="igt-map" class="igt-map"></div>
+                    <div class="igt-chips">
+                        <button v-for="(c, ci) in igData.chapters" :key="c.slug" :class="['igt-chip', igActiveCh === ci ? 'active' : '']" @click="igFocusChapter(ci)">
+                            <span :class="['fi', 'fi-' + c.iso]"></span>{{ c['name_' + lang] || c.name_en }}
+                        </button>
+                    </div>
+                </div>
+                <div class="igt-main" id="igt-main">
+                    <section v-for="(c, ci) in igData.chapters" :key="c.slug" :id="'igt-ch-' + ci" class="igt-chap">
+                        <h3><span :class="['fi', 'fi-' + c.iso]"></span>{{ c['name_' + lang] || c.name_en }}</h3>
+                        <div class="igt-meta">{{ igChapterMeta(c) }}</div>
+                        <div class="igt-grid">
+                            <template v-for="p in c.posts">
+                                <button v-for="im in p.imgs" :key="im.img" :class="['igt-tile', igHlPlace === p.place ? 'hl' : '']" :data-place="p.place" @click="openIgPhoto(im)">
+                                    <img :src="igBase + (igIsVideo(im) ? im.poster : im.img)" loading="lazy" alt=""><i v-if="igIsVideo(im)" class="fa-solid fa-play igt-play"></i><span>{{ p.place }}</span>
+                                </button>
+                            </template>
+                        </div>
+                    </section>
+                    <p class="igt-hint">{{ igT('hint') }}</p>
+                </div>
+            </div>
+            <div v-else class="igt-loading">{{ igT('loading') }}</div>
+
+            <!-- Photo lightbox -->
+            <div v-if="igLbItem" class="expanded-overlay travelogue-lightbox">
+                <video v-if="igIsVideo(igLbItem.im)" :key="igLbItem.im.img" :src="igBase + igLbItem.im.img" class="expanded-img" controls autoplay playsinline></video>
+                <img v-else :src="igBase + igLbItem.im.img" class="expanded-img">
+                <div class="igt-cap-place"><span :class="['fi', 'fi-' + igLbItem.c.iso]"></span>{{ igLbItem.p.place }}</div>
+                <div class="igt-cap-date">{{ igLbItem.c['name_' + lang] || igLbItem.c.name_en }} · {{ igT('visited') }} {{ igFmtDate(igLbItem.p.visit) }}</div>
+                <p v-if="igCaption(igLbItem.p)" class="photo-caption" style="white-space: pre-line;">{{ igCaption(igLbItem.p) }}</p>
+                <div class="photo-nav-row">
+                    <button class="photo-nav-btn" @click="igNavPhoto(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="nav-action-btn" @click="igLbIndex = -1">{{ content[lang].close }}</button>
+                    <button class="photo-nav-btn" @click="igNavPhoto(1)"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
             </div>
         </div>
     </div>
@@ -3272,6 +3389,7 @@ createApp({
             showAboutMe: false, showTrips: false, showTripsTimeline: false, showMusicList: false, showNextWonders: false, showNextWondersMap: false, nwMap: null, nwClusterGroup: null, showCitiesMap: false, cmMap: null, cmCluster: null, cityCoords: {}, cmCount: 0, cmLoaded: false,
             showTravelogue: false, travelogueChapterIndex: 0, _travelogueBoliviaMap: null, _travelogueBoliviaMarkers: [],
             travelogueExpandedPhoto: null, travelogueExpandedGallery: [],
+            igTrips: [], igCache: {}, igCur: null, igData: null, showIgTravelogue: false, igActiveCh: null, igLbIndex: -1, igHlPlace: null, _igMap: null, _igMarkers: {}, _igHlTimer: null,
             musicSort: 'wonder', nextWondersSort: 'wonder', _returnToMusic: false,
             visitedWonders: JSON.parse(localStorage.getItem('wonders_visited') || '[]'),
             beenThereConfirm: false, showBackToTop: false, showDownToEnd: false,
@@ -4421,13 +4539,24 @@ createApp({
         placePhotosTotal() {
             return Object.values(this.placesPhotos).reduce((s, pm) => s + Object.values(pm || {}).reduce((t, arr) => t + (Array.isArray(arr) ? arr.filter(p => p && p.file).length : 0), 0), 0);
         },
+        igPhotoTotal() { return this.igTrips.reduce((s, t) => s + (t.photos || 0), 0); },
+        igPhotoCount() { return this.igData ? this.igData.chapters.reduce((s, c) => s + c.posts.reduce((t, p) => t + p.imgs.filter(im => !this.igIsVideo(im)).length, 0), 0) : 0; },
+        igVideoCount() { return this.igData ? this.igData.chapters.reduce((s, c) => s + c.posts.reduce((t, p) => t + p.imgs.filter(im => this.igIsVideo(im)).length, 0), 0) : 0; },
+        igVideoTotal() { return this.igTrips.reduce((s, t) => s + (t.videos || 0), 0); },
+        igBase() { return this.igCur ? this.igMediaBaseFor(this.igCur.folder) : ''; },
+        igFlat() {
+            const out = [];
+            if (this.igData) this.igData.chapters.forEach(c => c.posts.forEach(p => p.imgs.forEach(im => out.push({ c, p, im }))));
+            return out;
+        },
+        igLbItem() { return this.igLbIndex >= 0 ? (this.igFlat[this.igLbIndex] || null) : null; },
         totalPhotos() {
             const wonderCount = this.wonders.reduce((sum, w) => sum + (w.images ? w.images.length : 0), 0);
-            return wonderCount + this.travelogueMediaTotals.photos + this.placePhotosTotal;
+            return wonderCount + this.travelogueMediaTotals.photos + this.placePhotosTotal + this.igPhotoTotal;
         },
         totalVideos() {
             const wonderCount = this.wonders.reduce((sum, w) => sum + (w.videos ? w.videos.length : 0) + (w.videos_audio ? w.videos_audio.length : 0), 0);
-            return wonderCount + this.travelogueMediaTotals.videos;
+            return wonderCount + this.travelogueMediaTotals.videos + this.igVideoTotal;
         },
         travelogueMediaTotals() {
             let photos = 0, videos = 0;
@@ -4719,6 +4848,10 @@ createApp({
             .then(r => r.json())
             .then(data => { this.bolivia2026Travelogue = data; })
             .catch(e => console.warn('Bolivia travelogue content failed to load:', e));
+        fetch('ig_trips.json')
+            .then(r => r.ok ? r.json() : [])
+            .then(list => { this.igTrips = list; list.forEach(t => this.igEnsureLoaded(t.id)); })
+            .catch(e => console.warn('Instagram trips list failed to load:', e));
         try {
             const cityRes = await fetch('visited_cities.json');
             this.visitedCities = await cityRes.json();
@@ -4784,6 +4917,8 @@ createApp({
                 else if (this.showNextWonders)     this.showNextWonders = false;
                 else if (this.showNextWondersMap)  this.closeNextWondersMap();
                 else if (this.showCitiesMap)       this.closeCitiesMap();
+                else if (this.igLbIndex >= 0)      this.igLbIndex = -1;
+                else if (this.showIgTravelogue)    this.closeIgTravelogue();
                 else if (this.showTravelogue)      this.closeTravelogue();
                 else if (this.showTrips)           this.closeTripsModal();
                 else if (this.showTripsTimeline)   this.showTripsTimeline = false;
@@ -4897,6 +5032,124 @@ createApp({
             this.travelogueChapterIndex = i;
             this._updateTravelogueBoliviaMap();
             this.$nextTick(() => { const body = document.querySelector('.travelogue-body'); if (body) body.scrollTop = 0; });
+        },
+        // ── Instagram trip travelogues (generic: ig_trips.json + ig_trips/<id>.json) ──
+        igT(k) {
+            const d = {
+                en: { photos: 'photos', videos: 'videos', visited: 'Visited', of: 'of', places: 'places', label: 'Trip Travelogue', open: 'Open the travelogue', loading: 'Loading…', hint: 'Click a photo to enlarge it and read its caption. Click a pin on the map to jump to that place.' },
+                pt: { photos: 'fotos', videos: 'vídeos', visited: 'Visitado', of: 'de', places: 'lugares', label: 'Diário de Viagem', open: 'Abrir o diário de viagem', loading: 'Carregando…', hint: 'Clique numa foto para ampliá-la e ler a legenda. Clique num pino do mapa para ir ao lugar.' },
+                es: { photos: 'fotos', videos: 'videos', visited: 'Visitado', of: 'de', places: 'lugares', label: 'Diario de Viaje', open: 'Abrir el diario de viaje', loading: 'Cargando…', hint: 'Haz clic en una foto para ampliarla y leer el pie. Haz clic en un pin del mapa para ir al lugar.' }
+            };
+            return (d[this.lang] || d.en)[k];
+        },
+        igMediaBaseFor(folder) {
+            const local = typeof window !== 'undefined' && (window.location.protocol === 'file:' || ['localhost', '127.0.0.1'].includes(window.location.hostname) || /^(192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(window.location.hostname));
+            return (local ? '' : 'https://media.ricardoduek.com/') + 'Travelogue/' + folder + '/';
+        },
+        igTripFor(trip) { return this.igTrips.find(t => t.tripId === trip.id) || null; },
+        async igEnsureLoaded(id) {
+            if (this.igCache[id]) return;
+            const reg = this.igTrips.find(t => t.id === id);
+            if (!reg) return;
+            try {
+                const r = await fetch(reg.file);
+                const d = await r.json();
+                this.igCache = Object.assign({}, this.igCache, { [id]: d });
+            } catch (e) { console.warn('Instagram trip content failed to load:', id, e); }
+        },
+        async openIgTravelogue(id) {
+            const reg = this.igTrips.find(t => t.id === id);
+            if (!reg) return;
+            this.igCur = reg; this.igData = null; this.igActiveCh = null; this.igLbIndex = -1; this.igHlPlace = null;
+            this.showIgTravelogue = true;
+            await this.igEnsureLoaded(id);
+            if (!this.showIgTravelogue || this.igCur !== reg) return;
+            this.igData = this.igCache[id] || null;
+            this.$nextTick(() => requestAnimationFrame(() => requestAnimationFrame(() => this._igInitMap())));
+        },
+        closeIgTravelogue() {
+            this.showIgTravelogue = false; this.igLbIndex = -1; this.igHlPlace = null;
+            if (this._igMap) { this._igMap.remove(); this._igMap = null; this._igMarkers = {}; }
+        },
+        igFmtDate(iso) {
+            if (!iso) return '';
+            const [y, m, d] = iso.split('-').map(Number);
+            const mon = { en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], pt: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'], es: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'] }[this.lang] || [];
+            return this.lang === 'en' ? (mon[m - 1] + ' ' + d + ', ' + y) : (d + ' ' + mon[m - 1] + ' ' + y);
+        },
+        igCaption(p) { return p['caption_' + this.lang] || p.caption_es || p.caption_en || ''; },
+        igIsVideo(im) { return /\.(mp4|webm|mov|m4v)$/i.test((im && im.img) || ''); },
+        igChapterMeta(c) {
+            const v = c.posts.map(p => p.visit).sort();
+            const places = new Set(c.posts.map(p => p.place)).size;
+            const n = c.posts.reduce((s, p) => s + p.imgs.length, 0);
+            const range = v[0] === v[v.length - 1] ? this.igFmtDate(v[0]) : this.igFmtDate(v[0]) + ' – ' + this.igFmtDate(v[v.length - 1]);
+            const nv = c.posts.reduce((s, p) => s + p.imgs.filter(im => this.igIsVideo(im)).length, 0);
+            return range + ' · ' + (n - nv) + ' ' + this.igT('photos') + (nv ? ' · ' + nv + ' ' + this.igT('videos') : '') + ' · ' + places + ' ' + this.igT('places');
+        },
+        openIgPhoto(im) { this.igLbIndex = this.igFlat.findIndex(x => x.im === im); },
+        igNavPhoto(dir) { const n = this.igFlat.length; if (n) this.igLbIndex = (this.igLbIndex + dir + n) % n; },
+        _igInitMap() {
+            const el = document.getElementById('igt-map');
+            if (!el || typeof L === 'undefined' || !this.igData) return;
+            if (this._igMap) { this._igMap.remove(); this._igMap = null; }
+            const d = this.igData, pl = d.places || {};
+            const map = this._igMap = L.map(el, { attributionControl: false, zoomSnap: 0.25, worldCopyJump: false });
+            L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 }).addTo(map);
+            const route = [], counts = {}, chaps = {};
+            d.chapters.forEach((c, ci) => c.posts.forEach(p => {
+                if (!pl[p.place]) return;
+                if (!route.length || route[route.length - 1].k !== p.place) route.push({ k: p.place, ll: [pl[p.place].lat, pl[p.place].lng] });
+                counts[p.place] = (counts[p.place] || 0) + p.imgs.length;
+                (chaps[p.place] = chaps[p.place] || new Set()).add(ci);
+            }));
+            L.polyline(route.map(r => r.ll), { color: '#c5a059', weight: 1.2, opacity: 0.45, dashArray: '4 6' }).addTo(map);
+            this._igMarkers = {};
+            Object.keys(counts).forEach(name => {
+                const m = L.circleMarker([pl[name].lat, pl[name].lng], { radius: 5 + Math.min(5, Math.sqrt(counts[name]) / 1.6), color: '#f0dba8', weight: 1, fillColor: '#c5a059', fillOpacity: 0.9 }).addTo(map);
+                m._chs = chaps[name];
+                m.bindTooltip(name + ' · ' + counts[name], { className: 'igt-pin-tip', direction: 'top' });
+                m.on('click', () => this.igJumpPlace(name));
+                this._igMarkers[name] = m;
+            });
+            const all = Object.keys(counts).map(k => [pl[k].lat, pl[k].lng]);
+            if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.08));
+            map.invalidateSize();
+        },
+        _igStyleMarkers() {
+            Object.values(this._igMarkers).forEach(m => {
+                const on = this.igActiveCh === null || m._chs.has(this.igActiveCh);
+                m.setStyle({ fillOpacity: on ? 0.9 : 0.18, opacity: on ? 1 : 0.25 });
+            });
+        },
+        igFocusChapter(ci) {
+            this.igActiveCh = ci; this._igStyleMarkers();
+            const c = this.igData.chapters[ci], pl = this.igData.places || {};
+            const pts = [...new Set(c.posts.map(p => p.place))].filter(k => pl[k]).map(k => [pl[k].lat, pl[k].lng]);
+            if (this._igMap && pts.length) this._igMap.fitBounds(L.latLngBounds(pts).pad(0.4), { maxZoom: 9, animate: true });
+            const sec = document.getElementById('igt-ch-' + ci);
+            if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        },
+        igJumpPlace(name) {
+            this.igHlPlace = name;
+            const tiles = [...document.querySelectorAll('#igt-main .igt-tile')].filter(b => b.dataset.place === name);
+            if (tiles[0]) tiles[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+            clearTimeout(this._igHlTimer);
+            this._igHlTimer = setTimeout(() => { this.igHlPlace = null; }, 3500);
+        },
+        _igAsWonder(p, c, im) {
+            const my = (lg) => this._travelogueVisitedDate(this._igDayMonthYear(p.visit), lg);
+            return {
+                name_en: p.place, name_pt: p.place, name_es: p.place,
+                visited_en: my('en'), visited_pt: my('pt'), visited_es: my('es'),
+                city_en: p.place, city_pt: p.place, city_es: p.place,
+                country_en: c.country_en, country_pt: c.country_pt, country_es: c.country_es,
+                captions: { [im.img]: { en: p.caption_en || p.caption_es || '', pt: p.caption_pt || p.caption_es || '', es: p.caption_es || '' } }
+            };
+        },
+        _igDayMonthYear(iso) {
+            const [y, m, d] = iso.split('-').map(Number);
+            return d + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1] + ' ' + y;
         },
         openTraveloguePhoto(photo, gallery) {
             this.travelogueExpandedGallery = gallery;
@@ -6463,6 +6716,11 @@ createApp({
                     (this.placesPhotos[ck][place] || []).forEach(p => { if (p && p.file) pool.push({ wonder: this._placeAsWonder(place, c, ck, p), img: p.file, _place: true }); });
                 });
             });
+            Object.keys(this.igCache).forEach(id => {
+                const d = this.igCache[id], reg = this.igTrips.find(t => t.id === id);
+                if (!d || !reg) return;
+                d.chapters.forEach(c => c.posts.forEach(p => p.imgs.filter(im => !this.igIsVideo(im)).forEach(im => pool.push({ wonder: this._igAsWonder(p, c, im), img: im.img, _ig: reg.folder }))));
+            });
             if (!pool.length) return;
             this.randomPhoto = pool[Math.floor(Math.random() * pool.length)];
             this.showRandomPhoto = true;
@@ -6470,6 +6728,7 @@ createApp({
         },
         randomPhotoSrc(rp) {
             if (!rp) return '';
+            if (rp._ig) return this.igMediaBaseFor(rp._ig) + rp.img;
             return rp._place ? (this.mediaBase + 'Gallery/Places/' + rp.img) : (rp._travelogue ? (this.travelogueMediaBase + rp.img) : (this.mediaBase + 'Gallery/' + rp.img));
         },
 
@@ -6485,6 +6744,11 @@ createApp({
                     st.media.forEach(m => { if (this.travelogueIsVideo(m)) pool.push({ wonder: this._travelogueAsWonder(m, ch, st), vid: m.img, _travelogue: true }); });
                 });
             });
+            Object.keys(this.igCache).forEach(id => {
+                const d = this.igCache[id], reg = this.igTrips.find(t => t.id === id);
+                if (!d || !reg) return;
+                d.chapters.forEach(c => c.posts.forEach(p => p.imgs.filter(im => this.igIsVideo(im)).forEach(im => pool.push({ wonder: this._igAsWonder(p, c, im), vid: im.img, _ig: reg.folder }))));
+            });
             if (!pool.length) return;
             this.randomVideo = pool[Math.floor(Math.random() * pool.length)];
             this.showRandomVideo = true;
@@ -6492,6 +6756,7 @@ createApp({
         },
         randomVideoSrc(rv) {
             if (!rv) return '';
+            if (rv._ig) return this.igMediaBaseFor(rv._ig) + rv.vid;
             return rv._travelogue ? (this.travelogueMediaBase + rv.vid) : (this.mediaBase + 'Videos/' + rv.vid);
         },
         // Wonders' videos are silent by design, but the travelogue's keep their original

@@ -233,6 +233,13 @@
       }
     ]
   },
+  "BELARUS": {
+    "Minsk": [
+      {
+        "file": "belarus_minsk.webp"
+      }
+    ]
+  },
   "BELGIUM": {
     "Bruges": [
       {
@@ -415,10 +422,194 @@
       }
     ]
   },
+  "ESTONIA": {
+    "Tallinn": [
+      {
+        "file": "estonia_tallinn.webp"
+      }
+    ]
+  },
+  "FINLAND": {
+    "Helsinki": [
+      {
+        "file": "finland_helsinki.webp"
+      }
+    ]
+  },
   "FRANCE": {
+    "Paris": [
+      {
+        "file": "france_paris.webp"
+      }
+    ],
+    "Amboise": [
+      {
+        "file": "france_amboise.webp",
+        "caption": {
+          "en": "Leonardo Da Vinci's Tomb, Chapel of Saint-Hubert, Château Royal d'Amboise, Amboise",
+          "pt": "Túmulo de Leonardo Da Vinci, Capela de Saint-Hubert, Château Royal d'Amboise, Amboise",
+          "es": "Tumba de Leonardo Da Vinci, Capilla de Saint-Hubert, Château Royal d'Amboise, Amboise"
+        }
+      }
+    ],
+    "Angers": [
+      {
+        "file": "france_angers.webp"
+      }
+    ],
+    "Azay-le-Rideau": [
+      {
+        "file": "france_azay-le-rideau.webp",
+        "caption": {
+          "en": "Château d'Azay-le-Rideau",
+          "pt": "Château d'Azay-le-Rideau",
+          "es": "Château d'Azay-le-Rideau"
+        }
+      }
+    ],
     "Biarritz": [
       {
         "file": "france_biarritz.webp"
+      }
+    ],
+    "Bourges": [
+      {
+        "file": "france_bourges.webp",
+        "caption": {
+          "en": "Cathedral of St. Stephen Bourges",
+          "pt": "Catedral de Santo Estêvão de Bourges",
+          "es": "Catedral de San Esteban de Bourges"
+        }
+      }
+    ],
+    "Brissac-Quincé": [
+      {
+        "file": "france_brissac-quince.webp",
+        "caption": {
+          "en": "Château de Brissac",
+          "pt": "Château de Brissac",
+          "es": "Château de Brissac"
+        }
+      }
+    ],
+    "Caen": [
+      {
+        "file": "france_caen.webp"
+      }
+    ],
+    "Chambord": [
+      {
+        "file": "france_chambord.webp",
+        "caption": {
+          "en": "Château de Chambord",
+          "pt": "Château de Chambord",
+          "es": "Château de Chambord"
+        }
+      }
+    ],
+    "Cheverny": [
+      {
+        "file": "france_cheverny.webp",
+        "caption": {
+          "en": "Château de Cheverny",
+          "pt": "Château de Cheverny",
+          "es": "Château de Cheverny"
+        }
+      }
+    ],
+    "Chinon": [
+      {
+        "file": "france_chinon.webp",
+        "caption": {
+          "en": "Château de Chinon",
+          "pt": "Château de Chinon",
+          "es": "Château de Chinon"
+        }
+      }
+    ],
+    "Fontainebleau": [
+      {
+        "file": "france_fontainebleau.webp",
+        "caption": {
+          "en": "Château de Fontainebleau",
+          "pt": "Château de Fontainebleau",
+          "es": "Château de Fontainebleau"
+        }
+      }
+    ],
+    "Honfleur": [
+      {
+        "file": "france_honfleur.webp"
+      }
+    ],
+    "Langeais": [
+      {
+        "file": "france_langeais.webp",
+        "caption": {
+          "en": "Château de Langeais",
+          "pt": "Château de Langeais",
+          "es": "Château de Langeais"
+        }
+      }
+    ],
+    "Le Havre": [
+      {
+        "file": "france_le-havre.webp"
+      }
+    ],
+    "Mont Saint-Michel": [
+      {
+        "file": "france_mont-saint-michel.webp"
+      }
+    ],
+    "Nantes": [
+      {
+        "file": "france_nantes.webp"
+      }
+    ],
+    "Rennes": [
+      {
+        "file": "france_rennes.webp"
+      }
+    ],
+    "Rigny-Ussé": [
+      {
+        "file": "france_rigny-usse.webp",
+        "caption": {
+          "en": "Château de Ussé",
+          "pt": "Château de Ussé",
+          "es": "Château de Ussé"
+        }
+      }
+    ],
+    "Rouen": [
+      {
+        "file": "france_rouen.webp"
+      }
+    ],
+    "Saint-Malo": [
+      {
+        "file": "france_saint-malo.webp"
+      }
+    ],
+    "Saumur": [
+      {
+        "file": "france_saumur.webp",
+        "caption": {
+          "en": "Château de Saumur",
+          "pt": "Château de Saumur",
+          "es": "Château de Saumur"
+        }
+      }
+    ],
+    "Serrant": [
+      {
+        "file": "france_serrant.webp",
+        "caption": {
+          "en": "Château de Serrant",
+          "pt": "Château de Serrant",
+          "es": "Château de Serrant"
+        }
       }
     ],
     "Strasburg": [
@@ -428,6 +619,26 @@
           "en": "Petite-France, Strasbourg",
           "pt": "Petite-France, Estrasburgo",
           "es": "Petite-France, Estrasburgo"
+        }
+      }
+    ],
+    "Versailles": [
+      {
+        "file": "france_versailles.webp",
+        "caption": {
+          "en": "Château de Versailles",
+          "pt": "Château de Versailles",
+          "es": "Château de Versailles"
+        }
+      }
+    ],
+    "Villandry": [
+      {
+        "file": "france_villandry.webp",
+        "caption": {
+          "en": "Château de Villandry",
+          "pt": "Château de Villandry",
+          "es": "Château de Villandry"
         }
       }
     ]
@@ -1046,10 +1257,24 @@
       }
     ]
   },
+  "LATVIA": {
+    "Riga": [
+      {
+        "file": "latvia_riga.webp"
+      }
+    ]
+  },
   "LIECHTENSTEIN": {
     "Vaduz": [
       {
         "file": "liechtenstein_vaduz.webp"
+      }
+    ]
+  },
+  "LITHUANIA": {
+    "Vilnius": [
+      {
+        "file": "lithuania_vilnius.webp"
       }
     ]
   },
@@ -1124,6 +1349,33 @@
     "Doha": [
       {
         "file": "qatar_doha.webp"
+      }
+    ]
+  },
+  "RUSSIA": {
+    "Moscow": [
+      {
+        "file": "russia_moscow.webp",
+        "caption": {
+          "en": "Red Square, Moscow",
+          "pt": "Praça Vermelha, Moscou",
+          "es": "Plaza Roja, Moscú"
+        }
+      }
+    ],
+    "Petergof": [
+      {
+        "file": "russia_petergof.webp",
+        "caption": {
+          "en": "Peterhof Palace, Petergof",
+          "pt": "Palácio de Peterhof, Petergof",
+          "es": "Palacio de Peterhof, Petergof"
+        }
+      }
+    ],
+    "St. Petersburg": [
+      {
+        "file": "russia_st-petersburg.webp"
       }
     ]
   },
@@ -1515,6 +1767,18 @@
     "Sariyer": [
       {
         "file": "turkey_sariyer.webp"
+      }
+    ]
+  },
+  "UNITED ARAB EMIRATES": {
+    "Dubai": [
+      {
+        "file": "united-arab-emirates_dubai.webp",
+        "caption": {
+          "en": "Marina, Dubai",
+          "pt": "Marina, Dubai",
+          "es": "Marina, Dubai"
+        }
       }
     ]
   },
