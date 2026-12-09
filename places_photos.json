@@ -942,6 +942,41 @@
       {
         "file": "indonesia_jakarta.webp"
       }
+    ],
+    "Borobudur": [
+      {
+        "file": "indonesia_borobudur.webp"
+      }
+    ],
+    "Denpasar": [
+      {
+        "file": "indonesia_denpasar.webp",
+        "caption": {
+          "en": "Denpasar, Bali",
+          "pt": "Denpasar, Bali",
+          "es": "Denpasar, Bali"
+        }
+      }
+    ],
+    "Nusa Dua": [
+      {
+        "file": "indonesia_nusa-dua.webp",
+        "caption": {
+          "en": "Nusa Dua, Bali",
+          "pt": "Nusa Dua, Bali",
+          "es": "Nusa Dua, Bali"
+        }
+      }
+    ],
+    "Yogyakarta": [
+      {
+        "file": "indonesia_yogyakarta.webp",
+        "caption": {
+          "en": "Prambanan Temple Compounds, Yogyakarta",
+          "pt": "Complexo de Templos de Prambanan, Yogyakarta",
+          "es": "Complejo de Templos de Prambanan, Yogyakarta"
+        }
+      }
     ]
   },
   "ITALY": {
@@ -1111,6 +1146,13 @@
           "pt": "Praça da Liberdade com a Prefeitura de Novi Sad.",
           "es": "Plaza de la Libertad con el Ayuntamiento de Novi Sad."
         }
+      }
+    ]
+  },
+  "SINGAPORE": {
+    "Singapore": [
+      {
+        "file": "singapore_singapore.webp"
       }
     ]
   },
