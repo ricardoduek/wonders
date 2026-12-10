@@ -509,6 +509,11 @@
         "file": "france_angers.webp"
       }
     ],
+    "Antibes": [
+      {
+        "file": "france_antibes.webp"
+      }
+    ],
     "Arles": [
       {
         "file": "france_arles.webp",
@@ -531,6 +536,16 @@
           "en": "Château d'Azay-le-Rideau",
           "pt": "Château d'Azay-le-Rideau",
           "es": "Château d'Azay-le-Rideau"
+        }
+      }
+    ],
+    "Beaulieu-sur-Mer": [
+      {
+        "file": "france_beaulieu-sur-mer.webp",
+        "caption": {
+          "en": "Villa Ephrussi de Rothschild, Beaulieu-sur-Mer",
+          "pt": "Villa Ephrussi de Rothschild, Beaulieu-sur-Mer",
+          "es": "Villa Ephrussi de Rothschild, Beaulieu-sur-Mer"
         }
       }
     ],
@@ -594,6 +609,11 @@
         }
       }
     ],
+    "Eze": [
+      {
+        "file": "france_eze.webp"
+      }
+    ],
     "Fontainebleau": [
       {
         "file": "france_fontainebleau.webp",
@@ -624,6 +644,11 @@
         "file": "france_le-havre.webp"
       }
     ],
+    "Menton": [
+      {
+        "file": "france_menton.webp"
+      }
+    ],
     "Mont Saint-Michel": [
       {
         "file": "france_mont-saint-michel.webp"
@@ -632,6 +657,11 @@
     "Nantes": [
       {
         "file": "france_nantes.webp"
+      }
+    ],
+    "Nice": [
+      {
+        "file": "france_nice.webp"
       }
     ],
     "Rennes": [
@@ -717,6 +747,11 @@
           "pt": "Château de Villandry",
           "es": "Château de Villandry"
         }
+      }
+    ],
+    "Villefranche-Sur-Mer": [
+      {
+        "file": "france_villefranche-sur-mer.webp"
       }
     ]
   },
@@ -1328,6 +1363,16 @@
         "file": "italy_pisa.webp"
       }
     ],
+    "Portofino": [
+      {
+        "file": "italy_portofino.webp"
+      }
+    ],
+    "Riomaggiore": [
+      {
+        "file": "italy_riomaggiore.webp"
+      }
+    ],
     "Sanremo": [
       {
         "file": "italy_sanremo.webp"
@@ -1346,6 +1391,11 @@
     "Venezia": [
       {
         "file": "italy_venezia.webp"
+      }
+    ],
+    "Vernazza": [
+      {
+        "file": "italy_vernazza.webp"
       }
     ],
     "Verona": [
