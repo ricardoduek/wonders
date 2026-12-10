@@ -509,6 +509,16 @@
         "file": "france_angers.webp"
       }
     ],
+    "Arles": [
+      {
+        "file": "france_arles.webp",
+        "caption": {
+          "en": "Arles Amphitheatre",
+          "pt": "Anfiteatro de Arles",
+          "es": "Anfiteatro de Arlés"
+        }
+      }
+    ],
     "Azay-le-Rideau": [
       {
         "file": "france_azay-le-rideau.webp",
