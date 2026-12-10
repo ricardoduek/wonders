@@ -285,6 +285,16 @@
         "file": "brazil_canela.webp"
       }
     ],
+    "Criciúma": [
+      {
+        "file": "brazil_criciuma.webp",
+        "caption": {
+          "en": "Congress Square, Criciúma",
+          "pt": "Praça do Congresso, Criciúma",
+          "es": "Plaza del Congreso, Criciúma"
+        }
+      }
+    ],
     "Diamantina": [
       {
         "file": "brazil_diamantina.webp"
@@ -340,6 +350,11 @@
         "file": "brazil_sao-francisco-do-sul.webp"
       }
     ],
+    "São Paulo": [
+      {
+        "file": "brazil_sao-paulo.webp"
+      }
+    ],
     "Tiradentes": [
       {
         "file": "brazil_tiradentes.webp"
@@ -390,6 +405,33 @@
       }
     ]
   },
+  "CUBA": {
+    "Havana": [
+      {
+        "file": "cuba_havana.webp",
+        "caption": {
+          "en": "The University of Havana",
+          "pt": "A Universidade de Havana",
+          "es": "La Universidad de la Habana"
+        }
+      }
+    ],
+    "Matanzas": [
+      {
+        "file": "cuba_matanzas.webp",
+        "caption": {
+          "en": "Bacunayagua Bridge, Matanzas",
+          "pt": "Ponte de Bacunayagua, Matanzas",
+          "es": "Puente Bacunayagua, Matanzas"
+        }
+      }
+    ],
+    "Varadero": [
+      {
+        "file": "cuba_varadero.webp"
+      }
+    ]
+  },
   "CZECH REPUBLIC": {
     "Prague": [
       {
@@ -408,6 +450,16 @@
           "en": "Old Town, Brno",
           "pt": "Centro Histórico, Brno",
           "es": "Casco Antiguo, Brno"
+        }
+      }
+    ],
+    "Karlstejn": [
+      {
+        "file": "czech-republic_karlstejn.webp",
+        "caption": {
+          "en": "Karlstejn Castle, Karlstejn",
+          "pt": "Castelo de Karlstejn, Karlstejn",
+          "es": "Castillo de Karlstejn, Karlstejn"
         }
       }
     ],
@@ -827,6 +879,16 @@
     "Peterzell": [
       {
         "file": "germany_peterzell.webp"
+      }
+    ],
+    "Potsdam": [
+      {
+        "file": "germany_potsdam.webp",
+        "caption": {
+          "en": "Sanssouci Schloss, Potsdam",
+          "pt": "Palácio de Sanssouci, Potsdam",
+          "es": "Palacio de Sanssouci, Potsdam"
+        }
       }
     ],
     "Rastatt": [
