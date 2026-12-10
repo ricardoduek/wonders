@@ -1283,6 +1283,11 @@
         "file": "italy_firenze.webp"
       }
     ],
+    "Genoa": [
+      {
+        "file": "italy_genoa.webp"
+      }
+    ],
     "Iseo": [
       {
         "file": "italy_iseo.webp"
@@ -1368,6 +1373,13 @@
     "Kuala Lumpur": [
       {
         "file": "malaysia_kuala-lumpur.webp"
+      }
+    ]
+  },
+  "MONACO": {
+    "Monaco": [
+      {
+        "file": "monaco_monaco.webp"
       }
     ]
   },
