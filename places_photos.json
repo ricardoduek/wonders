@@ -659,6 +659,11 @@
         "file": "france_saint-malo.webp"
       }
     ],
+    "Saint-Raphaël": [
+      {
+        "file": "france_saint-raphael.webp"
+      }
+    ],
     "Saint-Tropez": [
       {
         "file": "france_saint-tropez.webp"
@@ -1321,6 +1326,11 @@
     "Pisa": [
       {
         "file": "italy_pisa.webp"
+      }
+    ],
+    "Savona": [
+      {
+        "file": "italy_savona.webp"
       }
     ],
     "Siena": [
