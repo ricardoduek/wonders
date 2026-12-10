@@ -651,10 +651,26 @@
         .igt-tile span { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 6px 4px; font-size: 10.5px; color: #eee; background: linear-gradient(transparent, rgba(0,0,0,0.8)); text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: 'Inter', sans-serif; }
         .igt-tile.hl { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold); }
         .igt-hint { font-size: 12px; color: var(--grey); margin: 14px 0 0; font-family: 'Inter', sans-serif; }
+        /* igt-ui-fix */
+        .cities-card-cam { display: none !important; }
+        .city-detail-cam { margin-left: 16px !important; }
+        .igt-card-flags .fi { display: block; width: 100%; height: auto; line-height: 0; aspect-ratio: 4 / 3; }
+        .igt-cap-wrap { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; align-items: center; max-width: 100%; }
+        .igt-box .expanded-overlay .igt-cap-wrap .photo-caption { max-height: 22vh; }
+        .igt-fs-btn { position: absolute; top: 12px; right: 16px; z-index: 30; width: 42px; height: 42px; border-radius: 50%; background: rgba(0,0,0,0.55); border: 1px solid rgba(197,160,89,0.7); color: #f0dba8; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 16px; padding: 0; }
+        .igt-fs-btn:hover { background: rgba(197,160,89,0.22); }
+        .igt-fs-btn.cap { right: 66px; }
+        .igt-fs-nav { display: flex; position: absolute; top: 50%; transform: translateY(-50%); z-index: 25; width: 46px; height: 46px; border-radius: 50%; background: rgba(0,0,0,0.55); border: 1px solid rgba(197,160,89,0.7); color: #f0dba8; cursor: pointer; align-items: center; justify-content: center; font-size: 18px; padding: 0; }
+        .igt-fs-nav.prev { left: 14px; } .igt-fs-nav.next { right: 14px; }
+        .igt-box .expanded-overlay.igt-fs { position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: 100vw; height: 100vh; z-index: 30000; background: #000; padding: 0; gap: 0; justify-content: center; align-items: center; }
+        .igt-box .expanded-overlay.igt-fs .expanded-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; max-height: none !important; object-fit: contain; }
+        .igt-box .expanded-overlay.igt-fs .photo-nav-row { display: none; }
+        .igt-box .expanded-overlay.igt-fs .igt-cap-wrap { position: absolute; left: 0; right: 0; bottom: 0; z-index: 20; padding: 46px 70px 14px; background: linear-gradient(transparent, rgba(0,0,0,0.88)); max-height: 45vh; overflow: auto; }
+        @media (max-width: 900px) { .igt-box .expanded-overlay.igt-fs .igt-cap-wrap { padding: 40px 14px 12px; } .igt-fs-nav { width: 38px; height: 38px; } }
         .igt-loading { flex: 1; display: flex; align-items: center; justify-content: center; color: var(--grey); }
         .igt-cap-place { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: #f0dba8; margin-top: 8px; }
         .igt-cap-date { font-size: 11px; color: var(--grey); text-align: center; margin-bottom: 4px; font-family: 'Inter', sans-serif; }
-        .igt-card-flags { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 6px; font-size: 1rem; }
+        .igt-card-flags { display: grid; grid-template-columns: repeat(var(--cols, 10), minmax(0, 1fr)); gap: 4px; max-width: calc(var(--cols, 10) * 30px); margin: 2px 0 6px; }
         .igt-pin-tip { background: #111; color: #f0dba8; border: 1px solid rgba(197,160,89,0.4); font-size: 12px; }
         .igt-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -62%); width: 38px; height: 38px; border-radius: 50%; background: rgba(0,0,0,0.55); border: 1px solid rgba(240,219,168,0.8); color: #f0dba8; display: flex; align-items: center; justify-content: center; font-size: 14px; padding-left: 2px; box-sizing: border-box; pointer-events: none; }
         /* igt-lightbox-fix: image takes the leftover height, everything else is always visible */
@@ -1803,7 +1819,7 @@
             <div class="next-trip-dest">
                 <span class="next-trip-country">{{ it['name_' + lang] || it.name_en }}</span>
             </div>
-            <div class="igt-card-flags"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
+            <div class="igt-card-flags" :style="{ '--cols': igFlagCols(it) }"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
             <span class="next-trip-dates">{{ it['dates_' + lang] || it.dates_en }}</span>
         </div>
     </div>
@@ -1872,7 +1888,7 @@
             <div class="next-trip-dest">
                 <span class="next-trip-country">{{ it['name_' + lang] || it.name_en }}</span>
             </div>
-            <div class="igt-card-flags"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
+            <div class="igt-card-flags" :style="{ '--cols': igFlagCols(it) }"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
             <span class="next-trip-dates">{{ it['dates_' + lang] || it.dates_en }}</span>
         </div>
     </div>
@@ -2544,12 +2560,18 @@
             <div v-else class="igt-loading">{{ igT('loading') }}</div>
 
             <!-- Photo lightbox -->
-            <div v-if="igLbItem" class="expanded-overlay travelogue-lightbox">
+            <div v-if="igLbItem" ref="igLb" :class="['expanded-overlay', 'travelogue-lightbox', igFs ? 'igt-fs' : '']" @touchstart.passive="igTouchStart" @touchend.passive="igTouchEnd">
+                <button v-if="igFs || !igIsVideo(igLbItem.im)" class="igt-fs-btn" @click.stop="igToggleFs" :title="igFs ? igT('exitfs') : igT('fullscreen')"><i :class="igFs ? 'fa-solid fa-compress' : 'fa-solid fa-expand'"></i></button>
+                <button v-if="igFs" class="igt-fs-btn cap" @click.stop="igFsCap = !igFsCap" :title="igT('captiontoggle')"><i class="fa-solid fa-align-left"></i></button>
+                <button v-if="igFs" class="igt-fs-nav prev" @click.stop="igNavPhoto(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+                <button v-if="igFs" class="igt-fs-nav next" @click.stop="igNavPhoto(1)"><i class="fa-solid fa-chevron-right"></i></button>
                 <video v-if="igIsVideo(igLbItem.im)" :key="igLbItem.im.img" :src="igBase + igLbItem.im.img" class="expanded-img" controls autoplay playsinline></video>
                 <img v-else :src="igBase + igLbItem.im.img" class="expanded-img">
+                <div class="igt-cap-wrap" v-show="!igFs || igFsCap">
                 <div class="igt-cap-place"><span :class="['fi', 'fi-' + igLbItem.c.iso]"></span>{{ igLbItem.p.place }}</div>
                 <div class="igt-cap-date">{{ igLbItem.c['name_' + lang] || igLbItem.c.name_en }} · {{ igT('visited') }} {{ igFmtDate(igLbItem.p.visit) }}</div>
                 <p v-if="igCaption(igLbItem.p)" class="photo-caption" style="white-space: pre-line;">{{ igCaption(igLbItem.p) }}</p>
+                </div>
                 <div class="photo-nav-row">
                     <button class="photo-nav-btn" @click="igNavPhoto(-1)"><i class="fa-solid fa-chevron-left"></i></button>
                     <button class="nav-action-btn" @click="igLbIndex = -1">{{ content[lang].close }}</button>
@@ -3389,7 +3411,7 @@ createApp({
             showAboutMe: false, showTrips: false, showTripsTimeline: false, showMusicList: false, showNextWonders: false, showNextWondersMap: false, nwMap: null, nwClusterGroup: null, showCitiesMap: false, cmMap: null, cmCluster: null, cityCoords: {}, cmCount: 0, cmLoaded: false,
             showTravelogue: false, travelogueChapterIndex: 0, _travelogueBoliviaMap: null, _travelogueBoliviaMarkers: [],
             travelogueExpandedPhoto: null, travelogueExpandedGallery: [],
-            igTrips: [], igCache: {}, igCur: null, igData: null, showIgTravelogue: false, igActiveCh: null, igLbIndex: -1, igHlPlace: null, _igMap: null, _igMarkers: {}, _igHlTimer: null,
+            igTrips: [], igCache: {}, igCur: null, igData: null, showIgTravelogue: false, igFs: false, igFsCap: true, igActiveCh: null, igLbIndex: -1, igHlPlace: null, _igMap: null, _igMarkers: {}, _igHlTimer: null,
             musicSort: 'wonder', nextWondersSort: 'wonder', _returnToMusic: false,
             visitedWonders: JSON.parse(localStorage.getItem('wonders_visited') || '[]'),
             beenThereConfirm: false, showBackToTop: false, showDownToEnd: false,
@@ -4852,6 +4874,8 @@ createApp({
             .then(r => r.ok ? r.json() : [])
             .then(list => { this.igTrips = list; list.forEach(t => this.igEnsureLoaded(t.id)); })
             .catch(e => console.warn('Instagram trips list failed to load:', e));
+        this._onIgFs = () => { if (!(document.fullscreenElement || document.webkitFullscreenElement)) this.igFs = false; };
+        document.addEventListener('fullscreenchange', this._onIgFs); document.addEventListener('webkitfullscreenchange', this._onIgFs);
         try {
             const cityRes = await fetch('visited_cities.json');
             this.visitedCities = await cityRes.json();
@@ -4917,6 +4941,7 @@ createApp({
                 else if (this.showNextWonders)     this.showNextWonders = false;
                 else if (this.showNextWondersMap)  this.closeNextWondersMap();
                 else if (this.showCitiesMap)       this.closeCitiesMap();
+                else if (this.igFs)                this.igExitFs();
                 else if (this.igLbIndex >= 0)      this.igLbIndex = -1;
                 else if (this.showIgTravelogue)    this.closeIgTravelogue();
                 else if (this.showTravelogue)      this.closeTravelogue();
@@ -4926,6 +4951,8 @@ createApp({
                 else if (this.showCountriesList)   this.showCountriesList = false;
                 else if (this.showTimeline)        this.showTimeline = false;
                 else if (this.selected)            this.closeWonder();
+            } else if (this.igLbIndex >= 0 && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
+                this.igNavPhoto(e.key === 'ArrowRight' ? 1 : -1);
             } else if (this.selected && !this.expandedMedia) {
                 if      (e.key === 'ArrowRight')  this.navWonder(1);
                 else if (e.key === 'ArrowLeft')   this.navWonder(-1);
@@ -5036,9 +5063,9 @@ createApp({
         // ── Instagram trip travelogues (generic: ig_trips.json + ig_trips/<id>.json) ──
         igT(k) {
             const d = {
-                en: { photos: 'photos', videos: 'videos', visited: 'Visited', of: 'of', places: 'places', label: 'Trip Travelogue', open: 'Open the travelogue', loading: 'Loading…', hint: 'Click a photo to enlarge it and read its caption. Click a pin on the map to jump to that place.' },
-                pt: { photos: 'fotos', videos: 'vídeos', visited: 'Visitado', of: 'de', places: 'lugares', label: 'Diário de Viagem', open: 'Abrir o diário de viagem', loading: 'Carregando…', hint: 'Clique numa foto para ampliá-la e ler a legenda. Clique num pino do mapa para ir ao lugar.' },
-                es: { photos: 'fotos', videos: 'videos', visited: 'Visitado', of: 'de', places: 'lugares', label: 'Diario de Viaje', open: 'Abrir el diario de viaje', loading: 'Cargando…', hint: 'Haz clic en una foto para ampliarla y leer el pie. Haz clic en un pin del mapa para ir al lugar.' }
+                en: { photos: 'photos', videos: 'videos', fullscreen: 'Full screen', exitfs: 'Exit full screen', captiontoggle: 'Show / hide the caption', visited: 'Visited', of: 'of', places: 'places', label: 'Trip Travelogue', open: 'Open the travelogue', loading: 'Loading…', hint: 'Click a photo to enlarge it and read its caption. Click a pin on the map to jump to that place.' },
+                pt: { photos: 'fotos', videos: 'vídeos', fullscreen: 'Tela cheia', exitfs: 'Sair da tela cheia', captiontoggle: 'Mostrar / ocultar a legenda', visited: 'Visitado', of: 'de', places: 'lugares', label: 'Diário de Viagem', open: 'Abrir o diário de viagem', loading: 'Carregando…', hint: 'Clique numa foto para ampliá-la e ler a legenda. Clique num pino do mapa para ir ao lugar.' },
+                es: { photos: 'fotos', videos: 'videos', fullscreen: 'Pantalla completa', exitfs: 'Salir de pantalla completa', captiontoggle: 'Mostrar / ocultar el pie', visited: 'Visitado', of: 'de', places: 'lugares', label: 'Diario de Viaje', open: 'Abrir el diario de viaje', loading: 'Cargando…', hint: 'Haz clic en una foto para ampliarla y leer el pie. Haz clic en un pin del mapa para ir al lugar.' }
             };
             return (d[this.lang] || d.en)[k];
         },
@@ -5079,6 +5106,24 @@ createApp({
         },
         igCaption(p) { return p['caption_' + this.lang] || p.caption_es || p.caption_en || ''; },
         igIsVideo(im) { return /\.(mp4|webm|mov|m4v)$/i.test((im && im.img) || ''); },
+        igToggleFs() {
+            if (this.igFs) { this.igExitFs(); return; }
+            this.igFs = true;
+            const el = this.$refs.igLb, rq = el && (el.requestFullscreen || el.webkitRequestFullscreen);
+            if (rq) { try { const pr = rq.call(el); if (pr && pr.catch) pr.catch(() => {}); } catch (e) {} }
+        },
+        igExitFs() {
+            this.igFs = false;
+            if (document.fullscreenElement || document.webkitFullscreenElement) { try { (document.exitFullscreen || document.webkitExitFullscreen).call(document); } catch (e) {} }
+        },
+        igTouchStart(e) { const t = e.changedTouches && e.changedTouches[0]; this._igTx = (t && e.target.tagName !== 'VIDEO') ? [t.clientX, t.clientY] : null; },
+        igTouchEnd(e) {
+            const t = e.changedTouches && e.changedTouches[0];
+            if (!this._igTx || !t) return;
+            const dx = t.clientX - this._igTx[0], dy = t.clientY - this._igTx[1]; this._igTx = null;
+            if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) this.igNavPhoto(dx < 0 ? 1 : -1);
+        },
+        igFlagCols(it) { const n = (it.countries || []).length; return n > 10 ? Math.ceil(n / 2) : Math.max(n, 1); },
         igChapterMeta(c) {
             const v = c.posts.map(p => p.visit).sort();
             const places = new Set(c.posts.map(p => p.place)).size;
@@ -8018,6 +8063,7 @@ createApp({
         }
     },
     watch: {
+        igLbIndex(v) { if (v < 0 && this.igFs) this.igExitFs(); },
         lang() { this.initMap(); if (this.showNextWondersMap) this.initNextWondersMap(); if (this.showCitiesMap) this.initCitiesMap(); },
         unescoFilter() { this.initMap(); },
         selectedRegion(newRegion) {
