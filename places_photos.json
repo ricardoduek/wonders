@@ -579,6 +579,36 @@
         "file": "france_caen.webp"
       }
     ],
+    "Cannes": [
+      {
+        "file": "france_cannes.webp",
+        "caption": {
+          "en": "Vieux Port (Old Harbor), Cannes",
+          "pt": "Vieux Port (Porto Velho), Cannes",
+          "es": "Vieux Port (Puerto Viejo), Cannes"
+        }
+      }
+    ],
+    "Cap-Ferrat": [
+      {
+        "file": "france_cap-ferrat.webp",
+        "caption": {
+          "en": "Saint-Jean-Cap-Ferrat",
+          "pt": "Saint-Jean-Cap-Ferrat",
+          "es": "Saint-Jean-Cap-Ferrat"
+        }
+      }
+    ],
+    "Cassis": [
+      {
+        "file": "france_cassis.webp",
+        "caption": {
+          "en": "Route des Crêtes, Cap Canaille cliffside above Cassis",
+          "pt": "Route des Crêtes, penhasco de Cap Canaille acima de Cassis",
+          "es": "Route des Crêtes, el acantilado de Cap Canaille sobre Cassis"
+        }
+      }
+    ],
     "Chambord": [
       {
         "file": "france_chambord.webp",
@@ -624,6 +654,11 @@
         }
       }
     ],
+    "Gordes": [
+      {
+        "file": "france_gordes.webp"
+      }
+    ],
     "Honfleur": [
       {
         "file": "france_honfleur.webp"
@@ -642,6 +677,21 @@
     "Le Havre": [
       {
         "file": "france_le-havre.webp"
+      }
+    ],
+    "Les-Baux-de-Provence": [
+      {
+        "file": "france_les-baux-de-provence.webp"
+      }
+    ],
+    "Marseille": [
+      {
+        "file": "france_marseille.webp",
+        "caption": {
+          "en": "Basilica of Notre-Dame de la Garde (La Bonne Mère), Marseille",
+          "pt": "Basílica de Notre-Dame de la Garde (La Bonne Mère), Marselha",
+          "es": "Basílica de Notre-Dame de la Garde (La Bonne Mère), Marsella"
+        }
       }
     ],
     "Menton": [
@@ -682,6 +732,11 @@
     "Rouen": [
       {
         "file": "france_rouen.webp"
+      }
+    ],
+    "Roussillon": [
+      {
+        "file": "france_roussillon.webp"
       }
     ],
     "Saint-Malo": [
@@ -751,7 +806,12 @@
     ],
     "Villefranche-Sur-Mer": [
       {
-        "file": "france_villefranche-sur-mer.webp"
+        "file": "france_villefranche-sur-mer.webp",
+        "caption": {
+          "en": "Port de la Santé, Villefranche-sur-Mer",
+          "pt": "Port de la Santé, Villefranche-sur-Mer",
+          "es": "Port de la Santé, Villefranche-sur-Mer"
+        }
       }
     ]
   },
@@ -1313,6 +1373,16 @@
     ]
   },
   "ITALY": {
+    "Andora": [
+      {
+        "file": "italy_andora.webp",
+        "caption": {
+          "en": "Marina di Andora",
+          "pt": "Marina di Andora",
+          "es": "Marina di Andora"
+        }
+      }
+    ],
     "Bergamo": [
       {
         "file": "italy_bergamo.webp"
@@ -1338,6 +1408,16 @@
         "file": "italy_genoa.webp"
       }
     ],
+    "Imperia": [
+      {
+        "file": "italy_imperia.webp",
+        "caption": {
+          "en": "Porto Maurizio, Imperia",
+          "pt": "Porto Maurizio, Imperia",
+          "es": "Porto Maurizio, Imperia"
+        }
+      }
+    ],
     "Iseo": [
       {
         "file": "italy_iseo.webp"
@@ -1351,6 +1431,11 @@
     "Milano": [
       {
         "file": "italy_milano.webp"
+      }
+    ],
+    "Monterosso al Mare": [
+      {
+        "file": "italy_monterosso-al-mare.webp"
       }
     ],
     "Padova": [
@@ -1380,7 +1465,12 @@
     ],
     "Savona": [
       {
-        "file": "italy_savona.webp"
+        "file": "italy_savona.webp",
+        "caption": {
+          "en": "Fortezza del Priamar, Savona",
+          "pt": "Fortezza del Priamar, Savona",
+          "es": "Fortezza del Priamar, Savona"
+        }
       }
     ],
     "Siena": [
