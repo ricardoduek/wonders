@@ -494,6 +494,11 @@
         "file": "france_paris.webp"
       }
     ],
+    "Aix-en-Provence": [
+      {
+        "file": "france_aix-en-provence.webp"
+      }
+    ],
     "Amboise": [
       {
         "file": "france_amboise.webp",
@@ -684,6 +689,11 @@
         "file": "france_les-baux-de-provence.webp"
       }
     ],
+    "Manosque": [
+      {
+        "file": "france_manosque.webp"
+      }
+    ],
     "Marseille": [
       {
         "file": "france_marseille.webp",
@@ -782,6 +792,11 @@
           "pt": "Petite-France, Estrasburgo",
           "es": "Petite-France, Estrasburgo"
         }
+      }
+    ],
+    "Theoule-sur-Mer": [
+      {
+        "file": "france_theoule-sur-mer.webp"
       }
     ],
     "Versailles": [
@@ -1373,6 +1388,11 @@
     ]
   },
   "ITALY": {
+    "Albenga": [
+      {
+        "file": "italy_albenga.webp"
+      }
+    ],
     "Andora": [
       {
         "file": "italy_andora.webp",
