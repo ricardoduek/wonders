@@ -1,4 +1,21 @@
 {
+  "ANDORRA": {
+    "Andorra la Vella": [
+      {
+        "file": "andorra_andorra-la-vella.webp"
+      }
+    ],
+    "Pas de la Casa": [
+      {
+        "file": "andorra_pas-de-la-casa.webp"
+      }
+    ],
+    "Soldeu": [
+      {
+        "file": "andorra_soldeu.webp"
+      }
+    ]
+  },
   "ARGENTINA": {
     "Cafayate": [
       {
@@ -648,6 +665,11 @@
         }
       }
     ],
+    "Carcassonne": [
+      {
+        "file": "france_carcassonne.webp"
+      }
+    ],
     "Cassis": [
       {
         "file": "france_cassis.webp",
@@ -773,9 +795,19 @@
         "file": "france_nantes.webp"
       }
     ],
+    "Narbonne": [
+      {
+        "file": "france_narbonne.webp"
+      }
+    ],
     "Nice": [
       {
         "file": "france_nice.webp"
+      }
+    ],
+    "Perpignan": [
+      {
+        "file": "france_perpignan.webp"
       }
     ],
     "Rennes": [
@@ -1697,6 +1729,13 @@
       }
     ]
   },
+  "MOROCCO": {
+    "Marrakech": [
+      {
+        "file": "morocco_marrakech.webp"
+      }
+    ]
+  },
   "NETHERLANDS": {
     "Amsterdam": [
       {
@@ -1878,6 +1917,11 @@
         }
       }
     ],
+    "Barcelona": [
+      {
+        "file": "spain_barcelona.webp"
+      }
+    ],
     "Benidorm": [
       {
         "file": "spain_benidorm.webp"
@@ -1916,6 +1960,11 @@
     "Fuengirola": [
       {
         "file": "spain_fuengirola.webp"
+      }
+    ],
+    "Girona": [
+      {
+        "file": "spain_girona.webp"
       }
     ],
     "Granada": [
@@ -1958,6 +2007,11 @@
         "file": "spain_lekeitio.webp"
       }
     ],
+    "L'Hospitalet de Llobregat": [
+      {
+        "file": "spain_l-hospitalet-de-llobregat.webp"
+      }
+    ],
     "Málaga": [
       {
         "file": "spain_malaga.webp",
@@ -1966,6 +2020,11 @@
           "pt": "Castelo de Gibralfaro, Málaga",
           "es": "Castillo de Gilbralfaro, Málaga"
         }
+      }
+    ],
+    "Montserrat": [
+      {
+        "file": "spain_montserrat.webp"
       }
     ],
     "Pamplona": [
