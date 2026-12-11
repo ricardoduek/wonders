@@ -486,6 +486,33 @@
       }
     ]
   },
+  "EGYPT": {
+    "Cairo": [
+      {
+        "file": "egypt_cairo.webp"
+      }
+    ],
+    "Alexandria": [
+      {
+        "file": "egypt_alexandria.webp"
+      }
+    ],
+    "Abu Simbel": [
+      {
+        "file": "egypt_abu-simbel.webp"
+      }
+    ],
+    "Giza": [
+      {
+        "file": "egypt_giza.webp"
+      }
+    ],
+    "Sharm El Sheikh": [
+      {
+        "file": "egypt_sharm-el-sheikh.webp"
+      }
+    ]
+  },
   "ESTONIA": {
     "Tallinn": [
       {
@@ -1131,6 +1158,13 @@
       }
     ]
   },
+  "GREECE": {
+    "Athens": [
+      {
+        "file": "greece_athens.webp"
+      }
+    ]
+  },
   "HONG KONG": {
     "Hong Kong": [
       {
@@ -1414,7 +1448,19 @@
       }
     ]
   },
+  "ISRAEL": {
+    "Eilat": [
+      {
+        "file": "israel_eilat.webp"
+      }
+    ]
+  },
   "ITALY": {
+    "Roma": [
+      {
+        "file": "italy_roma.webp"
+      }
+    ],
     "Albenga": [
       {
         "file": "italy_albenga.webp"
@@ -1438,6 +1484,11 @@
     "Bressanone": [
       {
         "file": "italy_bressanone.webp"
+      }
+    ],
+    "Capri": [
+      {
+        "file": "italy_capri.webp"
       }
     ],
     "Como": [
@@ -1495,9 +1546,19 @@
         "file": "italy_pisa.webp"
       }
     ],
+    "Pompei": [
+      {
+        "file": "italy_pompei.webp"
+      }
+    ],
     "Portofino": [
       {
         "file": "italy_portofino.webp"
+      }
+    ],
+    "Positano": [
+      {
+        "file": "italy_positano.webp"
       }
     ],
     "Riomaggiore": [
@@ -1525,6 +1586,16 @@
         "file": "italy_siena.webp"
       }
     ],
+    "Taormina": [
+      {
+        "file": "italy_taormina.webp"
+      }
+    ],
+    "Torre del Greco": [
+      {
+        "file": "italy_torre-del-greco.webp"
+      }
+    ],
     "Venezia": [
       {
         "file": "italy_venezia.webp"
@@ -1543,6 +1614,23 @@
     "Vicenza": [
       {
         "file": "italy_vicenza.webp"
+      }
+    ]
+  },
+  "JORDAN": {
+    "Aqaba": [
+      {
+        "file": "jordan_aqaba.webp"
+      }
+    ],
+    "Petra": [
+      {
+        "file": "jordan_petra.webp"
+      }
+    ],
+    "Wadi Rum": [
+      {
+        "file": "jordan_wadi-rum.webp"
       }
     ]
   },
@@ -2106,6 +2194,13 @@
           "pt": "Marina, Dubai",
           "es": "Marina, Dubai"
         }
+      }
+    ]
+  },
+  "VATICAN CITY": {
+    "Vatican City": [
+      {
+        "file": "vatican-city_vatican-city.webp"
       }
     ]
   },
