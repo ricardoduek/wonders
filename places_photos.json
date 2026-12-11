@@ -474,6 +474,18 @@
       }
     ]
   },
+  "DOMINICAN REPUBLIC": {
+    "Bávaro": [
+      {
+        "file": "dominican-republic_bavaro.webp"
+      }
+    ],
+    "La Romana": [
+      {
+        "file": "dominican-republic_la-romana.webp"
+      }
+    ]
+  },
   "ESTONIA": {
     "Tallinn": [
       {
@@ -503,9 +515,9 @@
       {
         "file": "france_amboise.webp",
         "caption": {
-          "en": "Leonardo Da Vinci's Tomb, Chapel of Saint-Hubert, Château Royal d'Amboise, Amboise",
-          "pt": "Túmulo de Leonardo Da Vinci, Capela de Saint-Hubert, Château Royal d'Amboise, Amboise",
-          "es": "Tumba de Leonardo Da Vinci, Capilla de Saint-Hubert, Château Royal d'Amboise, Amboise"
+          "en": "Château d'Amboise",
+          "pt": "Château d'Amboise",
+          "es": "Château d'Amboise"
         }
       }
     ],
@@ -557,6 +569,11 @@
     "Biarritz": [
       {
         "file": "france_biarritz.webp"
+      }
+    ],
+    "Blois": [
+      {
+        "file": "france_blois.webp"
       }
     ],
     "Bourges": [
@@ -621,6 +638,16 @@
           "en": "Château de Chambord",
           "pt": "Château de Chambord",
           "es": "Château de Chambord"
+        }
+      }
+    ],
+    "Chenonceaux": [
+      {
+        "file": "france_chenonceaux.webp",
+        "caption": {
+          "en": "Château de Chenonceau",
+          "pt": "Château de Chenonceau",
+          "es": "Château de Chenonceau"
         }
       }
     ],
@@ -1561,6 +1588,13 @@
       }
     ]
   },
+  "MARTINIQUE": {
+    "Fort-de-France": [
+      {
+        "file": "martinique_fort-de-france.webp"
+      }
+    ]
+  },
   "MONACO": {
     "Monaco": [
       {
@@ -1648,6 +1682,18 @@
       }
     ]
   },
+  "SAINT KITTS AND NEVIS": {
+    "Sandy Point Town": [
+      {
+        "file": "saint-kitts-and-nevis_sandy-point-town.webp",
+        "caption": {
+          "en": "Brimstone Hill Fortress National Park, Saint Kitts and Nevis",
+          "pt": "Parque Nacional da Fortaleza Brimstone Hill, São Cristóvão e Névis",
+          "es": "Parque Nacional Fortaleza Brimstone Hill, San Cristóbal y Nieves"
+        }
+      }
+    ]
+  },
   "SERBIA": {
     "Belgrade": [
       {
@@ -1674,6 +1720,18 @@
     "Singapore": [
       {
         "file": "singapore_singapore.webp"
+      }
+    ]
+  },
+  "SINT MAARTEN": {
+    "Simpson Bay": [
+      {
+        "file": "sint-maarten_simpson-bay.webp",
+        "caption": {
+          "en": "Cole Bay Hill, Simpson Bay",
+          "pt": "Cole Bay Hill, Simpson Bay",
+          "es": "Cole Bay Hill, Simpson Bay"
+        }
       }
     ]
   },
