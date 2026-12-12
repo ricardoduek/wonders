@@ -27,5 +27,32 @@
   "dates_en": "Jun 29 – Aug 7, 2025",
   "dates_pt": "29 Jun – 7 Ago, 2025",
   "dates_es": "29 Jun – 7 Ago, 2025"
+ },
+ {
+  "id": "eastern-europe-2017",
+  "tripId": 12,
+  "folder": "EasternEurope2017",
+  "file": "ig_trips/eastern-europe-2017.json",
+  "photos": 14,
+  "videos": 0,
+  "countries": [
+   "ae",
+   "ru",
+   "by",
+   "lt",
+   "lv",
+   "ee",
+   "fi"
+  ],
+  "source": "facebook",
+  "name_en": "Eastern Europe 2017",
+  "name_pt": "Europa do Leste Europa 2017",
+  "name_es": "Europa del Este Europa 2017",
+  "title_en": "Eastern Europe 2017 Trip",
+  "title_pt": "Viagem pelo Leste Europeu 2017",
+  "title_es": "Viaje por Europa del Este 2017",
+  "dates_en": "Jul 11 – Jul 26, 2017",
+  "dates_pt": "11 Jul – 26 Jul, 2017",
+  "dates_es": "11 Jul – 26 Jul, 2017"
  }
 ]
