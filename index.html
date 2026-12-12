@@ -282,6 +282,13 @@
         .next-trip-flag { font-size: 1.4rem; line-height: 1; }
         .next-trip-country { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: #fff; font-weight: 400; }
         .next-trip-dates { font-size: 11px; color: var(--grey); letter-spacing: 0.5px; font-family: 'Inter', sans-serif; display: block; text-align: left; }
+        /* ── Main page: Bolivia card under the Games button + "The media posts" box ── */
+        .next-trip-card.bolivia-card { display: block; margin: 12px 0 0; }
+        .bolivia-card .next-trip-label { letter-spacing: 1.2px; line-height: 1.5; }
+        .media-posts-box { margin: 14px -20px 0; padding: 12px 10px 10px; border: 1px solid rgba(197,160,89,0.28); background: rgba(0,0,0,0.25); }
+        .media-posts-title { display: block; font-family: 'Inter', sans-serif; font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); text-align: center; white-space: nowrap; }
+        .media-posts-box .next-trip-card { margin: 10px 0 0; }
+        .media-posts-box.top-controls-mp { display: none; margin-left: 0; margin-right: 0; }
 
         /* ── Full map close button (outside the image) ── */
         .fullmap-close-btn { position: absolute; top: -18px; right: -18px; width: 36px; height: 36px; border-radius: 50%; background: #0a0a0a; border: 1px solid var(--gold); color: var(--grey); font-size: 1.4rem; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 2; transition: color 0.2s, background 0.2s; padding: 0; }
@@ -1117,7 +1124,7 @@
             .mobile-nav-overlay { display: block; }
 
             /* "My Last Trip Travelogue" now lives here instead of inside the hamburger menu */
-            .next-trip-card.top-controls-trip-card { display: block; margin-top: 10px; }
+            .media-posts-box.top-controls-mp { display: block; margin-top: 10px; }
 
             h1 { font-size: 3.2rem; }
             .subtitle { font-size: 1.05rem; }
@@ -1153,7 +1160,7 @@
             .mobile-nav-overlay { display: block; }
 
             /* "My Last Trip Travelogue" now lives here instead of inside the hamburger menu */
-            .next-trip-card.top-controls-trip-card { display: block; margin-top: 10px; }
+            .media-posts-box.top-controls-mp { display: block; margin-top: 10px; }
         }
 
         /* ═══════════════════════════════════════════════════════════
@@ -1783,7 +1790,7 @@
                 <a href="https://facebook.com/ricardo.duek" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
                 <a href="/cdn-cgi/l/email-protection#99ebf0faf8ebfdf6b7fdecfcf2d9fef4f8f0f5b7faf6f4" title="Email"><i class="fa-solid fa-envelope"></i></a>
             </div>
-            <span class="last-update-tag" style="margin-top: 16px;">{{ content[lang].lastUpdate }}: 7 Dec 2026</span>
+            <span class="last-update-tag" style="margin-top: 16px;">{{ content[lang].lastUpdate }}: 12 Dec 2026</span>
         </div>
     </div>
 
@@ -1805,22 +1812,16 @@
             <a href="https://facebook.com/ricardo.duek" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
             <a href="/cdn-cgi/l/email-protection#99ebf0faf8ebfdf6b7fdecfcf2d9fef4f8f0f5b7faf6f4" title="Email"><i class="fa-solid fa-envelope"></i></a>
         </div>
-        <span class="last-update-tag">{{ content[lang].lastUpdate }}: 7 Dec 2026</span>
-        <div class="next-trip-card next-trip-clickable" @click="openTravelogue()" :title="content[lang].travelogueOpenLink">
-            <span class="next-trip-label">{{ content[lang].lastTripLabel }}</span>
-            <div class="next-trip-dest">
-                <span class="fi fi-bo next-trip-flag"></span>
-                <span class="next-trip-country">Bolivia 2026</span>
+        <span class="last-update-tag">{{ content[lang].lastUpdate }}: 12 Dec 2026</span>
+        <div class="media-posts-box" v-if="igTripsSorted.length">
+            <span class="media-posts-title">{{ content[lang].mediaPostsTitle }}</span>
+            <div v-for="it in igTripsSorted" :key="it.id" class="next-trip-card next-trip-clickable" @click="openIgTravelogue(it.id)" :title="igT('open')">
+                <div class="next-trip-dest">
+                    <span class="next-trip-country">{{ it['name_' + lang] || it.name_en }}</span>
+                </div>
+                <div class="igt-card-flags" :style="{ '--cols': igFlagCols(it) }"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
+                <span class="next-trip-dates">{{ it['dates_' + lang] || it.dates_en }}</span>
             </div>
-            <span class="next-trip-dates">{{ content[lang].lastTripDates }}</span>
-        </div>
-        <div v-for="it in igTrips" :key="it.id" class="next-trip-card next-trip-clickable" @click="openIgTravelogue(it.id)" :title="igT('open')">
-            <span class="next-trip-label">{{ igT('label') }}</span>
-            <div class="next-trip-dest">
-                <span class="next-trip-country">{{ it['name_' + lang] || it.name_en }}</span>
-            </div>
-            <div class="igt-card-flags" :style="{ '--cols': igFlagCols(it) }"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
-            <span class="next-trip-dates">{{ it['dates_' + lang] || it.dates_en }}</span>
         </div>
     </div>
 
@@ -1874,22 +1875,24 @@
             <button class="stats-last-btn play-games-main-btn" @click="showGames = true">
                 <span style="font-size:1rem;margin-right:6px;vertical-align:middle;">🎮</span>{{ content[lang].gamesBtn }}
             </button>
-        </div>
-        <div class="next-trip-card next-trip-clickable top-controls-trip-card" @click="openTravelogue()" :title="content[lang].travelogueOpenLink">
-            <span class="next-trip-label">{{ content[lang].lastTripLabel }}</span>
-            <div class="next-trip-dest">
-                <span class="fi fi-bo next-trip-flag"></span>
-                <span class="next-trip-country">Bolivia 2026</span>
+            <div class="next-trip-card next-trip-clickable bolivia-card" @click="openTravelogue()" :title="content[lang].travelogueOpenLink">
+                <span class="next-trip-label">{{ content[lang].lastTripLabel }}</span>
+                <div class="next-trip-dest">
+                    <span class="fi fi-bo next-trip-flag"></span>
+                    <span class="next-trip-country">Bolivia 2026</span>
+                </div>
+                <span class="next-trip-dates">{{ content[lang].lastTripDates }}</span>
             </div>
-            <span class="next-trip-dates">{{ content[lang].lastTripDates }}</span>
         </div>
-        <div v-for="it in igTrips" :key="it.id" class="next-trip-card next-trip-clickable top-controls-trip-card" @click="openIgTravelogue(it.id)" :title="igT('open')">
-            <span class="next-trip-label">{{ igT('label') }}</span>
-            <div class="next-trip-dest">
-                <span class="next-trip-country">{{ it['name_' + lang] || it.name_en }}</span>
+        <div class="media-posts-box top-controls-mp" v-if="igTripsSorted.length">
+            <span class="media-posts-title">{{ content[lang].mediaPostsTitle }}</span>
+            <div v-for="it in igTripsSorted" :key="it.id" class="next-trip-card next-trip-clickable" @click="openIgTravelogue(it.id)" :title="igT('open')">
+                <div class="next-trip-dest">
+                    <span class="next-trip-country">{{ it['name_' + lang] || it.name_en }}</span>
+                </div>
+                <div class="igt-card-flags" :style="{ '--cols': igFlagCols(it) }"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
+                <span class="next-trip-dates">{{ it['dates_' + lang] || it.dates_en }}</span>
             </div>
-            <div class="igt-card-flags" :style="{ '--cols': igFlagCols(it) }"><span v-for="c in (it.countries || [])" :key="c" :class="['fi', 'fi-' + c]"></span></div>
-            <span class="next-trip-dates">{{ it['dates_' + lang] || it.dates_en }}</span>
         </div>
     </div>
 
@@ -3870,7 +3873,7 @@ createApp({
                     musicTitle: "The Music List", randomPhotoNext: "Next Photo", randomVideoNext: "Next Video", randomSongNext: "Next Song", randomSongPlay: "Continuous Play", randomSongStop: "Stop", randomSongMute: "Mute", randomSongUnmute: "Unmute", randomSongSeeWonder: "See Wonder",
                     musicSortWonder: "By Wonder", musicSortTitle: "By Title", musicSortAuthor: "By Author",
                     musicColWonder: "Wonder", musicColTitle: "Song Title", musicColAuthor: "Artist",
-                    lastUpdate: "Last update", lastTripLabel: "My Last Trip Travelogue", lastTripDates: "Jul 23 – Aug 9, 2026", travelogueLabel: "Bolivia Travelogue", travelogueOpenLink: "Read the Travelogue", travelogueBack: "Previous", travelogueNext: "Next Stop", travelogueFinish: "Finish", travelogueSideTrips: "Side Trips", travelogueGallery: "Photos", travelogueMedia: "Photos & Videos", travelogueClickToEnlarge: "Click to enlarge and read the captions", travelogueMediaCountPhotos: "photos", travelogueMediaCountVideos: "videos", travelogueVideos: "Videos", travelogueNotesPlaceholder: "Notes coming soon.", travelogueChapterOf: "of",
+                    lastUpdate: "Last update", lastTripLabel: "GO TO THE BOLIVIA TRAVELOGUE", mediaPostsTitle: "THE MEDIA POSTS", lastTripDates: "Jul 23 – Aug 9, 2026", travelogueLabel: "Bolivia Travelogue", travelogueOpenLink: "Read the Travelogue", travelogueBack: "Previous", travelogueNext: "Next Stop", travelogueFinish: "Finish", travelogueSideTrips: "Side Trips", travelogueGallery: "Photos", travelogueMedia: "Photos & Videos", travelogueClickToEnlarge: "Click to enlarge and read the captions", travelogueMediaCountPhotos: "photos", travelogueMediaCountVideos: "videos", travelogueVideos: "Videos", travelogueNotesPlaceholder: "Notes coming soon.", travelogueChapterOf: "of",
                     seeTripsTimeline: "See my trips timeline",
                     tripsTimelineTitle: "My Trips Timeline",
                     seeNextWondersList: "See my next wonders list", seeNextWondersMap: "See my next wonders map",
@@ -3975,7 +3978,7 @@ createApp({
                     musicTitle: "A Lista de Músicas", randomPhotoNext: "Próxima Foto", randomVideoNext: "Próximo Vídeo", randomSongNext: "Próxima Música", randomSongPlay: "Tocar Contínuo", randomSongStop: "Parar", randomSongMute: "Mudo", randomSongUnmute: "Ativar Som", randomSongSeeWonder: "Ver Maravilha",
                     musicSortWonder: "Por Maravilha", musicSortTitle: "Por Título", musicSortAuthor: "Por Artista",
                     musicColWonder: "Maravilha", musicColTitle: "Título da Música", musicColAuthor: "Artista",
-                    lastUpdate: "Última atualização", lastTripLabel: "Diário da Minha Última Viagem", lastTripDates: "23 Jul – 9 Ago, 2026", travelogueLabel: "Bolívia: Diário de Viagem", travelogueOpenLink: "Ler o Diário de Viagem", travelogueBack: "Anterior", travelogueNext: "Próximo Destino", travelogueFinish: "Concluir", travelogueSideTrips: "Passeios Extras", travelogueGallery: "Fotos", travelogueMedia: "Fotos e Vídeos", travelogueClickToEnlarge: "Clique para ampliar e ler as legendas", travelogueMediaCountPhotos: "fotos", travelogueMediaCountVideos: "vídeos", travelogueVideos: "Vídeos", travelogueNotesPlaceholder: "Notas em breve.", travelogueChapterOf: "de",                    seeTripsTimeline: "Ver linha do tempo das viagens",
+                    lastUpdate: "Última atualização", lastTripLabel: "IR PARA O DIÁRIO DE VIAGEM DA BOLÍVIA", mediaPostsTitle: "OS POSTS NAS MÍDIAS", lastTripDates: "23 Jul – 9 Ago, 2026", travelogueLabel: "Bolívia: Diário de Viagem", travelogueOpenLink: "Ler o Diário de Viagem", travelogueBack: "Anterior", travelogueNext: "Próximo Destino", travelogueFinish: "Concluir", travelogueSideTrips: "Passeios Extras", travelogueGallery: "Fotos", travelogueMedia: "Fotos e Vídeos", travelogueClickToEnlarge: "Clique para ampliar e ler as legendas", travelogueMediaCountPhotos: "fotos", travelogueMediaCountVideos: "vídeos", travelogueVideos: "Vídeos", travelogueNotesPlaceholder: "Notas em breve.", travelogueChapterOf: "de",                    seeTripsTimeline: "Ver linha do tempo das viagens",
                     tripsTimelineTitle: "Linha do Tempo das Viagens",
                     seeNextWondersList: "Ver lista de próximas maravilhas", seeNextWondersMap: "Ver mapa de próximas maravilhas",
                     nextWondersTitle: "Lista de Próximas Maravilhas", nextWondersMapTitle: "Mapa de Próximas Maravilhas", nextWondersCount: "maravilhas",
@@ -4077,7 +4080,7 @@ createApp({
                     musicTitle: "La Lista de Música", randomPhotoNext: "Siguiente Foto", randomVideoNext: "Siguiente Video", randomSongNext: "Siguiente Canción", randomSongPlay: "Reproducción Continua", randomSongStop: "Detener", randomSongMute: "Silenciar", randomSongUnmute: "Activar Sonido", randomSongSeeWonder: "Ver Maravilla",
                     musicSortWonder: "Por Maravilla", musicSortTitle: "Por Título", musicSortAuthor: "Por Artista",
                     musicColWonder: "Maravilla", musicColTitle: "Título de la Canción", musicColAuthor: "Artista",
-                    lastUpdate: "Última actualización", lastTripLabel: "Diario de Mi Último Viaje", lastTripDates: "23 Jul – 9 Ago, 2026", travelogueLabel: "Bolivia: Diario de Viaje", travelogueOpenLink: "Leer el Diario de Viaje", travelogueBack: "Anterior", travelogueNext: "Siguiente Destino", travelogueFinish: "Finalizar", travelogueSideTrips: "Excursiones", travelogueGallery: "Fotos", travelogueMedia: "Fotos y Videos", travelogueClickToEnlarge: "Haz clic para ampliar y leer los pies de foto", travelogueMediaCountPhotos: "fotos", travelogueMediaCountVideos: "videos", travelogueVideos: "Videos", travelogueNotesPlaceholder: "Notas próximamente.", travelogueChapterOf: "de",                    seeTripsTimeline: "Ver línea de tiempo de viajes",
+                    lastUpdate: "Última actualización", lastTripLabel: "IR AL DIARIO DE VIAJE DE BOLIVIA", mediaPostsTitle: "LOS POSTEOS EN LOS MEDIOS", lastTripDates: "23 Jul – 9 Ago, 2026", travelogueLabel: "Bolivia: Diario de Viaje", travelogueOpenLink: "Leer el Diario de Viaje", travelogueBack: "Anterior", travelogueNext: "Siguiente Destino", travelogueFinish: "Finalizar", travelogueSideTrips: "Excursiones", travelogueGallery: "Fotos", travelogueMedia: "Fotos y Videos", travelogueClickToEnlarge: "Haz clic para ampliar y leer los pies de foto", travelogueMediaCountPhotos: "fotos", travelogueMediaCountVideos: "videos", travelogueVideos: "Videos", travelogueNotesPlaceholder: "Notas próximamente.", travelogueChapterOf: "de",                    seeTripsTimeline: "Ver línea de tiempo de viajes",
                     tripsTimelineTitle: "Línea de Tiempo de Viajes",
                     seeNextWondersList: "Ver lista de próximas maravillas", seeNextWondersMap: "Ver mapa de próximas maravillas",
                     nextWondersTitle: "Lista de Próximas Maravillas", nextWondersMapTitle: "Mapa de Próximas Maravillas", nextWondersCount: "maravillas",
@@ -4560,6 +4563,17 @@ createApp({
         },
         placePhotosTotal() {
             return Object.values(this.placesPhotos).reduce((s, pm) => s + Object.values(pm || {}).reduce((t, arr) => t + (Array.isArray(arr) ? arr.filter(p => p && p.file).length : 0), 0), 0);
+        },
+        igTripsSorted() {
+            // newest trip first: by the latest visit date of its posts (the trip files are loaded at start), else by the year in its dates
+            const key = t => {
+                const d = this.igCache[t.id], v = [];
+                if (d) (d.chapters || []).forEach(c => (c.posts || []).forEach(p => { if (p.visit) v.push(p.visit); }));
+                if (v.length) return v.sort().pop();
+                const y = String(t.dates_en || '').match(/(?:19|20)\d\d/g);
+                return (y ? y[y.length - 1] : '0000') + '-00-00';
+            };
+            return this.igTrips.slice().sort((a, b) => key(b).localeCompare(key(a)));
         },
         igPhotoTotal() { return this.igTrips.reduce((s, t) => s + (t.photos || 0), 0); },
         igPhotoCount() { return this.igData ? this.igData.chapters.reduce((s, c) => s + c.posts.reduce((t, p) => t + p.imgs.filter(im => !this.igIsVideo(im)).length, 0), 0) : 0; },
