@@ -1,0 +1,1203 @@
+{
+ "id": "mediterranean-2015",
+ "tripId": 14,
+ "folder": "Mediterranean2015",
+ "chapters": [
+  {
+   "slug": "italy",
+   "iso": "it",
+   "name_en": "Italy",
+   "name_pt": "Itália",
+   "name_es": "Italia",
+   "country_en": "Italy",
+   "country_pt": "Itália",
+   "country_es": "Italia",
+   "posts": [
+    {
+     "place": "Agrigento",
+     "visit": "2015-12-10",
+     "visitEstimated": true,
+     "caption_es": "En el Templo de Hércules, Valle dei Templi, Agrigento, Sicilia, Italia.",
+     "caption_en": "At the Temple of Hercules, Valle dei Templi, Agrigento, Sicily, Italy.",
+     "caption_pt": "No Templo de Hércules, Valle dei Templi, Agrigento, Sicília, Itália.",
+     "imgs": [
+      {
+       "img": "italy-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153840817109656.jpg"
+      }
+     ],
+     "posted": "2015-12-10T19:20:21"
+    },
+    {
+     "place": "Catania",
+     "visit": "2015-12-11",
+     "visitEstimated": true,
+     "caption_es": "Desafiando erupciones, Volcán Etna, Sicilia, Italia.",
+     "caption_en": "Defying eruptions, Mount Etna, Sicily, Italy.",
+     "caption_pt": "Desafiando erupções, Vulcão Etna, Sicília, Itália.",
+     "imgs": [
+      {
+       "img": "italy-02.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153842343109656.jpg"
+      }
+     ],
+     "posted": "2015-12-11T16:25:54"
+    },
+    {
+     "place": "Syracuse",
+     "visit": "2015-12-12",
+     "visitEstimated": true,
+     "caption_es": "Teatro Greco, Parco Archeologico della Neapolis, Siracusa, Sicilia, Italia.",
+     "caption_en": "Greek Theatre, Parco Archeologico della Neapolis, Syracuse, Sicily, Italy.",
+     "caption_pt": "Teatro Grego, Parco Archeologico della Neapolis, Siracusa, Sicília, Itália.",
+     "imgs": [
+      {
+       "img": "italy-03.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153844102574656.jpg"
+      }
+     ],
+     "posted": "2015-12-12T15:26:22"
+    },
+    {
+     "place": "Catania",
+     "visit": "2015-12-13",
+     "visitEstimated": true,
+     "caption_es": "Jubileo Extraordinario de la Misericordia, ceremonia de apertura de la Puerta Santa de la Catedral de Catania, Sicilia, Italia.",
+     "caption_en": "Extraordinary Jubilee of Mercy, opening ceremony of the Holy Door of Catania Cathedral, Sicily, Italy.",
+     "caption_pt": "Jubileu Extraordinário da Misericórdia, cerimônia de abertura da Porta Santa da Catedral de Catânia, Sicília, Itália.",
+     "imgs": [
+      {
+       "img": "italy-04.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153846657754656.jpg"
+      }
+     ],
+     "posted": "2015-12-13T15:18:55"
+    },
+    {
+     "place": "Taormina",
+     "visit": "2015-12-14",
+     "visitEstimated": true,
+     "caption_es": "El famoso y bello Teatro Antico, Taormina, Sicilia, Italia.",
+     "caption_en": "The famous and beautiful Teatro Antico, Taormina, Sicily, Italy.",
+     "caption_pt": "O famoso e belo Teatro Antico, Taormina, Sicília, Itália.",
+     "imgs": [
+      {
+       "img": "italy-05.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153849196669656.jpg"
+      }
+     ],
+     "posted": "2015-12-14T16:00:40"
+    },
+    {
+     "place": "Taormina",
+     "visit": "2015-12-14",
+     "visitEstimated": true,
+     "caption_es": "El Monte Etna hace una hora.",
+     "caption_en": "Mount Etna an hour ago.",
+     "caption_pt": "O Monte Etna há uma hora.",
+     "imgs": [
+      {
+       "img": "italy-06.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153849202274656.jpg"
+      }
+     ],
+     "posted": "2015-12-14T16:05:27"
+    },
+    {
+     "place": "Messina",
+     "visit": "2015-12-15",
+     "visitEstimated": true,
+     "caption_es": "Cruzando el estrecho de Messina en el ferry que lleva el tren desarmado dentro. Fueron ocho maravillosos días en la hermosa y soleada Sicilia, pasando por Palermo, Monreale, Trapani, Erice, Agrigento, Porto Empedocles, Siracusa, Noto, Catania, Monte Etna, Nicolosi, Taormina y Messina. Arrivederci, bella.",
+     "caption_en": "Crossing the Strait of Messina on the ferry carrying the disassembled train inside. It was eight wonderful days in beautiful and sunny Sicily, passing through Palermo, Monreale, Trapani, Erice, Agrigento, Porto Empedocles, Siracusa, Noto, Catania, Mount Etna, Nicolosi, Taormina and Messina. Arrivederci, bella.",
+     "caption_pt": "Cruzando o estreito de Messina na balsa que leva o trem desmontado dentro. Foram oito dias maravilhosos na linda e ensolarada Sicília, passando por Palermo, Monreale, Trapani, Erice, Agrigento, Porto Empedocles, Siracusa, Noto, Catania, Monte Etna, Nicolosi, Taormina e Messina. Arrivederci, bella.",
+     "imgs": [
+      {
+       "img": "italy-07.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153851458354656.jpg"
+      }
+     ],
+     "posted": "2015-12-15T19:44:04"
+    },
+    {
+     "place": "Positano",
+     "visit": "2015-12-16",
+     "visitEstimated": true,
+     "caption_es": "Recorriendo la Costa Amalfitana en auto. Acá en la fotogénica Positano, Campania, Italia.",
+     "caption_en": "Driving around the Amalfi Coast. Here in photogenic Positano, Campania, Italy.",
+     "caption_pt": "Percorrendo a Costa Amalfitana de carro. Aqui na fotogênica Positano, Campânia, Itália.",
+     "imgs": [
+      {
+       "img": "italy-08.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153853266169656.jpg"
+      }
+     ],
+     "posted": "2015-12-16T18:20:21"
+    },
+    {
+     "place": "Pompei",
+     "visit": "2015-12-17",
+     "visitEstimated": true,
+     "caption_es": "Pompeya, la increíble ciudad enterrada por el Vesubio, que se puede ver detrás, Campania, Italia.",
+     "caption_en": "Pompeii, the incredible city buried by Vesuvius, which can be seen behind, Campania, Italy.",
+     "caption_pt": "Pompeia, a incrível cidade soterrada pelo Vesúvio, que pode ser visto atrás, Campânia, Itália.",
+     "imgs": [
+      {
+       "img": "italy-09.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153855414724656.jpg"
+      }
+     ],
+     "posted": "2015-12-17T16:27:16"
+    },
+    {
+     "place": "Vesuvius",
+     "visit": "2015-12-18",
+     "visitEstimated": true,
+     "caption_es": "No siento el frío en el cráter dormido del legendario Monte Vesubio, Campania, Italia.",
+     "caption_en": "I don't feel the cold in the dormant crater of the legendary Mount Vesuvius, Campania, Italy.",
+     "caption_pt": "Não sinto o frio na cratera adormecida do lendário Monte Vesúvio, Campânia, Itália.",
+     "imgs": [
+      {
+       "img": "italy-10.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153858330559656.jpg"
+      }
+     ],
+     "posted": "2015-12-18T20:33:30"
+    },
+    {
+     "place": "Naples",
+     "visit": "2015-12-19",
+     "visitEstimated": true,
+     "caption_es": "En el Castel Nuovo, Nápoles, Campania, Italia.",
+     "caption_en": "At Castel Nuovo, Naples, Campania, Italy.",
+     "caption_pt": "No Castel Nuovo, Nápoles, Campânia, Itália.",
+     "imgs": [
+      {
+       "img": "italy-11.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153860913709656.jpg"
+      }
+     ],
+     "posted": "2015-12-19T19:11:33"
+    },
+    {
+     "place": "Capri",
+     "visit": "2015-12-20",
+     "visitEstimated": true,
+     "caption_es": "Un día mágico en la refinada isla de Capri, Campania, Italia.",
+     "caption_en": "A magical day on the refined island of Capri, Campania, Italy.",
+     "caption_pt": "Um dia mágico na refinada ilha de Capri, Campânia, Itália.",
+     "imgs": [
+      {
+       "img": "italy-12.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153864180019656.jpg"
+      }
+     ],
+     "posted": "2015-12-20T18:53:54"
+    },
+    {
+     "place": "Herculaneum",
+     "visit": "2015-12-21",
+     "visitEstimated": true,
+     "caption_es": "Las ruinas de la sepultada ciudad romana de Herculano, Campania, Italia.",
+     "caption_en": "The ruins of the buried Roman city of Herculaneum, Campania, Italy.",
+     "caption_pt": "As ruínas da soterrada cidade romana de Herculano, Campânia, Itália.",
+     "imgs": [
+      {
+       "img": "italy-13.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153866522264656.jpg"
+      }
+     ],
+     "posted": "2015-12-21T18:45:35"
+    },
+    {
+     "place": "Naples",
+     "visit": "2015-12-21",
+     "visitEstimated": true,
+     "caption_es": "Los fanáticos reconocerán el mítico estadio San Paolo, donde Diego se hizo Dios para los napolitanos. Dejo la Campania después de disfrutar de Salerno, Maiori, Minori, Ravello, Praiano, Amalfi, Positano, Sorrento, Pompeya, el Vesuvio, Herculano, Capri y Nápoles.",
+     "caption_en": "Fans will recognize the legendary San Paolo stadium, where Diego became God for Neapolitans. I'm leaving Campania after enjoying Salerno, Maiori, Minori, Ravello, Praiano, Amalfi, Positano, Sorrento, Pompeii, Vesuvius, Herculaneum, Capri and Naples.",
+     "caption_pt": "Os fãs reconhecerão o mítico estádio San Paolo, onde Diego se tornou Deus para os napolitanos. Deixo a Campânia depois de aproveitar Salerno, Maiori, Minori, Ravello, Praiano, Amalfi, Positano, Sorrento, Pompeia, o Vesúvio, Herculano, Capri e Nápoles.",
+     "imgs": [
+      {
+       "img": "italy-14.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153866541434656.jpg"
+      }
+     ],
+     "posted": "2015-12-21T18:58:53"
+    },
+    {
+     "place": "Rome",
+     "visit": "2016-01-21",
+     "visitEstimated": true,
+     "caption_es": "Dicen que todos los caminos conducen a Roma. Días finales en la ciudad eterna.",
+     "caption_en": "They say all roads lead to Rome. Final days in the eternal city.",
+     "caption_pt": "Dizem que todos os caminhos levam a Roma. Últimos dias na cidade eterna.",
+     "imgs": [
+      {
+       "img": "italy-15.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153938110679656.jpg"
+      }
+     ],
+     "posted": "2016-01-21T18:38:46"
+    },
+    {
+     "place": "Rome",
+     "visit": "2016-01-22",
+     "visitEstimated": true,
+     "caption_es": "La más famosa de todas las fuentes del mundo, la Fontana di Trevi. En restauración durante 20 meses, fue reabierta hace sólo 2 meses con una superiluminación de 100 LED adicionales. Arrojando unas monedas, uno se asegura de volver a Roma, como pude verificar este año.",
+     "caption_en": "The most famous of all the fountains in the world, the Fontana di Trevi. Under restoration for 20 months, it was reopened just 2 months ago with extra lighting of 100 additional LEDs. By throwing a few coins, one makes sure to return to Rome, as I was able to verify this year.",
+     "caption_pt": "A mais famosa de todas as fontes do mundo, a Fontana di Trevi. Em restauração durante 20 meses, foi reaberta há apenas 2 meses com uma superiluminação de 100 LEDs adicionais. Jogando algumas moedas, a pessoa garante que voltará a Roma, como pude comprovar este ano.",
+     "imgs": [
+      {
+       "img": "italy-16.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153940420789656.jpg"
+      }
+     ],
+     "posted": "2016-01-22T20:48:32"
+    },
+    {
+     "place": "Rome",
+     "visit": "2016-01-22",
+     "visitEstimated": true,
+     "caption_es": "Pensando en el Panteón.",
+     "caption_en": "Thinking about the Pantheon.",
+     "caption_pt": "Pensando no Panteão.",
+     "imgs": [
+      {
+       "img": "italy-17.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153940447059656.jpg"
+      }
+     ],
+     "posted": "2016-01-22T20:59:48"
+    },
+    {
+     "place": "Rome",
+     "visit": "2016-01-23",
+     "visitEstimated": true,
+     "caption_es": "La Piazza di Spagna, con la Fontana della Barcaccia y la iglesia de Trinità dei Monti allá arriba, a la que se llega subiendo la famosa Scalinata Monumentale.",
+     "caption_en": "The Piazza di Spagna, with the Fontana della Barcaccia and the church of Trinità dei Monti up above, which is reached by climbing the famous Scalinata Monumentale.",
+     "caption_pt": "A Piazza di Spagna, com a Fontana della Barcaccia e a igreja de Trinità dei Monti lá em cima, à qual se chega subindo a famosa Scalinata Monumentale.",
+     "imgs": [
+      {
+       "img": "italy-18.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153941817294656.jpg"
+      }
+     ],
+     "posted": "2016-01-23T13:42:13"
+    },
+    {
+     "place": "Rome",
+     "visit": "2016-01-23",
+     "visitEstimated": true,
+     "caption_es": "Basilica di Santa Maria Maggiore, residencia temporal de los Papas antes de mudarse al Vaticano. Es la mayor de las basílicas dedicadas a María.",
+     "caption_en": "Basilica di Santa Maria Maggiore, temporary residence of the Popes before moving to the Vatican. It's the largest of the basilicas dedicated to Mary.",
+     "caption_pt": "Basilica di Santa Maria Maggiore, residência temporária dos Papas antes de se mudarem para o Vaticano. É a maior das basílicas dedicadas a Maria.",
+     "imgs": [
+      {
+       "img": "italy-19.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153941827789656.jpg"
+      }
+     ],
+     "posted": "2016-01-23T13:48:58"
+    },
+    {
+     "place": "Rome",
+     "visit": "2016-01-23",
+     "visitEstimated": true,
+     "caption_es": "Maravillosa vista de la Basílica de San Pedro desde la terraza del Castel Sant'Angelo (ex Mausoleo del Emperador Adriano).",
+     "caption_en": "Wonderful view of St. Peter's Basilica from the terrace of Castel Sant'Angelo (former Mausoleum of Emperor Hadrian).",
+     "caption_pt": "Vista maravilhosa da Basílica de São Pedro a partir do terraço do Castel Sant'Angelo (ex Mausoléu do Imperador Adriano).",
+     "imgs": [
+      {
+       "img": "italy-20.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153941841149656.jpg"
+      }
+     ],
+     "posted": "2016-01-23T13:56:49"
+    },
+    {
+     "place": "Rome",
+     "visit": "2016-01-24",
+     "visitEstimated": true,
+     "caption_es": "7 semanas, 4 continentes, 8 países, 60 ciudades, 3500 fotos, 8 horas de video. De vuelta a Brasil. Gracias por los likes y todos los comentarios. Espero haber inspirado a mis amigos de Facebook a viajar. Y a compartir mi alegría de conocer esos lugares maravillosos. La felicidad está hecha de estas cosas.",
+     "caption_en": "7 weeks, 4 continents, 8 countries, 60 cities, 3500 photos, 8 hours of video. Back to Brazil. Thanks for the likes and all the comments. I hope I've inspired my Facebook friends to travel. And to share my joy in discovering these wonderful places. Happiness is made of these things.",
+     "caption_pt": "7 semanas, 4 continentes, 8 países, 60 cidades, 3500 fotos, 8 horas de vídeo. De volta ao Brasil. Obrigado pelos likes e por todos os comentários. Espero ter inspirado meus amigos do Facebook a viajar. E a compartilhar minha alegria de conhecer esses lugares maravilhosos. A felicidade é feita dessas coisas.",
+     "imgs": [
+      {
+       "img": "italy-21.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153944146839656.jpg"
+      }
+     ],
+     "posted": "2016-01-24T14:57:26"
+    }
+   ]
+  },
+  {
+   "slug": "greece",
+   "iso": "gr",
+   "name_en": "Greece",
+   "name_pt": "Grécia",
+   "name_es": "Grecia",
+   "country_en": "Greece",
+   "country_pt": "Grécia",
+   "country_es": "Grecia",
+   "posts": [
+    {
+     "place": "Athens",
+     "visit": "2015-12-22",
+     "visitEstimated": true,
+     "caption_es": "Después de pasar dos semanas en Italia, comienza la gira por Grecia. Acá, enfrente del Partenón, en la Acrópolis de Atenas, ciudad que entró rápidamente en mi top ten de mis favoritas.",
+     "caption_en": "After spending two weeks in Italy, the tour of Greece begins. Here, in front of the Parthenon, at the Acropolis of Athens, a city that quickly made it into my top ten favorites.",
+     "caption_pt": "Depois de passar duas semanas na Itália, começa a turnê pela Grécia. Aqui, em frente ao Partenon, na Acrópole de Atenas, cidade que entrou rapidamente no meu top dez de favoritas.",
+     "imgs": [
+      {
+       "img": "greece-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153868829499656.jpg"
+      }
+     ],
+     "posted": "2015-12-22T18:53:49"
+    },
+    {
+     "place": "Fira",
+     "visit": "2015-12-23",
+     "visitEstimated": true,
+     "caption_es": "En la inolvidable y única Santorini, Islas Cícladas, Grecia.",
+     "caption_en": "In unforgettable and unique Santorini, Cyclades Islands, Greece.",
+     "caption_pt": "Na inesquecível e única Santorini, Ilhas Cíclades, Grécia.",
+     "imgs": [
+      {
+       "img": "greece-02.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153871178289656.jpg"
+      }
+     ],
+     "posted": "2015-12-23T19:03:56"
+    },
+    {
+     "place": "Athens",
+     "visit": "2015-12-24",
+     "visitEstimated": true,
+     "caption_es": "Felicidades para todos desde el Templo de Zeus Olímpico y desde atrás, los saluda la Acrópolis. Navidad en Atenas, Grecia.",
+     "caption_en": "Happy holidays to everyone from the Temple of Olympian Zeus, and behind it, the Acropolis says hello. Christmas in Athens, Greece.",
+     "caption_pt": "Felicidades para todos a partir do Templo de Zeus Olímpico e, ao fundo, a Acrópole saúda vocês. Natal em Atenas, Grécia.",
+     "imgs": [
+      {
+       "img": "greece-03.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153873284219656.jpg"
+      }
+     ],
+     "posted": "2015-12-24T18:19:14"
+    },
+    {
+     "place": "Náfplio",
+     "visit": "2015-12-25",
+     "visitEstimated": true,
+     "caption_es": "Recorrido arqueológico en auto por el Peloponeso griego: Corinto, Micenas, Argos, Tirinto, Epidauro y acá en la deliciosa Nauplia, capital de la Primera República Helénica y joya de la Argólida.",
+     "caption_en": "Archaeological road trip through the Greek Peloponnese: Corinth, Mycenae, Argos, Tiryns, Epidaurus and here in the delightful Nafplio, capital of the First Hellenic Republic and jewel of Argolis.",
+     "caption_pt": "Passeio arqueológico de carro pelo Peloponeso grego: Corinto, Micenas, Argos, Tirinto, Epidauro e aqui na deliciosa Náfplio, capital da Primeira República Helênica e joia da Argólida.",
+     "imgs": [
+      {
+       "img": "greece-04.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153876047704656.jpg"
+      }
+     ],
+     "posted": "2015-12-25T21:23:20"
+    },
+    {
+     "place": "Kalampáka",
+     "visit": "2015-12-26",
+     "visitEstimated": true,
+     "caption_es": "Los famosos monasterios suspendidos de Meteora, Patrimonio de la Humanidad. Si vas un sábado, puedes ver los seis abiertos. Lleva buenas piernas, hay que subir como 5000 escalones.",
+     "caption_en": "The famous suspended monasteries of Meteora, a World Heritage Site. If you go on a Saturday, you can see all six open. Bring strong legs, you have to climb about 5000 steps.",
+     "caption_pt": "Os famosos mosteiros suspensos de Meteora, Patrimônio da Humanidade. Se você for num sábado, pode ver os seis abertos. Leve pernas fortes, são cerca de 5000 degraus para subir.",
+     "imgs": [
+      {
+       "img": "greece-05.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153878188744656.jpg"
+      }
+     ],
+     "posted": "2015-12-26T19:13:04"
+    },
+    {
+     "place": "Piraeus",
+     "visit": "2015-12-27",
+     "visitEstimated": true,
+     "caption_es": "Hoy estuve en el Santuario de Eleusis y en el puerto de El Pireo, el mayor puerto de pasajeros de Europa y el segundo del mundo.",
+     "caption_en": "Today I visited the Sanctuary of Eleusis and the port of Piraeus, the largest passenger port in Europe and the second largest in the world.",
+     "caption_pt": "Hoje estive no Santuário de Elêusis e no porto do Pireu, o maior porto de passageiros da Europa e o segundo do mundo.",
+     "imgs": [
+      {
+       "img": "greece-06.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153882216569656.jpg"
+      }
+     ],
+     "posted": "2015-12-27T19:24:58"
+    },
+    {
+     "place": "Rethymno",
+     "visit": "2015-12-29",
+     "visitEstimated": true,
+     "caption_es": "Primer día en la isla de Creta. Después de conocer La Canea, llegamos a Rétino y a su grandiosa fortaleza veneciana.",
+     "caption_en": "First day on the island of Crete. After visiting Chania, we arrived at Rethymno and its magnificent Venetian fortress.",
+     "caption_pt": "Primeiro dia na ilha de Creta. Depois de conhecer Chania, chegamos a Retimno e à sua grandiosa fortaleza veneziana.",
+     "imgs": [
+      {
+       "img": "greece-07.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153887059854656.jpg"
+      }
+     ],
+     "posted": "2015-12-29T19:00:01"
+    },
+    {
+     "place": "Heraklion",
+     "visit": "2015-12-30",
+     "visitEstimated": true,
+     "caption_es": "El laberinto, el rey Minos, el Minotauro, Teseo, Ariadna, Dédalo. Reviviendo mitos en el legendario Palacio de Cnosos, Creta, Grecia.",
+     "caption_en": "The labyrinth, King Minos, the Minotaur, Theseus, Ariadne, Daedalus. Reliving myths at the legendary Palace of Knossos, Crete, Greece.",
+     "caption_pt": "O labirinto, o rei Minos, o Minotauro, Teseu, Ariadne, Dédalo. Revivendo mitos no lendário Palácio de Cnossos, Creta, Grécia.",
+     "imgs": [
+      {
+       "img": "greece-08.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153889073409656.jpg"
+      }
+     ],
+     "posted": "2015-12-30T16:42:20"
+    }
+   ]
+  },
+  {
+   "slug": "central-greece",
+   "iso": "gr",
+   "name_en": "Central Greece",
+   "name_pt": "Grécia Central",
+   "name_es": "Grecia Central",
+   "country_en": "Central Greece",
+   "country_pt": "Grécia Central",
+   "country_es": "Grecia Central",
+   "posts": [
+    {
+     "place": "Delphi",
+     "visit": "2015-12-28",
+     "visitEstimated": true,
+     "caption_es": "Consultando el oráculo de Delfos a los pies del monte Parnaso, Fócida, Grecia. Reverenciado durante siglos como el centro del mundo, ha sido declarado Patrimonio de la Humanidad por la UNESCO.",
+     "caption_en": "Consulting the oracle of Delphi at the foot of Mount Parnassus, Phocis, Greece. Revered for centuries as the center of the world, it has been declared a UNESCO World Heritage Site.",
+     "caption_pt": "Consultando o oráculo de Delfos aos pés do monte Parnaso, Fócida, Grécia. Reverenciado por séculos como o centro do mundo, foi declarado Patrimônio da Humanidade pela UNESCO.",
+     "imgs": [
+      {
+       "img": "central-greece-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153884705894656.jpg"
+      }
+     ],
+     "posted": "2015-12-28T19:57:23"
+    }
+   ]
+  },
+  {
+   "slug": "israel",
+   "iso": "il",
+   "name_en": "Israel",
+   "name_pt": "Israel",
+   "name_es": "Israel",
+   "country_en": "Israel",
+   "country_pt": "Israel",
+   "country_es": "Israel",
+   "posts": [
+    {
+     "place": "Haifa",
+     "visit": "2015-12-31",
+     "visitEstimated": true,
+     "caption_es": "Año Nuevo en Israel. Santuario del Bab, Centro Mundial Baháʼí, Patrimonio de la Humanidad, Haifa, Israel.",
+     "caption_en": "New Year in Israel. Shrine of the Báb, Baháʼí World Centre, World Heritage Site, Haifa, Israel.",
+     "caption_pt": "Ano Novo em Israel. Santuário do Bab, Centro Mundial Baháʼí, Patrimônio da Humanidade, Haifa, Israel.",
+     "imgs": [
+      {
+       "img": "israel-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153892113704656.jpg"
+      }
+     ],
+     "posted": "2015-12-31T21:34:15"
+    },
+    {
+     "place": "Haifa",
+     "visit": "2016-01-01",
+     "visitEstimated": true,
+     "caption_es": "Bienaventurados los puros de corazón, porque ellos verán a Dios. Día muy emotivo e inolvidable. En el monte del Sermón de la Montaña, mar de Galilea, Israel.",
+     "caption_en": "Blessed are the pure in heart, for they shall see God. A very emotional and unforgettable day. On the mount of the Sermon on the Mount, Sea of Galilee, Israel.",
+     "caption_pt": "Bem-aventurados os puros de coração, porque eles verão a Deus. Dia muito emocionante e inesquecível. No monte do Sermão da Montanha, mar da Galileia, Israel.",
+     "imgs": [
+      {
+       "img": "israel-02.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153894543369656.jpg"
+      }
+     ],
+     "posted": "2016-01-01T20:19:23"
+    },
+    {
+     "place": "Jaffa",
+     "visit": "2016-01-02",
+     "visitEstimated": true,
+     "caption_es": "Días de muchos encuentros y celebraciones. En el histórico puerto de Jaffa. Detrás se puede ver la silueta de Tel Aviv, Israel.",
+     "caption_en": "Days full of encounters and celebrations. At the historic port of Jaffa. Behind it you can see the silhouette of Tel Aviv, Israel.",
+     "caption_pt": "Dias de muitos encontros e celebrações. No histórico porto de Jaffa. Atrás dá para ver a silhueta de Tel Aviv, Israel.",
+     "imgs": [
+      {
+       "img": "israel-03.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153896754029656.jpg"
+      }
+     ],
+     "posted": "2016-01-02T20:31:09"
+    },
+    {
+     "place": "Jerusalem",
+     "visit": "2016-01-03",
+     "visitEstimated": true,
+     "caption_es": "Primer día en la más sagrada de las ciudades del mundo. En el Muro de los Lamentos, Jerusalén, Israel.",
+     "caption_en": "First day in the most sacred city in the world. At the Western Wall, Jerusalem, Israel.",
+     "caption_pt": "Primeiro dia na mais sagrada das cidades do mundo. No Muro das Lamentações, Jerusalém, Israel.",
+     "imgs": [
+      {
+       "img": "israel-04.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153898383564656.jpg"
+      }
+     ],
+     "posted": "2016-01-03T15:21:11"
+    },
+    {
+     "place": "Jerusalem",
+     "visit": "2016-01-04",
+     "visitEstimated": true,
+     "caption_es": "El inconfundible Domo de la Roca en el Monte del Templo, una de las grandes maravillas arquitectónicas del mundo, Jerusalén, Israel.",
+     "caption_en": "The unmistakable Dome of the Rock on the Temple Mount, one of the great architectural wonders of the world, Jerusalem, Israel.",
+     "caption_pt": "A inconfundível Cúpula da Rocha no Monte do Templo, uma das grandes maravilhas arquitetônicas do mundo, Jerusalém, Israel.",
+     "imgs": [
+      {
+       "img": "israel-05.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153900683764656.jpg"
+      }
+     ],
+     "posted": "2016-01-04T18:54:54"
+    },
+    {
+     "place": "Eilat",
+     "visit": "2016-01-06",
+     "visitEstimated": true,
+     "caption_es": "Después de ver las cavernas donde se encontraron los Manuscritos del Mar Muerto en Qumrán y antes de subir a la impresionante Masada, floté sin esfuerzo en el punto más profundo del planeta (430 m bajo el nivel del mar).",
+     "caption_en": "After seeing the caves where the Dead Sea Scrolls were found in Qumran and before climbing up the impressive Masada, I floated effortlessly at the lowest point on the planet (430 m below sea level).",
+     "caption_pt": "Depois de ver as cavernas onde foram encontrados os Manuscritos do Mar Morto em Qumran e antes de subir à impressionante Masada, flutuei sem esforço no ponto mais profundo do planeta (430 m abaixo do nível do mar).",
+     "imgs": [
+      {
+       "img": "israel-06.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153905059869656.jpg"
+      }
+     ],
+     "posted": "2016-01-06T21:04:10"
+    },
+    {
+     "place": "Eilat",
+     "visit": "2016-01-07",
+     "visitEstimated": true,
+     "caption_es": "Día de playa y relajante chapuzón en el Mar Rojo (el que dividió Moisés) en el invierno de la perla balnearia israelí de Eilat. En la noche, crucé a lo James Bond la frontera con Jordania. Duermo en la simpática Aqaba.",
+     "caption_en": "Beach day and a relaxing dip in the Red Sea (the one Moses parted) in the winter of the Israeli seaside gem of Eilat. At night, I crossed the border into Jordan James Bond style. Sleeping in the charming Aqaba.",
+     "caption_pt": "Dia de praia e um mergulho relaxante no Mar Vermelho (aquele que Moisés dividiu) no inverno da pérola balneária israelense de Eilat. À noite, cruzei a fronteira com a Jordânia no estilo James Bond. Durmo na simpática Aqaba.",
+     "imgs": [
+      {
+       "img": "israel-07.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153906932929656.jpg"
+      }
+     ],
+     "posted": "2016-01-07T19:10:50"
+    },
+    {
+     "place": "Eilat",
+     "visit": "2016-01-11",
+     "visitEstimated": true,
+     "caption_es": "Mañana de playa en Eilat, Israel.",
+     "caption_en": "Beach morning in Eilat, Israel.",
+     "caption_pt": "Manhã de praia em Eilat, Israel.",
+     "imgs": [
+      {
+       "img": "israel-08.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153916204569656.jpg"
+      }
+     ],
+     "posted": "2016-01-11T20:51:31"
+    }
+   ]
+  },
+  {
+   "slug": "palestine",
+   "iso": "ps",
+   "name_en": "Palestine",
+   "name_pt": "Palestina",
+   "name_es": "Palestina",
+   "country_en": "Palestine",
+   "country_pt": "Palestina",
+   "country_es": "Palestina",
+   "posts": [
+    {
+     "place": "Bethlehem",
+     "visit": "2016-01-05",
+     "visitEstimated": true,
+     "caption_es": "Día de fuertes emociones: cruce de Israel a Palestina y emotiva visita a la Basílica de la Natividad en Belén. En la foto, el lugar de nacimiento de Jesucristo: el pesebre original.",
+     "caption_en": "A day full of strong emotions: crossing from Israel into Palestine and an emotional visit to the Basilica of the Nativity in Bethlehem. In the photo, the birthplace of Jesus Christ: the original manger.",
+     "caption_pt": "Dia de fortes emoções: travessia de Israel para a Palestina e visita emocionante à Basílica da Natividade em Belém. Na foto, o local de nascimento de Jesus Cristo: a manjedoura original.",
+     "imgs": [
+      {
+       "img": "palestine-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153902881404656.jpg"
+      }
+     ],
+     "posted": "2016-01-05T19:48:38"
+    }
+   ]
+  },
+  {
+   "slug": "jordan",
+   "iso": "jo",
+   "name_en": "Jordan",
+   "name_pt": "Jordânia",
+   "name_es": "Jordania",
+   "country_en": "Jordan",
+   "country_pt": "Jordânia",
+   "country_es": "Jordania",
+   "posts": [
+    {
+     "place": "Petra",
+     "visit": "2016-01-08",
+     "visitEstimated": true,
+     "caption_es": "Petra, Jordania, una de las nuevas siete maravillas del mundo moderno. Carísima y espectacular. Impagable galopada en camello por la redescubierta capital oculta de los nabateos.",
+     "caption_en": "Petra, Jordan, one of the new seven wonders of the modern world. Very expensive and spectacular. A priceless camel ride through the rediscovered hidden capital of the Nabataeans.",
+     "caption_pt": "Petra, Jordânia, uma das novas sete maravilhas do mundo moderno. Caríssima e espetacular. Uma cavalgada de camelo impagável pela redescoberta capital oculta dos nabateus.",
+     "imgs": [
+      {
+       "img": "jordan-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153908975919656.jpg"
+      }
+     ],
+     "posted": "2016-01-08T16:54:34"
+    },
+    {
+     "place": "Wadi Rum",
+     "visit": "2016-01-09",
+     "visitEstimated": true,
+     "caption_es": "Wadi Rum, en Jordania, es un alucinante valle alto y desértico. Es Patrimonio de la Humanidad y aquí se filmaron famosas películas como Lawrence de Arabia, The Martian, Transformers, The Last Days on Mars, entre otras, debido a su parecido con la superficie de Marte.",
+     "caption_en": "Wadi Rum, in Jordan, is an amazing high desert valley. It's a World Heritage Site and famous movies like Lawrence of Arabia, The Martian, Transformers, The Last Days on Mars, among others, were filmed here due to its resemblance to the surface of Mars.",
+     "caption_pt": "Wadi Rum, na Jordânia, é um vale alto e desértico alucinante. É Patrimônio da Humanidade e aqui foram filmados filmes famosos como Lawrence da Arábia, The Martian, Transformers, The Last Days on Mars, entre outros, devido à sua semelhança com a superfície de Marte.",
+     "imgs": [
+      {
+       "img": "jordan-02.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153911469374656.jpg"
+      }
+     ],
+     "posted": "2016-01-09T18:58:23"
+    }
+   ]
+  },
+  {
+   "slug": "egypt",
+   "iso": "eg",
+   "name_en": "Egypt",
+   "name_pt": "Egito",
+   "name_es": "Egipto",
+   "country_en": "Egypt",
+   "country_pt": "Egito",
+   "country_es": "Egipto",
+   "posts": [
+    {
+     "place": "Sharm el Sheikh",
+     "visit": "2016-01-11",
+     "visitEstimated": true,
+     "caption_es": "Dos días de aventuras, primero cruzando la delicada frontera de Eilat-Taba y después recorriendo la complicada Península del Sinaí en Egipto. Acá descansando en un lujoso resort del sofisticado balneario de Sharm El-Sheij, sobre el Mar Rojo.",
+     "caption_en": "Two days of adventures, first crossing the delicate Eilat-Taba border and then traveling through the complicated Sinai Peninsula in Egypt. Here resting at a luxurious resort in the sophisticated seaside town of Sharm El-Sheikh, on the Red Sea.",
+     "caption_pt": "Dois dias de aventuras, primeiro cruzando a delicada fronteira de Eilat-Taba e depois percorrendo a complicada Península do Sinai, no Egito. Aqui descansando em um resort luxuoso da sofisticada estância balneária de Sharm El-Sheikh, à beira do Mar Vermelho.",
+     "imgs": [
+      {
+       "img": "egypt-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153916202869656.jpg"
+      }
+     ],
+     "posted": "2016-01-11T20:49:53"
+    },
+    {
+     "place": "Cairo",
+     "visit": "2016-01-12",
+     "visitEstimated": true,
+     "caption_es": "Mágico día en las pirámides de Guiza, Saqqara y Dahshur. Otro sueño cumplido.",
+     "caption_en": "Magical day at the pyramids of Giza, Saqqara and Dahshur. Another dream come true.",
+     "caption_pt": "Dia mágico nas pirâmides de Gizé, Saqqara e Dahshur. Mais um sonho realizado.",
+     "imgs": [
+      {
+       "img": "egypt-02.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153917837669656.jpg"
+      }
+     ],
+     "posted": "2016-01-12T14:53:49"
+    },
+    {
+     "place": "Cairo",
+     "visit": "2016-01-12",
+     "visitEstimated": true,
+     "caption_es": "Amor a primera vista. Gran Esfinge de Guiza, El Cairo, Egipto.",
+     "caption_en": "Love at first sight. Great Sphinx of Giza, Cairo, Egypt.",
+     "caption_pt": "Amor à primeira vista. Grande Esfinge de Gizé, Cairo, Egito.",
+     "imgs": [
+      {
+       "img": "egypt-03.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153917886769656.jpg"
+      }
+     ],
+     "posted": "2016-01-12T15:20:32"
+    },
+    {
+     "place": "Luxor",
+     "visit": "2016-01-15",
+     "visitEstimated": true,
+     "caption_es": "Mi mamá siempre dice: \"Sólo le falta andar en globo...\" Ya no me falta. Espectacular vuelo en globo por sobre el Valle de los Reyes, las Reinas, el Templo de Hatshepsut, los Colosos de Memnón y todos los restos arqueológicos de la antigua Tebas. El mejor lugar del mundo para sobrevolar y ver la salida del sol.",
+     "caption_en": "My mom always says: \"She just needs to go up in a hot air balloon...\" Not anymore. Spectacular hot air balloon flight over the Valley of the Kings, the Queens, the Temple of Hatshepsut, the Colossi of Memnon and all the archaeological remains of ancient Thebes. The best place in the world to fly over and watch the sunrise.",
+     "caption_pt": "Minha mãe sempre diz: \"Só falta ela andar de balão...\" Já não falta mais. Espetacular voo de balão sobre o Vale dos Reis, das Rainhas, o Templo de Hatshepsut, os Colossos de Memnon e todos os vestígios arqueológicos da antiga Tebas. O melhor lugar do mundo para sobrevoar e ver o nascer do sol.",
+     "imgs": [
+      {
+       "img": "egypt-04.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153924465899656.jpg"
+      }
+     ],
+     "posted": "2016-01-15T17:07:20"
+    },
+    {
+     "place": "Luxor",
+     "visit": "2016-01-15",
+     "visitEstimated": true,
+     "caption_es": "Primer día en Luxor. Templo de Karnak.",
+     "caption_en": "First day in Luxor. Temple of Karnak.",
+     "caption_pt": "Primeiro dia em Luxor. Templo de Karnak.",
+     "imgs": [
+      {
+       "img": "egypt-05.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153924468659656.jpg"
+      }
+     ],
+     "posted": "2016-01-15T17:08:58"
+    },
+    {
+     "place": "Luxor",
+     "visit": "2016-01-15",
+     "visitEstimated": true,
+     "caption_es": "Segundo día en Luxor. Recorrido por la ribera occidental del Nilo. El fabuloso Templo de Hatshepsut.",
+     "caption_en": "Second day in Luxor. Tour of the west bank of the Nile. The fabulous Temple of Hatshepsut.",
+     "caption_pt": "Segundo dia em Luxor. Passeio pela margem ocidental do Nilo. O fabuloso Templo de Hatshepsut.",
+     "imgs": [
+      {
+       "img": "egypt-06.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153924505004656.jpg"
+      }
+     ],
+     "posted": "2016-01-15T17:12:09"
+    },
+    {
+     "place": "Abu Simbel",
+     "visit": "2016-01-16",
+     "visitEstimated": true,
+     "caption_es": "Los imponentes templos de Ramsés II y de Nefertari en Abu Simbel fueron trasladados piedra por piedra para evitar que quedaran sumergidos al completarse el llenado del lago Nasser cuando se hizo la Alta Represa de Asuán. Para llegar a Abu Simbel hay que levantarse a las 2:30am, formar parte del convoy diario con escolta policial que sale a las 4am y hacer las 3 horas en combi atravesando parte del desierto del Sahara.",
+     "caption_en": "The imposing temples of Ramses II and Nefertari at Abu Simbel were moved stone by stone to keep them from being submerged once Lake Nasser was filled during the construction of the Aswan High Dam. To get to Abu Simbel you have to wake up at 2:30am, join the daily convoy with police escort that leaves at 4am and travel 3 hours by minibus across part of the Sahara desert.",
+     "caption_pt": "Os imponentes templos de Ramsés II e de Nefertari em Abu Simbel foram transladados pedra por pedra para evitar que ficassem submersos quando se completou o enchimento do lago Nasser durante a construção da Alta Represa de Assuã. Para chegar a Abu Simbel é preciso acordar às 2:30, fazer parte do comboio diário com escolta policial que sai às 4h e viajar 3 horas de van atravessando parte do deserto do Saara.",
+     "imgs": [
+      {
+       "img": "egypt-07.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153926996244656.jpg"
+      }
+     ],
+     "posted": "2016-01-16T17:49:19"
+    },
+    {
+     "place": "Philae (Island)",
+     "visit": "2016-01-17",
+     "visitEstimated": true,
+     "caption_es": "El templo de Isis en File fue completamente desmontado, trasladado y reconstruido en un islote cercano cuando la isla quedó sumergida bajo las aguas de la presa de Asuán. Patrimonio de la Humanidad en Nubia, cerca de la frontera con Sudán.",
+     "caption_en": "The temple of Isis in Philae was completely dismantled, moved and rebuilt on a nearby islet when the island became submerged under the waters of the Aswan dam. A World Heritage Site in Nubia, near the border with Sudan.",
+     "caption_pt": "O templo de Ísis em File foi completamente desmontado, transportado e reconstruído em uma ilhota próxima quando a ilha ficou submersa sob as águas da represa de Assuã. Patrimônio da Humanidade na Núbia, perto da fronteira com o Sudão.",
+     "imgs": [
+      {
+       "img": "egypt-08.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153929543509656.jpg"
+      }
+     ],
+     "posted": "2016-01-17T19:38:41"
+    },
+    {
+     "place": "Cairo",
+     "visit": "2016-01-17",
+     "visitEstimated": true,
+     "caption_es": "La Gran Mezquita de Alabastro o de Muhammed Alí en la Ciudadela de Saladino es la más fácilmente visible por la gran altura de sus minaretes.",
+     "caption_en": "The Great Alabaster Mosque, or Mosque of Muhammad Ali, in the Citadel of Saladin is the most easily visible due to the great height of its minarets.",
+     "caption_pt": "A Grande Mesquita de Alabastro, ou de Muhammad Ali, na Cidadela de Saladino é a mais facilmente visível pela grande altura de seus minaretes.",
+     "imgs": [
+      {
+       "img": "egypt-09.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153929557079656.jpg"
+      }
+     ],
+     "posted": "2016-01-17T19:48:49"
+    },
+    {
+     "place": "Cairo",
+     "visit": "2016-01-17",
+     "visitEstimated": true,
+     "caption_es": "Caminando al atardecer por las orillas del legendario Nilo.",
+     "caption_en": "Walking at sunset along the banks of the legendary Nile.",
+     "caption_pt": "Caminhando ao entardecer pelas margens do lendário Nilo.",
+     "imgs": [
+      {
+       "img": "egypt-10.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153929562114656.jpg"
+      }
+     ],
+     "posted": "2016-01-17T19:51:57"
+    },
+    {
+     "place": "Alexandria",
+     "visit": "2016-01-18",
+     "visitEstimated": true,
+     "caption_es": "Visita a Alejandría, que fue la segunda ciudad más poderosa de la antigüedad y que es hoy la segunda mayor ciudad de Egipto. Esta es la mal llamada columna de Pompeyo (en realidad fue para Diocleciano), de casi 27 m de altura y 2,7 m de diámetro, pesa 285 toneladas y es la mayor columna monolítica del mundo.",
+     "caption_en": "A visit to Alexandria, which was the second most powerful city of antiquity and is today the second largest city in Egypt. This is the misnamed Pompey's Pillar (it was actually for Diocletian), nearly 27 m tall and 2.7 m in diameter, weighing 285 tons and being the largest monolithic column in the world.",
+     "caption_pt": "Visita a Alexandria, que foi a segunda cidade mais poderosa da Antiguidade e que é hoje a segunda maior cidade do Egito. Esta é a mal chamada coluna de Pompeu (na verdade foi erguida para Diocleciano), com quase 27 m de altura e 2,7 m de diâmetro, pesa 285 toneladas e é a maior coluna monolítica do mundo.",
+     "imgs": [
+      {
+       "img": "egypt-11.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153931667069656.jpg"
+      }
+     ],
+     "posted": "2016-01-18T18:54:58"
+    },
+    {
+     "place": "Alexandria",
+     "visit": "2016-01-18",
+     "visitEstimated": true,
+     "caption_es": "La ciudadela fortificada de Qaitbay fue construida en el exacto lugar de la isla de Faros donde se encontraba una de las siete Maravillas de la Antigüedad, el Faro de Alejandría, y contiene en su estructura algunas piedras del antiguo faro.",
+     "caption_en": "The fortified citadel of Qaitbay was built on the exact spot on the island of Pharos where one of the Seven Wonders of the Ancient World, the Lighthouse of Alexandria, once stood, and its structure contains some stones from the old lighthouse.",
+     "caption_pt": "A cidadela fortificada de Qaitbay foi construída exatamente no local da ilha de Faros onde se encontrava uma das sete Maravilhas da Antiguidade, o Farol de Alexandria, e contém em sua estrutura algumas pedras do antigo farol.",
+     "imgs": [
+      {
+       "img": "egypt-12.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153931683124656.jpg"
+      }
+     ],
+     "posted": "2016-01-18T19:06:27"
+    },
+    {
+     "place": "Alexandria",
+     "visit": "2016-01-18",
+     "visitEstimated": true,
+     "caption_es": "La fabulosa Biblioteca Alexandrina, inaugurada en 2002 en conmemoración de la antigua Biblioteca de Alejandría, contiene el mayor espacio de lectura (2000 lectores) del mundo.",
+     "caption_en": "The fabulous Bibliotheca Alexandrina, opened in 2002 to commemorate the ancient Library of Alexandria, contains the largest reading space (2000 readers) in the world.",
+     "caption_pt": "A fabulosa Biblioteca Alexandrina, inaugurada em 2002 em comemoração à antiga Biblioteca de Alexandria, contém o maior espaço de leitura (2000 leitores) do mundo.",
+     "imgs": [
+      {
+       "img": "egypt-13.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153931719334656.jpg"
+      }
+     ],
+     "posted": "2016-01-18T19:27:23"
+    },
+    {
+     "place": "Cairo",
+     "visit": "2016-01-19",
+     "visitEstimated": true,
+     "caption_es": "El Museo Egipcio del Cairo, uno de los más importantes del mundo. Mis ojos nunca habían visto cosas tan lindas como las que vi hoy en las salas que contienen el tesoro de Tutankamón. Emocionado hasta las lágrimas. En la noche, música clásica en la Ópera del Cairo.",
+     "caption_en": "The Egyptian Museum in Cairo, one of the most important in the world. My eyes had never seen such beautiful things as the ones I saw today in the halls that hold Tutankhamun's treasure. Moved to tears. At night, classical music at the Cairo Opera House.",
+     "caption_pt": "O Museu Egípcio do Cairo, um dos mais importantes do mundo. Meus olhos nunca tinham visto coisas tão lindas como as que vi hoje nas salas que guardam o tesouro de Tutancâmon. Emocionado até as lágrimas. À noite, música clássica na Ópera do Cairo.",
+     "imgs": [
+      {
+       "img": "egypt-14.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153933831469656.jpg"
+      }
+     ],
+     "posted": "2016-01-19T18:41:53"
+    },
+    {
+     "place": "Cairo",
+     "visit": "2016-01-20",
+     "visitEstimated": true,
+     "caption_es": "El último día fue de compras en el famoso bazar de Jan el-Jalili, construido en 1382. Los vendedores felices me invitaron a almorzar.",
+     "caption_en": "The last day was spent shopping at the famous Khan el-Khalili bazaar, built in 1382. The happy vendors invited me to lunch.",
+     "caption_pt": "O último dia foi de compras no famoso bazar de Khan el-Khalili, construído em 1382. Os vendedores felizes me convidaram para almoçar.",
+     "imgs": [
+      {
+       "img": "egypt-15.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153935821734656.jpg"
+      }
+     ],
+     "posted": "2016-01-20T16:59:09"
+    },
+    {
+     "place": "Cairo",
+     "visit": "2016-01-20",
+     "visitEstimated": true,
+     "caption_es": "Puesta de sol del último día desde la Torre del Cairo, que con 180 m de altura es la estructura más alta del norte de África.",
+     "caption_en": "Sunset on the last day from the Cairo Tower, which at 180 m tall is the highest structure in North Africa.",
+     "caption_pt": "Pôr do sol do último dia da Torre do Cairo, que com 180 m de altura é a estrutura mais alta do norte da África.",
+     "imgs": [
+      {
+       "img": "egypt-16.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153935827054656.jpg"
+      }
+     ],
+     "posted": "2016-01-20T17:03:22"
+    }
+   ]
+  },
+  {
+   "slug": "vatican-city",
+   "iso": "va",
+   "name_en": "Vatican City",
+   "name_pt": "Cidade do Vaticano",
+   "name_es": "Ciudad del Vaticano",
+   "country_en": "Vatican City",
+   "country_pt": "Cidade do Vaticano",
+   "country_es": "Ciudad del Vaticano",
+   "posts": [
+    {
+     "place": "Vatican City",
+     "visit": "2016-01-22",
+     "visitEstimated": true,
+     "caption_es": "El país más pequeño del mundo tiene como jefe de Estado a nuestro amigo Francisco. En la Plaza de San Pedro, en el Vaticano.",
+     "caption_en": "The smallest country in the world has our friend Francis as its head of state. At St. Peter's Square, in the Vatican.",
+     "caption_pt": "O menor país do mundo tem como chefe de Estado nosso amigo Francisco. Na Praça de São Pedro, no Vaticano.",
+     "imgs": [
+      {
+       "img": "vatican-city-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10153940436664656.jpg"
+      }
+     ],
+     "posted": "2016-01-22T20:56:45"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "Agrigento": {
+   "lat": 37.31065,
+   "lng": 13.57661,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Nicolosi": {
+   "lat": 37.61471,
+   "lng": 15.02635,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Syracuse": {
+   "lat": 37.07542,
+   "lng": 15.28664,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Catania": {
+   "lat": 37.49223,
+   "lng": 15.07041,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Taormina": {
+   "lat": 37.85179,
+   "lng": 15.28565,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Positano": {
+   "lat": 40.62866,
+   "lng": 14.48549,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Pompei": {
+   "lat": 40.74574,
+   "lng": 14.49698,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Vesuvius": {
+   "lat": 40.82146,
+   "lng": 14.42582,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Naples": {
+   "lat": 40.85216,
+   "lng": 14.26811,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Capri": {
+   "lat": 40.5493,
+   "lng": 14.24353,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Herculaneum": {
+   "lat": 40.80466,
+   "lng": 14.34733,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Athens": {
+   "lat": 37.98376,
+   "lng": 23.72784,
+   "src": "trips.json",
+   "chapter": "greece"
+  },
+  "Fira": {
+   "lat": 36.41492,
+   "lng": 25.43245,
+   "src": "trips.json",
+   "chapter": "greece"
+  },
+  "Náfplio": {
+   "lat": 37.56863,
+   "lng": 22.80691,
+   "src": "trips.json",
+   "chapter": "greece"
+  },
+  "Kalampáka": {
+   "lat": 39.70702,
+   "lng": 21.62794,
+   "src": "trips.json",
+   "chapter": "greece"
+  },
+  "Piraeus": {
+   "lat": 37.94203,
+   "lng": 23.64619,
+   "src": "trips.json",
+   "chapter": "greece"
+  },
+  "Delphi": {
+   "lat": 38.47891,
+   "lng": 22.49434,
+   "src": "trips.json",
+   "chapter": "central-greece"
+  },
+  "Rethymno": {
+   "lat": 35.36555,
+   "lng": 24.48232,
+   "src": "trips.json",
+   "chapter": "greece"
+  },
+  "Heraklion": {
+   "lat": 35.32787,
+   "lng": 25.14341,
+   "src": "trips.json",
+   "chapter": "greece"
+  },
+  "Haifa": {
+   "lat": 32.81841,
+   "lng": 34.9885,
+   "src": "trips.json",
+   "chapter": "israel"
+  },
+  "Domus Galilaeae": {
+   "lat": 32.90216,
+   "lng": 35.55178,
+   "src": "trips.json",
+   "chapter": "israel"
+  },
+  "Jaffa": {
+   "lat": 32.05043,
+   "lng": 34.75224,
+   "src": "trips.json",
+   "chapter": "israel"
+  },
+  "Jerusalem": {
+   "lat": 31.76904,
+   "lng": 35.21633,
+   "src": "trips.json",
+   "chapter": "israel"
+  },
+  "Bethlehem": {
+   "lat": 31.70487,
+   "lng": 35.20376,
+   "src": "trips.json",
+   "chapter": "palestine"
+  },
+  "Ein Gedi": {
+   "lat": 31.45239,
+   "lng": 35.38482,
+   "src": "trips.json",
+   "chapter": "israel"
+  },
+  "Eilat": {
+   "lat": 29.55805,
+   "lng": 34.94821,
+   "src": "trips.json",
+   "chapter": "israel"
+  },
+  "Petra": {
+   "lat": 30.3274,
+   "lng": 35.4464,
+   "src": "trips.json",
+   "chapter": "jordan"
+  },
+  "Wadi Rum": {
+   "lat": 29.50844,
+   "lng": 35.33622,
+   "src": "trips.json",
+   "chapter": "jordan"
+  },
+  "Sharm el Sheikh": {
+   "lat": 27.86691,
+   "lng": 34.30145,
+   "src": "trips.json",
+   "chapter": "egypt"
+  },
+  "Pyramids of Giza": {
+   "lat": 29.97766,
+   "lng": 31.13275,
+   "src": "trips.json",
+   "chapter": "egypt"
+  },
+  "Luxor": {
+   "lat": 25.69893,
+   "lng": 32.6421,
+   "src": "trips.json",
+   "chapter": "egypt"
+  },
+  "Abu Simbel": {
+   "lat": 22.36667,
+   "lng": 31.63333,
+   "src": "trips.json",
+   "chapter": "egypt"
+  },
+  "Philae (Island)": {
+   "lat": 24.01377,
+   "lng": 32.87749,
+   "src": "trips.json",
+   "chapter": "egypt"
+  },
+  "Cairo": {
+   "lat": 30.06263,
+   "lng": 31.24967,
+   "src": "trips.json",
+   "chapter": "egypt"
+  },
+  "Alexandria": {
+   "lat": 31.20176,
+   "lng": 29.91582,
+   "src": "trips.json",
+   "chapter": "egypt"
+  },
+  "Rome": {
+   "lat": 41.90133,
+   "lng": 12.5009,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Vatican City": {
+   "lat": 41.904,
+   "lng": 12.453,
+   "src": "facebook",
+   "chapter": "vatican-city"
+  },
+  "Messina": {
+   "lat": 38.1938,
+   "lng": 15.554,
+   "src": "approximate",
+   "chapter": "italy"
+  }
+ }
+}
