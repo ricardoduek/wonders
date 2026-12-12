@@ -54,5 +54,29 @@
   "dates_en": "Jul 11 – Jul 26, 2017",
   "dates_pt": "11 Jul – 26 Jul, 2017",
   "dates_es": "11 Jul – 26 Jul, 2017"
+ },
+ {
+  "id": "barcelona-andorra-morocco-2018",
+  "tripId": 11,
+  "folder": "BarcelonaAndorraMorocco2018",
+  "file": "ig_trips/barcelona-andorra-morocco-2018.json",
+  "photos": 8,
+  "videos": 0,
+  "countries": [
+   "es",
+   "ad",
+   "fr",
+   "ma"
+  ],
+  "source": "facebook",
+  "name_en": "Barcelona - Andorra - Morocco 2018",
+  "name_pt": "Barcelona - Andorra - Marrocos 2018",
+  "name_es": "Barcelona - Andorra - Marruecos 2018",
+  "title_en": "Barcelona - Andorra - Morocco 2018 Trip",
+  "title_pt": "Viagem Barcelona - Andorra - Marrocos 2018",
+  "title_es": "Viaje Barcelona - Andorra - Marruecos 2018",
+  "dates_en": "Jan 18 – Feb 3, 2018",
+  "dates_pt": "18 Jan – 3 Fev, 2018",
+  "dates_es": "18 Ene – 3 Feb, 2018"
  }
 ]

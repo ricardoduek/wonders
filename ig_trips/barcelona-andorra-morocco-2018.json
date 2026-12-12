@@ -1,0 +1,213 @@
+{
+ "id": "barcelona-andorra-morocco-2018",
+ "tripId": 11,
+ "folder": "BarcelonaAndorraMorocco2018",
+ "chapters": [
+  {
+   "slug": "spain",
+   "iso": "es",
+   "name_en": "Spain",
+   "name_pt": "Espanha",
+   "name_es": "España",
+   "country_en": "Spain",
+   "country_pt": "Espanha",
+   "country_es": "España",
+   "posts": [
+    {
+     "place": "Montserrat",
+     "visit": "2018-01-19",
+     "visitEstimated": true,
+     "caption_es": "El monasterio benedictino de Santa María de Montserrat, símbolo de Cataluña, queda a 50 km de Barcelona. Además de ser el segundo punto de peregrinaje más importante de España, es una visita obligada para todo turista. Visitamos a la Moreneta, una imagen de la Virgen patrona de Cataluña del siglo XII.",
+     "caption_en": "The Benedictine monastery of Santa María de Montserrat, a symbol of Catalonia, is located 50 km from Barcelona. Besides being the second most important pilgrimage site in Spain, it's a must-visit for every tourist. We visited the Moreneta, an image of the patron Virgin of Catalonia from the 12th century.",
+     "caption_pt": "O mosteiro beneditino de Santa María de Montserrat, símbolo da Catalunha, fica a 50 km de Barcelona. Além de ser o segundo ponto de peregrinação mais importante da Espanha, é uma visita obrigatória para todo turista. Visitamos a Moreneta, uma imagem da Virgem padroeira da Catalunha do século XII.",
+     "imgs": [
+      {
+       "img": "spain-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10156169414754656.jpg"
+      }
+     ],
+     "posted": "2018-01-19T20:36:58"
+    },
+    {
+     "place": "Barcelona",
+     "visit": "2018-01-28",
+     "visitEstimated": true,
+     "caption_es": "En el Camp Nou, esperando el comienzo del partido del Barça.",
+     "caption_en": "At Camp Nou, waiting for the Barça match to start.",
+     "caption_pt": "No Camp Nou, esperando o início da partida do Barça.",
+     "imgs": [
+      {
+       "img": "spain-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10156201510574656.jpg"
+      }
+     ],
+     "posted": "2018-01-28T16:39:17"
+    }
+   ]
+  },
+  {
+   "slug": "andorra",
+   "iso": "ad",
+   "name_en": "Andorra",
+   "name_pt": "Andorra",
+   "name_es": "Andorra",
+   "country_en": "Andorra",
+   "country_pt": "Andorra",
+   "country_es": "Andorra",
+   "posts": [
+    {
+     "place": "Soldeu",
+     "visit": "2018-01-20",
+     "visitEstimated": true,
+     "caption_es": "El Principado de Andorra es un pequeño país independiente situado en los Pirineos entre Francia y España. Además de ser un paraíso fiscal y de tener un gigantesco comercio libre de impuestos, ostenta el mayor dominio esquiable del sur de Europa. Después de 12 años de vida tropical y playera, se imponía un slalom furioso en Soldeu, Granvalira.",
+     "caption_en": "The Principality of Andorra is a small independent country located in the Pyrenees between France and Spain. Besides being a tax haven and having a huge tax-free shopping scene, it boasts the largest ski area in southern Europe. After 12 years of tropical, beachy living, a furious slalom in Soldeu, Grandvalira, was in order.",
+     "caption_pt": "O Principado de Andorra é um pequeno país independente situado nos Pirineus entre a França e a Espanha. Além de ser um paraíso fiscal e de ter um gigantesco comércio livre de impostos, ostenta o maior domínio esquiável do sul da Europa. Depois de 12 anos de vida tropical e praiana, um slalom furioso em Soldeu, Grandvalira, era inevitável.",
+     "imgs": [
+      {
+       "img": "andorra-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10156172581314656.jpg"
+      }
+     ],
+     "posted": "2018-01-20T20:20:47"
+    },
+    {
+     "place": "Andorra la Vella",
+     "visit": "2018-01-21",
+     "visitEstimated": true,
+     "caption_es": "El centro termolúdico de Caldea, en Andorra, es el mayor spa de Europa. Su fantástica torre de cristal de 80 m es el edificio más alto del país. Nada mejor que venir a relajar los cansados músculos después de un largo día de esquí en sus múltiples piscinas, jacuzzis, saunas y otras originales ocurrencias acuáticas.",
+     "caption_en": "The Caldea thermal leisure center in Andorra is the largest spa in Europe. Its fantastic 80 m glass tower is the tallest building in the country. Nothing better than coming to relax tired muscles after a long day of skiing in its multiple pools, jacuzzis, saunas and other original water attractions.",
+     "caption_pt": "O centro termolúdico de Caldea, em Andorra, é o maior spa da Europa. Sua fantástica torre de vidro de 80 m é o edifício mais alto do país. Nada melhor do que vir relaxar os músculos cansados depois de um longo dia de esqui em suas múltiplas piscinas, jacuzzis, saunas e outras criações aquáticas originais.",
+     "imgs": [
+      {
+       "img": "andorra-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10156175761674656.jpg"
+      }
+     ],
+     "posted": "2018-01-21T21:33:15"
+    },
+    {
+     "place": "Soldeu",
+     "visit": "2018-01-22",
+     "visitEstimated": true,
+     "caption_es": "Lunes a pleno sol en la nieve del complejo de Grandvalira, la mayor estación de esquí de los Pirineos, con más de 200 km de pistas de todos los colores y tamaños. Luciana Barcelos consiguió bajar una exigente pista azul en su segundo día. Parabéns.",
+     "caption_en": "Monday in full sun on the snow at the Grandvalira resort, the largest ski station in the Pyrenees, with more than 200 km of slopes of all colors and sizes. Luciana Barcelos managed to go down a demanding blue slope on her second day. Parabéns.",
+     "caption_pt": "Segunda-feira com sol pleno na neve do complexo de Grandvalira, a maior estação de esqui dos Pirineus, com mais de 200 km de pistas de todas as cores e tamanhos. Luciana Barcelos conseguiu descer uma exigente pista azul em seu segundo dia. Parabéns.",
+     "imgs": [
+      {
+       "img": "andorra-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10156178972094656.jpg"
+      }
+     ],
+     "posted": "2018-01-22T20:13:07"
+    },
+    {
+     "place": "Andorra la Vella",
+     "visit": "2018-01-23",
+     "visitEstimated": true,
+     "caption_es": "Andorra la Vella es la pintoresca y pequeña capital de Andorra, la más alta de Europa, a más de 1000 m de altura. Aquí el idioma oficial es el catalán, y en la temporada alta de invierno trabajan más de 8.000 argentinos.",
+     "caption_en": "Andorra la Vella is the picturesque little capital of Andorra, the highest in Europe, at over 1000 m of altitude. Here the official language is Catalan, and during the high winter season more than 8,000 Argentines work here.",
+     "caption_pt": "Andorra la Vella é a pitoresca e pequena capital de Andorra, a mais alta da Europa, a mais de 1000 m de altitude. Aqui o idioma oficial é o catalão, e na alta temporada de inverno trabalham mais de 8.000 argentinos.",
+     "imgs": [
+      {
+       "img": "andorra-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10156182931449656.jpg"
+      }
+     ],
+     "posted": "2018-01-23T20:18:20"
+    }
+   ]
+  },
+  {
+   "slug": "france",
+   "iso": "fr",
+   "name_en": "France",
+   "name_pt": "França",
+   "name_es": "Francia",
+   "country_en": "France",
+   "country_pt": "França",
+   "country_es": "Francia",
+   "posts": [
+    {
+     "place": "Carcassonne",
+     "visit": "2018-01-24",
+     "visitEstimated": true,
+     "caption_es": "Después de 5 días en Andorra cruzamos los Pirineos para llegar a la maravillosa ciudad fortificada de Carcassonne, en el sur de Francia. Esta ciudad medieval tiene una doble muralla defensiva completa, bastiones, un castillo, una catedral y es Patrimonio cultural de la Humanidad por la UNESCO. Por aquí dicen que es el segundo lugar más visitado de Francia después de París.",
+     "caption_en": "After 5 days in Andorra we crossed the Pyrenees to reach the wonderful fortified city of Carcassonne, in the south of France. This medieval city has a complete double defensive wall, bastions, a castle, a cathedral and is a UNESCO World Heritage Site. Around here they say it's the second most visited place in France after Paris.",
+     "caption_pt": "Depois de 5 dias na Andorra cruzamos os Pirineus para chegar à maravilhosa cidade fortificada de Carcassonne, no sul da França. Esta cidade medieval tem uma dupla muralha defensiva completa, bastiões, um castelo, uma catedral e é Patrimônio Cultural da Humanidade pela UNESCO. Por aqui dizem que é o segundo lugar mais visitado da França depois de Paris.",
+     "imgs": [
+      {
+       "img": "france-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10156186856804656.jpg"
+      }
+     ],
+     "posted": "2018-01-24T21:32:36"
+    }
+   ]
+  },
+  {
+   "slug": "morocco",
+   "iso": "ma",
+   "name_en": "Morocco",
+   "name_pt": "Marrocos",
+   "name_es": "Marruecos",
+   "country_en": "Morocco",
+   "country_pt": "Marrocos",
+   "country_es": "Marruecos",
+   "posts": [
+    {
+     "place": "Casablanca",
+     "visit": "2018-02-03",
+     "visitEstimated": true,
+     "caption_es": "La emblemática Mezquita Hassan II en Casablanca, Marruecos, tiene el minarete más alto del mundo con 210 m. La visita guiada de 45 min te explica con lujo de detalles la historia, la arquitectura y las innumerables riquezas decorativas marroquíes incorporadas en la que está considerada la tercera mayor mezquita del mundo.",
+     "caption_en": "The emblematic Hassan II Mosque in Casablanca, Morocco, has the tallest minaret in the world at 210 m. The 45-minute guided tour explains in great detail the history, the architecture and the countless Moroccan decorative riches incorporated into what is considered the third largest mosque in the world.",
+     "caption_pt": "A emblemática Mesquita Hassan II em Casablanca, Marrocos, tem o minarete mais alto do mundo com 210 m. A visita guiada de 45 min explica com riqueza de detalhes a história, a arquitetura e as inúmeras riquezas decorativas marroquinas incorporadas na que é considerada a terceira maior mesquita do mundo.",
+     "imgs": [
+      {
+       "img": "morocco-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10156218890534656.jpg"
+      }
+     ],
+     "posted": "2018-02-03T13:09:27"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "Montserrat": {
+   "lat": 41.54372,
+   "lng": 1.89407,
+   "src": "trips.json",
+   "chapter": "spain"
+  },
+  "Soldeu": {
+   "lat": 42.57689,
+   "lng": 1.66827,
+   "src": "trips.json",
+   "chapter": "andorra"
+  },
+  "Andorra la Vella": {
+   "lat": 42.50779,
+   "lng": 1.52109,
+   "src": "trips.json",
+   "chapter": "andorra"
+  },
+  "Carcassonne": {
+   "lat": 43.21649,
+   "lng": 2.34863,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Barcelona": {
+   "lat": 41.38533,
+   "lng": 2.17282,
+   "src": "trips.json",
+   "chapter": "spain"
+  },
+  "Casablanca": {
+   "lat": 33.58831,
+   "lng": -7.61138,
+   "src": "trips.json",
+   "chapter": "morocco"
+  }
+ }
+}
