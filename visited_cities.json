@@ -532,7 +532,8 @@
       "Bogotá",
       "Cali",
       "Cartagena de Indias",
-      "Medellín"
+      "Medellín",
+      "Turbana"
     ]
   },
   "COSTA RICA": {
@@ -582,7 +583,9 @@
     "area order": "207th",
     "cities": [
       "Willemstad",
-      "Bandabou"
+      "Bandabou",
+      "Dorp Soto",
+      "Grote Knip"
     ]
   },
   "CZECH REPUBLIC": {
@@ -633,6 +636,7 @@
     "area order": "76th",
     "cities": [
       "Quito",
+      "Baltra",
       "Guayaquil",
       "Mitad del Mundo",
       "Puerto Ayora"
@@ -990,11 +994,13 @@
       "Ciudad de Guatemala",
       "Antigua",
       "Flores",
+      "Melchor de Mencos",
       "Panajachel",
       "San Juan La Laguna",
       "San Lucas Tolimán",
       "San Marcos La Laguna",
       "San Pedro La Laguna",
+      "San Vicente Pacaya",
       "Tikal NP"
     ]
   },
@@ -1005,6 +1011,7 @@
     "area order": "107th",
     "cities": [
       "Copán Ruinas",
+      "Copán PA",
       "San Pedro Sula"
     ]
   },

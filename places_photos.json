@@ -208,6 +208,28 @@
       }
     ]
   },
+  "ARUBA": {
+    "Oranjestad": [
+      {
+        "file": "aruba_oranjestad.webp"
+      }
+    ],
+    "Noord": [
+      {
+        "file": "aruba_noord.webp"
+      }
+    ],
+    "San Nicolaas": [
+      {
+        "file": "aruba_san-nicolaas.webp"
+      }
+    ],
+    "Savaneta": [
+      {
+        "file": "aruba_savaneta.webp"
+      }
+    ]
+  },
   "AUSTRIA": {
     "Vienna": [
       {
@@ -266,6 +288,18 @@
           "pt": "Stadhuis, Bruges",
           "es": "Stadhuis, Brujas"
         }
+      }
+    ]
+  },
+  "BELIZE": {
+    "Belize City": [
+      {
+        "file": "belize_belize-city.webp"
+      }
+    ],
+    "San Pedro Town": [
+      {
+        "file": "belize_san-pedro-town.webp"
       }
     ]
   },
@@ -400,6 +434,70 @@
       }
     ]
   },
+  "COLOMBIA": {
+    "Bogotá": [
+      {
+        "file": "colombia_bogota.webp"
+      }
+    ],
+    "Cali": [
+      {
+        "file": "colombia_cali.webp"
+      }
+    ],
+    "Cartagena de Indias": [
+      {
+        "file": "colombia_cartagena-de-indias.webp"
+      }
+    ],
+    "Medellín": [
+      {
+        "file": "colombia_medellin.webp",
+        "caption": {
+          "en": "Comuna 13, Medellín",
+          "pt": "Comuna 13, Medellín",
+          "es": "Comuna 13, Medellín"
+        }
+      }
+    ],
+    "Turbana": [
+      {
+        "file": "colombia_turbana.webp"
+      }
+    ]
+  },
+  "COSTA RICA": {
+    "San José": [
+      {
+        "file": "costa-rica_san-jose.webp"
+      }
+    ],
+    "Alajuela": [
+      {
+        "file": "costa-rica_alajuela.webp"
+      }
+    ],
+    "Jaco": [
+      {
+        "file": "costa-rica_jaco.webp"
+      }
+    ],
+    "La Fortuna": [
+      {
+        "file": "costa-rica_la-fortuna.webp"
+      }
+    ],
+    "Manuel Antonio": [
+      {
+        "file": "costa-rica_manuel-antonio.webp",
+        "caption": {
+          "en": "Manuel Antonio National Park",
+          "pt": "Parque Nacional Manuel Antonio",
+          "es": "Parque Nacional Manuel Antonio"
+        }
+      }
+    ]
+  },
   "CROATIA": {
     "Zagreb": [
       {
@@ -446,6 +544,23 @@
     "Varadero": [
       {
         "file": "cuba_varadero.webp"
+      }
+    ]
+  },
+  "CURAÇAO": {
+    "Willemstad": [
+      {
+        "file": "curacao_willemstad.webp"
+      }
+    ],
+    "Dorp Soto": [
+      {
+        "file": "curacao_dorp-soto.webp"
+      }
+    ],
+    "Grote Knip": [
+      {
+        "file": "curacao_grote-knip.webp"
       }
     ]
   },
@@ -503,6 +618,28 @@
       }
     ]
   },
+  "ECUADOR": {
+    "Quito": [
+      {
+        "file": "ecuador_quito.webp"
+      }
+    ],
+    "Baltra": [
+      {
+        "file": "ecuador_baltra.webp"
+      }
+    ],
+    "Mitad del Mundo": [
+      {
+        "file": "ecuador_mitad-del-mundo.webp"
+      }
+    ],
+    "Puerto Ayora": [
+      {
+        "file": "ecuador_puerto-ayora.webp"
+      }
+    ]
+  },
   "EGYPT": {
     "Cairo": [
       {
@@ -524,9 +661,71 @@
         "file": "egypt_giza.webp"
       }
     ],
+    "Luxor": [
+      {
+        "file": "egypt_luxor.webp",
+        "caption": {
+          "en": "Luxor Temple, Luxor",
+          "pt": "Templo de Luxor, Luxor",
+          "es": "Templo de Luxor, Luxor"
+        }
+      }
+    ],
+    "Philae": [
+      {
+        "file": "egypt_philae.webp",
+        "caption": {
+          "en": "Temple of Isis, Agilkia Island, Philae",
+          "pt": "Templo de Ísis, Ilha de Agilkia, File",
+          "es": "Templo de Isis, Isla de Agilkia, Filé"
+        }
+      }
+    ],
+    "Saqqara": [
+      {
+        "file": "egypt_saqqara.webp",
+        "caption": {
+          "en": "Pyramid of Djoser (the Step Pyramid), Saqqara",
+          "pt": "Pirâmide de Djoser (a Pirâmide de Degraus), Sacará",
+          "es": "Pirámide de Zoser (la Pirámide Escalonada), Saqqara"
+        }
+      }
+    ],
     "Sharm El Sheikh": [
       {
         "file": "egypt_sharm-el-sheikh.webp"
+      }
+    ]
+  },
+  "EL SALVADOR": {
+    "San Salvador": [
+      {
+        "file": "el-salvador_san-salvador.webp"
+      }
+    ],
+    "La Libertad": [
+      {
+        "file": "el-salvador_la-libertad.webp"
+      }
+    ],
+    "Joya de Cerén PA": [
+      {
+        "file": "el-salvador_joya-de-ceren-pa.webp",
+        "caption": {
+          "en": "Joya de Cerén Archaeological Park",
+          "pt": "Parque Arqueológico Joya de Cerén",
+          "es": "Parque Arqueológico Joya de Cerén"
+        }
+      }
+    ],
+    "Juayua": [
+      {
+        "file": "el-salvador_juayua.webp"
+      }
+    ],
+    "Santa Ana": [
+      {
+        "file": "el-salvador_santa-ana.webp"
       }
     ]
   },
@@ -1197,6 +1396,85 @@
       }
     ]
   },
+  "GUATEMALA": {
+    "Ciudad de Guatemala": [
+      {
+        "file": "guatemala_ciudad-de-guatemala.webp"
+      }
+    ],
+    "Antigua": [
+      {
+        "file": "guatemala_antigua.webp"
+      }
+    ],
+    "Melchor de Mencos": [
+      {
+        "file": "guatemala_melchor-de-mencos.webp",
+        "caption": {
+          "en": "The border between Guatemala and Belize, Melchor de Mencos",
+          "pt": "A fronteira entre a Guatemala e Belize, Melchor de Mencos",
+          "es": "La frontera entre Guatemala y Belice, Melchor de Mencos"
+        }
+      }
+    ],
+    "Panajachel": [
+      {
+        "file": "guatemala_panajachel.webp"
+      }
+    ],
+    "San Juan La Laguna": [
+      {
+        "file": "guatemala_san-juan-la-laguna.webp"
+      }
+    ],
+    "San Marcos La Laguna": [
+      {
+        "file": "guatemala_san-marcos-la-laguna.webp"
+      }
+    ],
+    "San Pedro La Laguna": [
+      {
+        "file": "guatemala_san-pedro-la-laguna.webp"
+      }
+    ],
+    "San Vicente Pacaya": [
+      {
+        "file": "guatemala_san-vicente-pacaya.webp"
+      }
+    ],
+    "Tikal NP": [
+      {
+        "file": "guatemala_tikal-np.webp",
+        "caption": {
+          "en": "Tikal National Park",
+          "pt": "Parque Nacional de Tikal",
+          "es": "Parque Nacional Tikal"
+        }
+      }
+    ]
+  },
+  "HONDURAS": {
+    "Copán Ruinas": [
+      {
+        "file": "honduras_copan-ruinas.webp"
+      }
+    ],
+    "Copán PA": [
+      {
+        "file": "honduras_copan-pa.webp",
+        "caption": {
+          "en": "Copán Archaeological Park",
+          "pt": "Parque Arqueológico de Copán",
+          "es": "Parque Arqueológico Copán"
+        }
+      }
+    ],
+    "San Pedro Sula": [
+      {
+        "file": "honduras_san-pedro-sula.webp"
+      }
+    ]
+  },
   "HONG KONG": {
     "Hong Kong": [
       {
@@ -1760,6 +2038,28 @@
           "pt": "Beursplein, Roterdã",
           "es": "Beursplein, Róterdam"
         }
+      }
+    ]
+  },
+  "NICARAGUA": {
+    "Managua": [
+      {
+        "file": "nicaragua_managua.webp"
+      }
+    ],
+    "Granada": [
+      {
+        "file": "nicaragua_granada.webp"
+      }
+    ],
+    "León": [
+      {
+        "file": "nicaragua_leon.webp"
+      }
+    ],
+    "Masaya": [
+      {
+        "file": "nicaragua_masaya.webp"
       }
     ]
   },
