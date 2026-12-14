@@ -1854,9 +1854,69 @@
     ]
   },
   "ISRAEL": {
+    "Acre": [
+      {
+        "file": "israel_acre.webp",
+        "caption": {
+          "en": "Old Port-Marina, Acre (Akko) (Namal Akko)",
+          "pt": "Porto Antigo-Marina, Acre (Akko) (Namal Akko)",
+          "es": "Puerto Antiguo-Marina, Acre (Akko) (Namal Akko)"
+        }
+      }
+    ],
     "Eilat": [
       {
         "file": "israel_eilat.webp"
+      }
+    ],
+    "Ein Gedi": [
+      {
+        "file": "israel_ein-gedi.webp",
+        "caption": {
+          "en": "Ein Gedi Beach, Dead Sea",
+          "pt": "Praia de Ein Gedi, Mar Morto",
+          "es": "Playa de Ein Gedi, Mar Muerto"
+        }
+      }
+    ],
+    "Haifa": [
+      {
+        "file": "israel_haifa.webp",
+        "caption": {
+          "en": "Bahá'í Gardens (Bahá'í World Centre). Haifa",
+          "pt": "Jardins Bahá'í (Centro Mundial Bahá'í). Haifa",
+          "es": "Jardines Bahá'í (Centro Mundial Bahá'í). Haifa"
+        }
+      }
+    ],
+    "Jaffa": [
+      {
+        "file": "israel_jaffa.webp",
+        "caption": {
+          "en": "Old Jaffa Seafront Promenade (Mifrats Shlomo HaAliya HaShniya Promenade, Old Jaffa (Yafo)",
+          "pt": "Calçadão da Orla Marítima de Old Jaffa (Promenade Mifrats Shlomo HaAliya HaShniya, Old Jaffa (Yafo)",
+          "es": "Paseo Marítimo de Old Jaffa (Promenade Mifrats Shlomo HaAliya HaShniya, Old Jaffa (Yafo)"
+        }
+      }
+    ],
+    "Jerusalem": [
+      {
+        "file": "israel_jerusalem.webp"
+      }
+    ],
+    "Massada": [
+      {
+        "file": "israel_massada.webp"
+      }
+    ],
+    "Sea of Galilee": [
+      {
+        "file": "israel_sea-of-galilee.webp",
+        "caption": {
+          "en": "Domus Galilaeae (Beit HaGalil), an international Christian retreat and study center perched near the summit of the Mount of Beatitudes (Har HaOsher) overlooking the Sea of Galilee",
+          "pt": "Domus Galilaeae (Beit HaGalil), um centro internacional cristão de retiro e estudos localizado perto do topo do Monte das Bem-Aventuranças (Har HaOsher), com vista para o Mar da Galileia",
+          "es": "Domus Galilaeae (Beit HaGalil), un centro internacional cristiano de retiro y estudio ubicado cerca de la cima del Monte de las Bienaventuranzas (Har HaOsher), con vista al Mar de Galilea"
+        }
       }
     ]
   },
@@ -2275,6 +2335,28 @@
     "Masaya": [
       {
         "file": "nicaragua_masaya.webp"
+      }
+    ]
+  },
+  "PALESTINE": {
+    "Jerusalem": [
+      {
+        "file": "palestine_jerusalem.webp"
+      }
+    ],
+    "Bethelem": [
+      {
+        "file": "palestine_bethelem.webp"
+      }
+    ],
+    "Qumran": [
+      {
+        "file": "palestine_qumran.webp",
+        "caption": {
+          "en": "Qumran Caves, Qumran National Park, Palestine",
+          "pt": "Cavernas de Qumran, Parque Nacional de Qumran, Palestina",
+          "es": "Cuevas de Qumrán, Parque Nacional de Qumrán, Palestina"
+        }
       }
     ]
   },
