@@ -346,6 +346,11 @@
         "file": "brazil_canela.webp"
       }
     ],
+    "Chapecó": [
+      {
+        "file": "brazil_chapeco.webp"
+      }
+    ],
     "Criciúma": [
       {
         "file": "brazil_criciuma.webp",
@@ -445,6 +450,36 @@
     ]
   },
   "CHILE": {
+    "Santiago": [
+      {
+        "file": "chile_santiago.webp",
+        "caption": {
+          "en": "Cerro San Cristóbal, Santiago",
+          "pt": "Cerro San Cristóbal, Santiago",
+          "es": "Cerro San Cristóbal, Santiago"
+        }
+      }
+    ],
+    "El Colorado": [
+      {
+        "file": "chile_el-colorado.webp"
+      }
+    ],
+    "Farellones": [
+      {
+        "file": "chile_farellones.webp",
+        "caption": {
+          "en": "Valle Nevado, Farellones",
+          "pt": "Valle Nevado, Farellones",
+          "es": "Valle Nevado, Farellones"
+        }
+      }
+    ],
+    "La Parva": [
+      {
+        "file": "chile_la-parva.webp"
+      }
+    ],
     "Viña del Mar": [
       {
         "file": "chile_vina-del-mar.webp"
