@@ -197,6 +197,11 @@
         }
       }
     ],
+    "Villa Carlos Paz": [
+      {
+        "file": "argentina_villa-carlos-paz.webp"
+      }
+    ],
     "Volcán": [
       {
         "file": "argentina_volcan.webp",
@@ -321,6 +326,11 @@
         "file": "brazil_arraial-do-cabo.webp"
       }
     ],
+    "Balneário Camboriú": [
+      {
+        "file": "brazil_balneario-camboriu.webp"
+      }
+    ],
     "Barra de Santo Antonio": [
       {
         "file": "brazil_barra-de-santo-antonio.webp"
@@ -431,6 +441,13 @@
     "Siem Reap": [
       {
         "file": "cambodia_siem-reap.webp"
+      }
+    ]
+  },
+  "CHILE": {
+    "Viña del Mar": [
+      {
+        "file": "chile_vina-del-mar.webp"
       }
     ]
   },
@@ -2268,6 +2285,13 @@
       }
     ]
   },
+  "MEXICO": {
+    "Mexico City": [
+      {
+        "file": "mexico_mexico-city.webp"
+      }
+    ]
+  },
   "MONACO": {
     "Monaco": [
       {
@@ -2357,6 +2381,43 @@
           "pt": "Cavernas de Qumran, Parque Nacional de Qumran, Palestina",
           "es": "Cuevas de Qumrán, Parque Nacional de Qumrán, Palestina"
         }
+      }
+    ]
+  },
+  "PERU": {
+    "Aguas Calientes": [
+      {
+        "file": "peru_aguas-calientes.webp"
+      }
+    ],
+    "Asia": [
+      {
+        "file": "peru_asia.webp",
+        "caption": {
+          "en": "Cocos, Asia Beaches",
+          "pt": "Cocos, Praias de Asia",
+          "es": "Cocos, Playas de Asia"
+        }
+      }
+    ],
+    "Cusco": [
+      {
+        "file": "peru_cusco.webp"
+      }
+    ],
+    "Machu Picchu": [
+      {
+        "file": "peru_machu-picchu.webp"
+      }
+    ],
+    "Ollantaitambo": [
+      {
+        "file": "peru_ollantaitambo.webp"
+      }
+    ],
+    "Sacsahuaman": [
+      {
+        "file": "peru_sacsahuaman.webp"
       }
     ]
   },
