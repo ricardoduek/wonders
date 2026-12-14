@@ -2387,7 +2387,12 @@
   "PERU": {
     "Aguas Calientes": [
       {
-        "file": "peru_aguas-calientes.webp"
+        "file": "peru_aguas-calientes.webp",
+        "caption": {
+          "en": "Aguas Calientes, also known as Machu Picchu Pueblo",
+          "pt": "Aguas Calientes, também conhecida como Machu Picchu Pueblo",
+          "es": "Aguas Calientes, también conocida como Machu Picchu Pueblo"
+        }
       }
     ],
     "Asia": [
