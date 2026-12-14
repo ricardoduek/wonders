@@ -1394,6 +1394,96 @@
       {
         "file": "greece_athens.webp"
       }
+    ],
+    "Argos": [
+      {
+        "file": "greece_argos.webp",
+        "caption": {
+          "en": "Larissa Castle (Kastro Larisas), Argos",
+          "pt": "Castelo de Larissa (Kastro Larisas), Argos",
+          "es": "Castillo de Larisa (Kastro Larisas), Argos"
+        }
+      }
+    ],
+    "Chania": [
+      {
+        "file": "greece_chania.webp",
+        "caption": {
+          "en": "Old Venetian Harbor (Palio Enetiko Limani), Chania",
+          "pt": "Antigo Porto Veneziano (Palio Enetiko Limani), Chania",
+          "es": "Antiguo Puerto Veneciano (Palio Enetiko Limani), Chania"
+        }
+      }
+    ],
+    "Delfi": [
+      {
+        "file": "greece_delfi.webp"
+      }
+    ],
+    "Eleusis": [
+      {
+        "file": "greece_eleusis.webp",
+        "caption": {
+          "en": "Archaeological Site of Eleusis",
+          "pt": "Sítio Arqueológico de Elêusis",
+          "es": "Sitio Arqueológico de Eleusis"
+        }
+      }
+    ],
+    "Fira": [
+      {
+        "file": "greece_fira.webp",
+        "caption": {
+          "en": "Fira, Santorini",
+          "pt": "Fira, Santorini",
+          "es": "Fira, Santorini"
+        }
+      }
+    ],
+    "Heraklion": [
+      {
+        "file": "greece_heraklion.webp",
+        "caption": {
+          "en": "Palace of Knossos (Anaktoro tis Knosou), Heraklion",
+          "pt": "Palácio de Cnossos (Anaktoro tis Knosou), Heraclião",
+          "es": "Palacio de Cnosos (Anaktoro tis Knosou), Heraclión"
+        }
+      }
+    ],
+    "Kalampaka": [
+      {
+        "file": "greece_kalampaka.webp"
+      }
+    ],
+    "Nafplio": [
+      {
+        "file": "greece_nafplio.webp",
+        "caption": {
+          "en": "Waterfront Promenade (Akti Miaouli Bouboulinas), Nafplio",
+          "pt": "Orla Marítima (Akti Miaouli Bouboulinas), Náuplia",
+          "es": "Paseo Marítimo (Akti Miaouli Bouboulinas), Náuplion"
+        }
+      }
+    ],
+    "Pireas": [
+      {
+        "file": "greece_pireas.webp",
+        "caption": {
+          "en": "Zea Marina (Limani Zeas Pasalimani), Pireas",
+          "pt": "Zea Marina (Limani Zeas Pasalimani), Pireu",
+          "es": "Zea Marina (Limani Zeas Pasalimani), Pireo"
+        }
+      }
+    ],
+    "Rethymnon": [
+      {
+        "file": "greece_rethymnon.webp",
+        "caption": {
+          "en": "Venetian Fortezza (Fortezza of Rethymno), Paleokastro Hill, Rethymno, Crete",
+          "pt": "Fortaleza Veneziana (Fortezza de Rethymno), Colina de Paleokastro, Rethymno, Creta",
+          "es": "Fortaleza Veneciana (Fortezza de Rethymno), Colina de Paleokastro, Rethymno, Creta"
+        }
+      }
     ]
   },
   "GUATEMALA": {
@@ -1776,9 +1866,24 @@
         "file": "italy_roma.webp"
       }
     ],
+    "Agrigento": [
+      {
+        "file": "italy_agrigento.webp",
+        "caption": {
+          "en": "Temple of Juno, Valley of the Temples, Agrigento, Sicilia",
+          "pt": "Templo de Juno, Vale dos Templos, Agrigento, Sicilia",
+          "es": "Templo de Juno, Valle de los Templos, Agrigento, Sicilia"
+        }
+      }
+    ],
     "Albenga": [
       {
         "file": "italy_albenga.webp"
+      }
+    ],
+    "Amalfi": [
+      {
+        "file": "italy_amalfi.webp"
       }
     ],
     "Andora": [
@@ -1789,6 +1894,11 @@
           "pt": "Marina di Andora",
           "es": "Marina di Andora"
         }
+      }
+    ],
+    "Atrani": [
+      {
+        "file": "italy_atrani.webp"
       }
     ],
     "Bergamo": [
@@ -1806,9 +1916,34 @@
         "file": "italy_capri.webp"
       }
     ],
+    "Catania": [
+      {
+        "file": "italy_catania.webp",
+        "caption": {
+          "en": "Castelo Ursino, Catania, Sicilia",
+          "pt": "Castelo Ursino, Catania, Sicilia",
+          "es": "Castelo Ursino, Catania, Sicilia"
+        }
+      }
+    ],
     "Como": [
       {
         "file": "italy_como.webp"
+      }
+    ],
+    "Ercolano": [
+      {
+        "file": "italy_ercolano.webp"
+      }
+    ],
+    "Erice": [
+      {
+        "file": "italy_erice.webp",
+        "caption": {
+          "en": "Torri del Balio and Castello di Venere (Venus Castle), Erice, Sicilia",
+          "pt": "Torri del Balio e Castello di Venere (Castelo de Vênus), Erice, Sicilia",
+          "es": "Torri del Balio y Castello di Venere (Castillo de Venus), Erice, Sicilia"
+        }
       }
     ],
     "Firenze": [
@@ -1841,6 +1976,16 @@
         "file": "italy_lago-di-garda.webp"
       }
     ],
+    "Maiori": [
+      {
+        "file": "italy_maiori.webp"
+      }
+    ],
+    "Messina": [
+      {
+        "file": "italy_messina.webp"
+      }
+    ],
     "Milano": [
       {
         "file": "italy_milano.webp"
@@ -1851,9 +1996,49 @@
         "file": "italy_monterosso-al-mare.webp"
       }
     ],
+    "Mount Vesuvius": [
+      {
+        "file": "italy_mount-vesuvius.webp"
+      }
+    ],
+    "Napoli": [
+      {
+        "file": "italy_napoli.webp"
+      }
+    ],
+    "Nicolosi": [
+      {
+        "file": "italy_nicolosi.webp",
+        "caption": {
+          "en": "Mount Etna, Nicolosi, Sicilia",
+          "pt": "Monte Etna, Nicolosi, Sicilia",
+          "es": "Monte Etna, Nicolosi, Sicilia"
+        }
+      }
+    ],
+    "Noto": [
+      {
+        "file": "italy_noto.webp",
+        "caption": {
+          "en": "La Chiesa Madre di San Nicolò, Noto, Sicilia",
+          "pt": "La Chiesa Madre di San Nicolò, Noto, Sicilia",
+          "es": "La Chiesa Madre di San Nicolò, Noto, Sicilia"
+        }
+      }
+    ],
     "Padova": [
       {
         "file": "italy_padova.webp"
+      }
+    ],
+    "Palermo": [
+      {
+        "file": "italy_palermo.webp",
+        "caption": {
+          "en": "Cattedrale Metropolitana Primaziale della Santa Vergine Maria Assunta), Palermo, Sicilia",
+          "pt": "Cattedrale Metropolitana Primaziale della Santa Vergine Maria Assunta), Palermo, Sicilia",
+          "es": "Cattedrale Metropolitana Primaziale della Santa Vergine Maria Assunta), Palermo, Sicilia"
+        }
       }
     ],
     "Pisa": [
@@ -1876,9 +2061,24 @@
         "file": "italy_positano.webp"
       }
     ],
+    "Ragusa": [
+      {
+        "file": "italy_ragusa.webp",
+        "caption": {
+          "en": "Cattedrale di San Giovanni Battista, Ragusa, Sicilia",
+          "pt": "Catedral de San Giovanni Battista, Ragusa, Sicilia",
+          "es": "Catedral de San Giovanni Battista, Ragusa, Sicilia"
+        }
+      }
+    ],
     "Riomaggiore": [
       {
         "file": "italy_riomaggiore.webp"
+      }
+    ],
+    "Salerno": [
+      {
+        "file": "italy_salerno.webp"
       }
     ],
     "Sanremo": [
@@ -1899,6 +2099,16 @@
     "Siena": [
       {
         "file": "italy_siena.webp"
+      }
+    ],
+    "Siracusa": [
+      {
+        "file": "italy_siracusa.webp",
+        "caption": {
+          "en": "Siracusa, Sicilia",
+          "pt": "Siracusa, Sicilia",
+          "es": "Siracusa, Sicilia"
+        }
       }
     ],
     "Taormina": [
