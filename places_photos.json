@@ -341,6 +341,11 @@
         "file": "bolivia_el-alto.webp"
       }
     ],
+    "Fuerte de Samaipata": [
+      {
+        "file": "bolivia_fuerte-de-samaipata.webp"
+      }
+    ],
     "La Paz": [
       {
         "file": "bolivia_la-paz.webp"
@@ -373,12 +378,32 @@
     ],
     "Parque Nacional Amboró": [
       {
-        "file": "bolivia_parque-nacional-amboro.webp"
+        "file": "bolivia_parque-nacional-amboro.webp",
+        "caption": {
+          "en": "Giant Fern Forest, Amboró National Park",
+          "pt": "Bosque das Samambaias Gigantes, Parque Nacional Amboró",
+          "es": "Bosque de Helechos Gigantes, Parque Nacional Amboró"
+        }
       }
     ],
     "Potosí": [
       {
         "file": "bolivia_potosi.webp"
+      }
+    ],
+    "Puma Punku": [
+      {
+        "file": "bolivia_puma-punku.webp"
+      }
+    ],
+    "Reserva Nacional de Fauna Andina Eduardo Abaroa": [
+      {
+        "file": "bolivia_reserva-nacional-de-fauna-andina-eduardo-abaroa.webp",
+        "caption": {
+          "en": "",
+          "pt": "",
+          "es": "Géisers Sol de la Mañana, Reserva Nacional de Fauna Andina Eduardo Abaroa"
+        }
       }
     ],
     "Salar de Uyuni": [
