@@ -330,6 +330,103 @@
       }
     ]
   },
+  "BOLIVIA": {
+    "Sucre": [
+      {
+        "file": "bolivia_sucre.webp"
+      }
+    ],
+    "El Alto": [
+      {
+        "file": "bolivia_el-alto.webp"
+      }
+    ],
+    "La Paz": [
+      {
+        "file": "bolivia_la-paz.webp"
+      }
+    ],
+    "Copacabana": [
+      {
+        "file": "bolivia_copacabana.webp"
+      }
+    ],
+    "Isla Incahuasi": [
+      {
+        "file": "bolivia_isla-incahuasi.webp"
+      }
+    ],
+    "Isla del Sol": [
+      {
+        "file": "bolivia_isla-del-sol.webp"
+      }
+    ],
+    "Laguna Colorada": [
+      {
+        "file": "bolivia_laguna-colorada.webp"
+      }
+    ],
+    "Laguna Verde": [
+      {
+        "file": "bolivia_laguna-verde.webp"
+      }
+    ],
+    "Parque Nacional Amboró": [
+      {
+        "file": "bolivia_parque-nacional-amboro.webp"
+      }
+    ],
+    "Potosí": [
+      {
+        "file": "bolivia_potosi.webp"
+      }
+    ],
+    "Salar de Uyuni": [
+      {
+        "file": "bolivia_salar-de-uyuni.webp"
+      }
+    ],
+    "Samaipata": [
+      {
+        "file": "bolivia_samaipata.webp"
+      }
+    ],
+    "Santa Cruz de la Sierra": [
+      {
+        "file": "bolivia_santa-cruz-de-la-sierra.webp"
+      }
+    ],
+    "Tarabuco": [
+      {
+        "file": "bolivia_tarabuco.webp"
+      }
+    ],
+    "Termas de Polques": [
+      {
+        "file": "bolivia_termas-de-polques.webp"
+      }
+    ],
+    "Tiahuanacu": [
+      {
+        "file": "bolivia_tiahuanacu.webp"
+      }
+    ],
+    "Uyuni": [
+      {
+        "file": "bolivia_uyuni.webp"
+      }
+    ],
+    "Valle de la Luna": [
+      {
+        "file": "bolivia_valle-de-la-luna.webp"
+      }
+    ],
+    "Valle de las Ánimas": [
+      {
+        "file": "bolivia_valle-de-las-animas.webp"
+      }
+    ]
+  },
   "BOSNIA AND HERZEGOVINA": {
     "Sarajevo": [
       {
@@ -2582,6 +2679,11 @@
     ]
   },
   "SAINT KITTS AND NEVIS": {
+    "Basseterre": [
+      {
+        "file": "saint-kitts-and-nevis_basseterre.webp"
+      }
+    ],
     "Sandy Point Town": [
       {
         "file": "saint-kitts-and-nevis_sandy-point-town.webp",
@@ -2623,6 +2725,16 @@
     ]
   },
   "SINT MAARTEN": {
+    "Philipsburg": [
+      {
+        "file": "sint-maarten_philipsburg.webp",
+        "caption": {
+          "en": "Great Bay, Philipsburg",
+          "pt": "Great Bay, PhilipsburgGreat Bay, Philipsburg",
+          "es": "Great Bay, Philipsburg"
+        }
+      }
+    ],
     "Maho Beach": [
       {
         "file": "sint-maarten_maho-beach.webp"
