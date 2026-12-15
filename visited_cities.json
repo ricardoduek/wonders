@@ -39,7 +39,8 @@
       "St. John's",
       "English Harbour",
       "Long Bay",
-      "Turners Beach"
+      "Turners Beach",
+      "Willikies"
     ]
   },
   "ARGENTINA": {
@@ -626,6 +627,7 @@
     "area order": "135th",
     "cities": [
       "Bávaro",
+      "Catalina Island",
       "El Cortecito",
       "Punta Cana",
       "La Romana"
@@ -982,6 +984,7 @@
     "area": 1628,
     "area order": "187th",
     "cities": [
+      "Basse-Terre",
       "Bouillante",
       "Mahaut",
       "Pointe-a-Pitre"
@@ -1332,6 +1335,7 @@
     "area order": "190th",
     "cities": [
       "Fort-de-France",
+      "Les Anses-d'Arlet",
       "Saint-Pierre",
       "Pointe du Bout"
     ]
@@ -1660,6 +1664,7 @@
       "Philipsburg",
       "Grand Case",
       "Green Cay",
+      "Maho Beach",
       "Marigot",
       "Point Blanche",
       "Quarter of Orleans",

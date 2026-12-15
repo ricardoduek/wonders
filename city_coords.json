@@ -22,7 +22,8 @@
     "St. John's": [17.12096, -61.84329],
     "English Harbour": [17.0, -61.7667],
     "Long Bay": [17.0991, -61.6894],
-    "Turners Beach": [17.0284, -61.8897]
+    "Turners Beach": [17.0284, -61.8897],
+    "Willikies": [17.1006, -61.67852]
   },
   "ARGENTINA": {
     "Buenos Aires": [-34.60736, -58.45459],
@@ -471,6 +472,7 @@
   },
   "DOMINICAN REPUBLIC": {
     "Bávaro": [18.6667, -68.4167],
+    "Catalina Island": [18.35746, -69.02049],
     "El Cortecito": [18.6797, -68.4147],
     "Punta Cana": [18.58182, -68.40431],
     "La Romana": [18.42733, -68.97285]
@@ -755,6 +757,7 @@
     "Vlichada": [36.34, 25.4311]
   },
   "GUADELOUPE": {
+    "Basse-Terre": [16.17157, -61.77613],
     "Bouillante": [16.1333, -61.7667],
     "Mahaut": [16.2667, -61.5833],
     "Pointe-a-Pitre": [16.24125, -61.53614]
@@ -985,6 +988,7 @@
   },
   "MARTINIQUE": {
     "Fort-de-France": [14.60365, -61.07418],
+    "Les Anses-d'Arlet": [14.4912, -61.08081],
     "Saint-Pierre": [14.744, -61.1753],
     "Pointe du Bout": [14.56, -61.0658]
   },
@@ -1163,6 +1167,7 @@
     "Philipsburg": [18.0237, -63.0458],
     "Grand Case": [18.1011, -63.0519],
     "Green Cay": [18.0889, -63.0111],
+    "Maho Beach": [18.03936, -63.12035],
     "Marigot": [18.0674, -63.076],
     "Point Blanche": [18.01269, -63.03963],
     "Quarter of Orleans": [18.0705, -63.0349],

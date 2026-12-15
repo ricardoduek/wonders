@@ -16,6 +16,28 @@
       }
     ]
   },
+  "ANTIGUA AND BARBUDA": {
+    "Long Bay": [
+      {
+        "file": "antigua-and-barbuda_long-bay.webp",
+        "caption": {
+          "en": "Devil's Bridge (Devil's Bridge National Park), Indian Town Point, Long Bay",
+          "pt": "Devil's Bridge (Parque Nacional Devil's Bridge), Indian Town Point, Long Bay",
+          "es": "Devil's Bridge (Parque Nacional Devil's Bridge), Indian Town Point, Long Bay"
+        }
+      }
+    ],
+    "Willikies": [
+      {
+        "file": "antigua-and-barbuda_willikies.webp",
+        "caption": {
+          "en": "Seatons-Mercers Creek Bay Overlook, Willikies",
+          "pt": "Mirante da Baía de Seatons-Mercers Creek, Willikies",
+          "es": "Mirador de la Bahía de Seatons-Mercers Creek, Willikies"
+        }
+      }
+    ]
+  },
   "ARGENTINA": {
     "Cafayate": [
       {
@@ -662,6 +684,11 @@
     "Bávaro": [
       {
         "file": "dominican-republic_bavaro.webp"
+      }
+    ],
+    "Catalina Island": [
+      {
+        "file": "dominican-republic_catalina-island.webp"
       }
     ],
     "La Romana": [
@@ -1538,6 +1565,28 @@
       }
     ]
   },
+  "GUADELOUPE": {
+    "Basse-Terre": [
+      {
+        "file": "guadeloupe_basse-terre.webp",
+        "caption": {
+          "en": "Plage de Malendure, Réserve Cousteau de Guadeloupe, Basse-Terre",
+          "pt": "Plage de Malendure, Reserva Cousteau de Guadalupe, Basse-Terre",
+          "es": "Plage de Malendure, Reserva Cousteau de Guadalupe, Basse-Terre"
+        }
+      }
+    ],
+    "Pointe-a-Pitre": [
+      {
+        "file": "guadeloupe_pointe-a-pitre.webp",
+        "caption": {
+          "en": "Mémorial ACTe (Caribbean Centre of Expressions and Memory of the Slave Trade and Slavery), Pointe-à-Pitre",
+          "pt": "Mémorial ACTe (Centro Caribenho de Expressões e Memória do Tráfico Negreiro e da Escravidão), Pointe-à-Pitre",
+          "es": "Mémorial ACTe (Centro Caribeño de Expresiones y Memoria de la Trata y la Esclavitud), Pointe-à-Pitre"
+        }
+      }
+    ]
+  },
   "GUATEMALA": {
     "Ciudad de Guatemala": [
       {
@@ -2316,7 +2365,32 @@
   "MARTINIQUE": {
     "Fort-de-France": [
       {
-        "file": "martinique_fort-de-france.webp"
+        "file": "martinique_fort-de-france.webp",
+        "caption": {
+          "en": "Parc Floral Aimé Césaire, Fort-de-France",
+          "pt": "Parc Floral Aimé Césaire, Fort-de-France",
+          "es": "Parc Floral Aimé Césaire, Fort-de-France"
+        }
+      }
+    ],
+    "Les Anses-d'Arlet": [
+      {
+        "file": "martinique_les-anses-d-arlet.webp",
+        "caption": {
+          "en": "Grande Anse d'Arlet, Les Anses-d'Arlet",
+          "pt": "Grande Anse d'Arlet, Les Anses-d'Arlet",
+          "es": "Grande Anse d'Arlet, Les Anses-d'Arlet"
+        }
+      }
+    ],
+    "Saint-Pierre": [
+      {
+        "file": "martinique_saint-pierre.webp",
+        "caption": {
+          "en": "Ruins of the Theater of Saint-Pierre (Ruines du Théâtre de Saint-Pierre), Saint-Pierre",
+          "pt": "Ruínas do Teatro de Saint-Pierre (Ruines du Théâtre de Saint-Pierre), Saint-Pierre",
+          "es": "Ruinas del Teatro de Saint-Pierre (Ruines du Théâtre de Saint-Pierre), Saint-Pierre"
+        }
       }
     ]
   },
@@ -2549,6 +2623,11 @@
     ]
   },
   "SINT MAARTEN": {
+    "Maho Beach": [
+      {
+        "file": "sint-maarten_maho-beach.webp"
+      }
+    ],
     "Simpson Bay": [
       {
         "file": "sint-maarten_simpson-bay.webp",
