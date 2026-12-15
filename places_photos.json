@@ -930,6 +930,13 @@
       }
     ]
   },
+  "ENGLAND": {
+    "York": [
+      {
+        "file": "england_york.webp"
+      }
+    ]
+  },
   "ESTONIA": {
     "Tallinn": [
       {
@@ -1906,6 +1913,16 @@
           "pt": "Bibi Ka Maqbara, Aurangabad (Chhatrapati Sambhajinagar)",
           "es": "Bibi Ka Maqbara, Aurangabad (Chhatrapati Sambhajinagar)"
         }
+      }
+    ],
+    "Bubhaneshwar": [
+      {
+        "file": "india_bubhaneshwar.webp"
+      }
+    ],
+    "Ellora": [
+      {
+        "file": "india_ellora.webp"
       }
     ],
     "Fatehpur Sikri": [
@@ -3159,6 +3176,11 @@
     ]
   },
   "UNITED ARAB EMIRATES": {
+    "Abu Dhabi": [
+      {
+        "file": "united-arab-emirates_abu-dhabi.webp"
+      }
+    ],
     "Dubai": [
       {
         "file": "united-arab-emirates_dubai.webp",
