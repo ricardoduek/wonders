@@ -1,0 +1,1113 @@
+{
+ "id": "china-2019",
+ "tripId": 7,
+ "folder": "China2019",
+ "chapters": [
+  {
+   "slug": "china",
+   "iso": "cn",
+   "name_en": "China",
+   "name_pt": "China",
+   "name_es": "China",
+   "country_en": "China",
+   "country_pt": "China",
+   "country_es": "China",
+   "posts": [
+    {
+     "place": "Shanghai",
+     "visit": "2019-09-02",
+     "visitEstimated": true,
+     "caption_es": "Hoy comienza mi aventura china: 14 ciudades, 30 días y muchas ganas de verlo, oírlo, olerlo, tocarlo y probarlo todo. Espero poder VPNar el bloqueo y postear fotos.",
+     "caption_en": "Today my Chinese adventure begins: 14 cities, 30 days and a huge urge to see it, hear it, smell it, touch it and taste it all. I hope I can VPN my way around the block and post photos.",
+     "caption_pt": "Hoje começa minha aventura chinesa: 14 cidades, 30 dias e muita vontade de ver, ouvir, cheirar, tocar e provar tudo. Espero conseguir usar uma VPN para burlar o bloqueio e postar fotos.",
+     "imgs": [
+      {
+       "img": "china-01.webp",
+       "orig": "media/posts/201909/17850044575562709.jpg"
+      }
+     ],
+     "posted": "2019-09-02T10:39:00"
+    },
+    {
+     "place": "Shanghai",
+     "visit": "2019-09-05",
+     "visitEstimated": false,
+     "caption_es": "Después de una dura batalla con la gran muralla informática china, estoy conectado de nuevo. Mi nuevo teléfono Huawei saca unas fotos tremendas. Aquí se puede ver el distrito de Pudong, en la fabulosa Shanghái.",
+     "caption_en": "After a tough battle with the Great Firewall of China, I'm connected again. My new Huawei phone takes amazing photos. Here you can see the Pudong district, in fabulous Shanghai.",
+     "caption_pt": "Depois de uma dura batalha com a grande muralha informática chinesa, estou conectado de novo. Meu novo celular Huawei tira fotos incríveis. Aqui dá para ver o distrito de Pudong, na fabulosa Xangai.",
+     "imgs": [
+      {
+       "img": "china-02.webp",
+       "orig": "media/posts/201909/17899256395370376.jpg"
+      }
+     ],
+     "posted": "2019-09-06T17:06:00"
+    },
+    {
+     "place": "Shanghai",
+     "visit": "2019-09-06",
+     "visitEstimated": true,
+     "caption_es": "Sauron vive en Shanghai. 😳",
+     "caption_en": "Sauron lives in Shanghai. 😳",
+     "caption_pt": "Sauron mora em Xangai. 😳",
+     "imgs": [
+      {
+       "img": "china-03.webp",
+       "orig": "media/posts/201909/17863850305482556.jpg"
+      }
+     ],
+     "posted": "2019-09-06T17:50:00"
+    },
+    {
+     "place": "Shanghai",
+     "visit": "2019-09-07",
+     "visitEstimated": true,
+     "caption_es": "3 de los edificios más altos del mundo en la misma foto. De izquierda a derecha, Shanghái World Financial Center, Jin Mao Tower y Shanghái Tower, el segundo edificio más alto del planeta.",
+     "caption_en": "3 of the world's tallest buildings in the same photo. From left to right, Shanghai World Financial Center, Jin Mao Tower and Shanghai Tower, the second tallest building on the planet.",
+     "caption_pt": "3 dos prédios mais altos do mundo na mesma foto. Da esquerda para a direita, Shanghai World Financial Center, Jin Mao Tower e Shanghai Tower, o segundo prédio mais alto do planeta.",
+     "imgs": [
+      {
+       "img": "china-04.webp",
+       "orig": "media/posts/201909/18000798673251403.jpg"
+      }
+     ],
+     "posted": "2019-09-07T16:27:00"
+    },
+    {
+     "place": "Shanghai",
+     "visit": "2019-09-08",
+     "visitEstimated": true,
+     "caption_es": "Tienen el tren más rápido del mundo, el MagLev, en el que viajé a 430 km/h, el ascensor más rápido, a 10 m/s, y la plataforma de observación más alta, en el piso 119, a unos 600 m. De aquí saqué esta foto del maravilloso Bund de noche.",
+     "caption_en": "They have the fastest train in the world, the MagLev, which I rode at 430 km/h, the fastest elevator, at 10 m/s, and the highest observation deck, on the 119th floor, at about 600 m. From here I took this photo of the wonderful Bund at night.",
+     "caption_pt": "Eles têm o trem mais rápido do mundo, o MagLev, no qual viajei a 430 km/h, o elevador mais rápido, a 10 m/s, e a plataforma de observação mais alta, no 119º andar, a cerca de 600 m. Daqui tirei esta foto do maravilhoso Bund à noite.",
+     "imgs": [
+      {
+       "img": "china-05.webp",
+       "orig": "media/posts/201909/18018712069228672.jpg"
+      }
+     ],
+     "posted": "2019-09-08T07:38:00"
+    },
+    {
+     "place": "Suzhou",
+     "visit": "2019-09-09",
+     "visitEstimated": true,
+     "caption_es": "Hoy estoy en Suzhou, más conocida como la Venecia del este por sus numerosos canales y barcos de paseo.También es famosa por sus maravillosos jardines, Patrimonio de la Humanidad de la UNESCO.",
+     "caption_en": "Today I'm in Suzhou, better known as the Venice of the East for its numerous canals and pleasure boats. It's also famous for its wonderful gardens, a UNESCO World Heritage Site.",
+     "caption_pt": "Hoje estou em Suzhou, mais conhecida como a Veneza do oriente por seus numerosos canais e barcos de passeio. Também é famosa por seus maravilhosos jardins, Patrimônio da Humanidade pela UNESCO.",
+     "imgs": [
+      {
+       "img": "china-06.webp",
+       "orig": "media/posts/201909/18063588979181372.jpg"
+      }
+     ],
+     "posted": "2019-09-09T04:50:00"
+    },
+    {
+     "place": "Suzhou",
+     "visit": "2019-09-09",
+     "visitEstimated": true,
+     "caption_es": "Aquí se puede ver el claro error en la descripción exagerada de las defensas de la ciudad. Dice que trabajaron como chinos...",
+     "caption_en": "Here you can see the clear mistake in the exaggerated description of the city's defenses. It says they worked like Chinese people...",
+     "caption_pt": "Aqui dá pra ver o claro erro na descrição exagerada das defesas da cidade. Diz que trabalharam como chineses...",
+     "imgs": [
+      {
+       "img": "china-07.webp",
+       "orig": "media/posts/201909/17901546160371897.jpg"
+      }
+     ],
+     "posted": "2019-09-09T04:57:00"
+    },
+    {
+     "place": "Suzhou",
+     "visit": "2019-09-09",
+     "visitEstimated": false,
+     "caption_es": "Ayer comencé el día visitando algunos de los famosos jardines de Suzhou. Tienen nombres evocativos y son de un diseño exquisito.",
+     "caption_en": "Yesterday I started the day by visiting some of the famous gardens of Suzhou. They have evocative names and are exquisitely designed.",
+     "caption_pt": "Ontem comecei o dia visitando alguns dos famosos jardins de Suzhou. Eles têm nomes evocativos e são de um design requintado.",
+     "imgs": [
+      {
+       "img": "china-08.webp",
+       "orig": "media/posts/201909/18069321157187927.jpg"
+      }
+     ],
+     "posted": "2019-09-10T14:41:00"
+    },
+    {
+     "place": "Nanjing",
+     "visit": "2019-09-10",
+     "visitEstimated": true,
+     "caption_es": "Al mediodía llegué a Nanjing (capital del sur), una impresionante ciudad de 8,3 millones de habitantes. Este es el antiguo templo budista de Jiming.",
+     "caption_en": "At noon I arrived in Nanjing (southern capital), an impressive city of 8.3 million inhabitants. This is the ancient Buddhist temple of Jiming.",
+     "caption_pt": "Ao meio-dia cheguei a Nanjing (capital do sul), uma cidade impressionante de 8,3 milhões de habitantes. Este é o antigo templo budista de Jiming.",
+     "imgs": [
+      {
+       "img": "china-09.webp",
+       "orig": "media/posts/201909/17845854919622186.jpg"
+      }
+     ],
+     "posted": "2019-09-10T14:49:00"
+    },
+    {
+     "place": "Nanjing",
+     "visit": "2019-09-10",
+     "visitEstimated": true,
+     "caption_es": "Nanjing es conocida por su espectacular muralla Ming que rodea la ciudad. Es la más extensa muralla defensiva jamás construida alrededor de una ciudad, con 35 km de perímetro.",
+     "caption_en": "Nanjing is known for its spectacular Ming wall that surrounds the city. It is the most extensive defensive wall ever built around a city, with a 35 km perimeter.",
+     "caption_pt": "Nanjing é conhecida por sua espetacular muralha Ming que cerca a cidade. É a mais extensa muralha defensiva já construída ao redor de uma cidade, com 35 km de perímetro.",
+     "imgs": [
+      {
+       "img": "china-10.webp",
+       "orig": "media/posts/201909/17878907599431788.jpg"
+      }
+     ],
+     "posted": "2019-09-10T14:55:00"
+    },
+    {
+     "place": "Nanjing",
+     "visit": "2019-09-11",
+     "visitEstimated": true,
+     "caption_es": "Hoy en Nanjing. A la distancia se ve la Zifeng Tower, con 450 m; es la 14.ª más alta del mundo, aunque lo más lindo es ese mar de flores de loto atrás de mí.",
+     "caption_en": "Today in Nanjing. In the distance you can see the Zifeng Tower, 450 m tall; it's the 14th tallest in the world, although the nicest part is that sea of lotus flowers behind me.",
+     "caption_pt": "Hoje em Nanjing. Ao longe se vê a Zifeng Tower, com 450 m; é a 14ª mais alta do mundo, embora o mais bonito seja aquele mar de flores de lótus atrás de mim.",
+     "imgs": [
+      {
+       "img": "china-11.webp",
+       "orig": "media/posts/201909/17842733740655451.jpg"
+      }
+     ],
+     "posted": "2019-09-11T04:13:00"
+    },
+    {
+     "place": "Nanjing",
+     "visit": "2019-09-11",
+     "visitEstimated": true,
+     "caption_es": "Desayuno buffet chino...",
+     "caption_en": "Chinese buffet breakfast...",
+     "caption_pt": "Café da manhã buffet chinês...",
+     "imgs": [
+      {
+       "img": "china-12.webp",
+       "orig": "media/posts/201909/18002067511250907.jpg"
+      }
+     ],
+     "posted": "2019-09-11T04:39:00"
+    },
+    {
+     "place": "Nanjing",
+     "visit": "2019-09-11",
+     "visitEstimated": true,
+     "caption_es": "Vendo pollo por mayor...",
+     "caption_en": "Selling chicken wholesale...",
+     "caption_pt": "Vendendo frango por atacado...",
+     "imgs": [
+      {
+       "img": "china-13.webp",
+       "orig": "media/posts/201909/18051969178196965.jpg"
+      }
+     ],
+     "posted": "2019-09-11T04:46:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-12",
+     "visitEstimated": true,
+     "caption_es": "Día de fuertes emociones en Beijing. Comencé en la fabulosa Ciudad Prohibida, con 980 edificios que cubren 72 hectáreas; es el mayor complejo palaciego del mundo y el museo más visitado, con más de 16 millones de visitantes al año. Es Patrimonio de la Humanidad desde 1987. En mi opinión, debería estar entre las 7 Maravillas del Mundo.",
+     "caption_en": "Day of strong emotions in Beijing. I started at the fabulous Forbidden City, with 980 buildings covering 72 hectares; it's the largest palace complex in the world and the most visited museum, with more than 16 million visitors a year. It has been a World Heritage Site since 1987. In my opinion, it should be among the 7 Wonders of the World.",
+     "caption_pt": "Dia de fortes emoções em Pequim. Comecei na fabulosa Cidade Proibida, com 980 edifícios que cobrem 72 hectares; é o maior complexo palaciano do mundo e o museu mais visitado, com mais de 16 milhões de visitantes por ano. É Patrimônio da Humanidade desde 1987. Na minha opinião, deveria estar entre as 7 Maravilhas do Mundo.",
+     "imgs": [
+      {
+       "img": "china-14.webp",
+       "orig": "media/posts/201909/17872317094455300.jpg"
+      }
+     ],
+     "posted": "2019-09-12T05:07:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-12",
+     "visitEstimated": true,
+     "caption_es": "Por la tarde, el Parque Tiananmen y el icónico Salón de la Paz, símbolo de Beijing y otro de los 7 Patrimonios de la Humanidad que tiene Beijing.",
+     "caption_en": "In the afternoon, Tiananmen Park and the iconic Hall of Peace, symbol of Beijing and another of the 7 World Heritage Sites that Beijing has.",
+     "caption_pt": "À tarde, o Parque Tiananmen e o icônico Salão da Paz, símbolo de Pequim e mais um dos 7 Patrimônios da Humanidade que Pequim tem.",
+     "imgs": [
+      {
+       "img": "china-15.webp",
+       "orig": "media/posts/201909/17886943540410405.jpg"
+      }
+     ],
+     "posted": "2019-09-12T05:27:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-13",
+     "visitEstimated": true,
+     "caption_es": "Una de las mayores plazas del mundo, Tiananmen es el corazón político de China. Puede acomodar hasta 600.000 personas. En el centro está el Mausoleo de Maó Zedong, donde miles de devotos hacen fila para ver su cuerpo embalsamado.",
+     "caption_en": "One of the largest squares in the world, Tiananmen is the political heart of China. It can accommodate up to 600,000 people. In the center is the Mausoleum of Mao Zedong, where thousands of devotees line up to see his embalmed body.",
+     "caption_pt": "Uma das maiores praças do mundo, Tiananmen é o coração político da China. Pode acomodar até 600.000 pessoas. No centro está o Mausoléu de Mao Tsé-Tung, onde milhares de devotos fazem fila para ver seu corpo embalsamado.",
+     "imgs": [
+      {
+       "img": "china-16.webp",
+       "orig": "media/posts/201909/17878657321436977.jpg"
+      }
+     ],
+     "posted": "2019-09-13T16:36:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-13",
+     "visitEstimated": true,
+     "caption_es": "El Palacio de Verano, obra maestra de jardinería y arquitectura imperial, es Patrimonio de la Humanidad y otra de las maravillas de Beijing.",
+     "caption_en": "The Summer Palace, a masterpiece of gardening and imperial architecture, is a World Heritage Site and another of Beijing's wonders.",
+     "caption_pt": "O Palácio de Verão, obra-prima de jardinagem e arquitetura imperial, é Patrimônio da Humanidade e mais uma das maravilhas de Pequim.",
+     "imgs": [
+      {
+       "img": "china-17.webp",
+       "orig": "media/posts/201909/17850861922580090.jpg"
+      }
+     ],
+     "posted": "2019-09-13T16:51:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-13",
+     "visitEstimated": true,
+     "caption_es": "Los modelos Ling, Ricardo y Song, en sus trajes tradicionales, llaman la atención de los fotógrafos en el Palacio de Verano en Beijing.",
+     "caption_en": "The models Ling, Ricardo and Song, in their traditional costumes, catch the photographers' attention at the Summer Palace in Beijing.",
+     "caption_pt": "Os modelos Ling, Ricardo e Song, em seus trajes tradicionais, chamam a atenção dos fotógrafos no Palácio de Verão em Pequim.",
+     "imgs": [
+      {
+       "img": "china-18.webp",
+       "orig": "media/posts/201909/17846392336618104.jpg"
+      }
+     ],
+     "posted": "2019-09-13T16:56:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-14",
+     "visitEstimated": true,
+     "caption_es": "La Gran Muralla China, 21.000 km en total, la más impresionante estructura jamás construida, Maravilla del Mundo y Patrimonio de la Humanidad. Se puede ver mi felicidad al haber completado hoy mi sueño de haber conocido las 7 Maravillas del Mundo.",
+     "caption_en": "The Great Wall of China, 21,000 km in total, the most impressive structure ever built, Wonder of the World and World Heritage Site. You can see my happiness at having completed my dream today of having visited the 7 Wonders of the World.",
+     "caption_pt": "A Grande Muralha da China, 21.000 km no total, a estrutura mais impressionante já construída, Maravilha do Mundo e Patrimônio da Humanidade. Dá para ver minha felicidade por ter realizado hoje meu sonho de ter conhecido as 7 Maravilhas do Mundo.",
+     "imgs": [
+      {
+       "img": "china-19.webp",
+       "orig": "media/posts/201909/18063737386152220.jpg"
+      }
+     ],
+     "posted": "2019-09-14T06:40:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-14",
+     "visitEstimated": true,
+     "caption_es": "Solo hazlo.",
+     "caption_en": "Just do it.",
+     "caption_pt": "Apenas faça.",
+     "imgs": [
+      {
+       "img": "china-20.webp",
+       "orig": "media/posts/201909/18069663160082813.jpg"
+      }
+     ],
+     "posted": "2019-09-14T06:42:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-14",
+     "visitEstimated": true,
+     "caption_es": "La felicidad puede estar en pequeñas cosas o en grandes hazañas. El dinero solo no hace la felicidad, también están las tarjetas de crédito.",
+     "caption_en": "Happiness can be found in small things or great achievements. Money alone doesn't bring happiness, there are also credit cards.",
+     "caption_pt": "A felicidade pode estar nas pequenas coisas ou nas grandes conquistas. O dinheiro sozinho não traz felicidade, também tem os cartões de crédito.",
+     "imgs": [
+      {
+       "img": "china-21.webp",
+       "orig": "media/posts/201909/17904722080364855.jpg"
+      }
+     ],
+     "posted": "2019-09-14T06:46:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-14",
+     "visitEstimated": true,
+     "caption_es": "El Pabellón de las 10.000 felicidades, Templo Yonghe, Beijing. Contiene una estatua gigante de 18 metros de altura de Buda Maitreya hecha de sándalo blanco tallado de una sola pieza. Impresionante.",
+     "caption_en": "The Hall of 10,000 Happinesses, Yonghe Temple, Beijing. It contains a giant 18-meter-tall statue of Maitreya Buddha carved from a single piece of white sandalwood. Impressive.",
+     "caption_pt": "O Pavilhão das 10.000 felicidades, Templo Yonghe, Pequim. Contém uma estátua gigante de 18 metros de altura do Buda Maitreya, esculpida em uma única peça de sândalo branco. Impressionante.",
+     "imgs": [
+      {
+       "img": "china-22.webp",
+       "orig": "media/posts/201909/17884874839410609.jpg"
+      }
+     ],
+     "posted": "2019-09-14T06:55:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-14",
+     "visitEstimated": true,
+     "caption_es": "El delicioso pato de Pekín, compartido con amigos australianos de buen comer.",
+     "caption_en": "The delicious Peking duck, shared with good-eating Australian friends.",
+     "caption_pt": "O delicioso pato de Pequim, compartilhado com amigos australianos bons de garfo.",
+     "imgs": [
+      {
+       "img": "china-23.webp",
+       "orig": "media/posts/201909/18034778959207139.jpg"
+      }
+     ],
+     "posted": "2019-09-14T07:01:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-15",
+     "visitEstimated": true,
+     "caption_es": "En vivo y en directo, la final de la Copa del Mundo de básquet, desde la Cadillac Arena, Beijing. Vamos, Argentina.",
+     "caption_en": "Live and direct, the Basketball World Cup final, from Cadillac Arena, Beijing. Go Argentina.",
+     "caption_pt": "Ao vivo e direto, a final da Copa do Mundo de basquete, da Cadillac Arena, Pequim. Vamos, Argentina.",
+     "imgs": [
+      {
+       "img": "china-24.webp",
+       "orig": "media/posts/201909/17849741113596556.jpg"
+      }
+     ],
+     "posted": "2019-09-15T04:21:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-15",
+     "visitEstimated": true,
+     "caption_es": "El increíble talento paisajístico y arquitectónico chino de los Jardines Imperiales del Parque Beihai, en Beijing.",
+     "caption_en": "The incredible Chinese landscaping and architectural talent of the Imperial Gardens of Beihai Park, in Beijing.",
+     "caption_pt": "O incrível talento paisagístico e arquitetônico chinês dos Jardins Imperiais do Parque Beihai, em Pequim.",
+     "imgs": [
+      {
+       "img": "china-25.webp",
+       "orig": "media/posts/201909/17855161714549676.jpg"
+      }
+     ],
+     "posted": "2019-09-15T15:09:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-15",
+     "visitEstimated": true,
+     "caption_es": "El Estadio Nacional de Beijing, o nido de pájaro, sede de los Juegos Olímpicos de 2008, está cubierto por una membrana transparente y tiene capacidad para 90.000 espectadores.",
+     "caption_en": "The Beijing National Stadium, or bird's nest, host of the 2008 Olympic Games, is covered by a transparent membrane and has capacity for 90,000 spectators.",
+     "caption_pt": "O Estádio Nacional de Pequim, ou ninho de pássaro, sede dos Jogos Olímpicos de 2008, é coberto por uma membrana transparente e tem capacidade para 90.000 espectadores.",
+     "imgs": [
+      {
+       "img": "china-26.webp",
+       "orig": "media/posts/201909/17855649850553533.jpg"
+      }
+     ],
+     "posted": "2019-09-15T15:20:00"
+    },
+    {
+     "place": "Pingyao",
+     "visit": "2019-09-16",
+     "visitEstimated": true,
+     "caption_es": "La antigua ciudad amurallada de Pingyao, Patrimonio de la Humanidad, deliciosamente pintoresca, como los dulces chinos que estaba saboreando.",
+     "caption_en": "The ancient walled city of Pingyao, World Heritage Site, deliciously picturesque, like the Chinese sweets I was savoring.",
+     "caption_pt": "A antiga cidade murada de Pingyao, Patrimônio da Humanidade, deliciosamente pitoresca, como os doces chineses que eu estava saboreando.",
+     "imgs": [
+      {
+       "img": "china-27.webp",
+       "orig": "media/posts/201909/17879229397438807.jpg"
+      }
+     ],
+     "posted": "2019-09-16T17:20:00"
+    },
+    {
+     "place": "Pingyao",
+     "visit": "2019-09-17",
+     "visitEstimated": true,
+     "caption_es": "Pingyao, linda de día, más linda todavía de noche.",
+     "caption_en": "Pingyao, pretty by day, even prettier at night.",
+     "caption_pt": "Pingyao, linda de dia, mais linda ainda de noite.",
+     "imgs": [
+      {
+       "img": "china-28.webp",
+       "orig": "media/posts/201909/18063740218152191.jpg"
+      }
+     ],
+     "posted": "2019-09-17T00:52:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-17",
+     "visitEstimated": true,
+     "caption_es": "Hoy al mediodía llegué en tren bala (350 km/h) a Xi'an, que supo ser una de las mayores y más cultas ciudades del planeta durante la dinastía Tang. Pedalear los 14 km del perímetro de las famosas murallas Ming es una experiencia surrealista.",
+     "caption_en": "Today at noon I arrived by bullet train (350 km/h) in Xi'an, which was once one of the largest and most cultured cities on the planet during the Tang dynasty. Cycling the 14 km perimeter of the famous Ming walls is a surreal experience.",
+     "caption_pt": "Hoje ao meio-dia cheguei de trem-bala (350 km/h) a Xi'an, que já foi uma das maiores e mais cultas cidades do planeta durante a dinastia Tang. Pedalar os 14 km do perímetro das famosas muralhas Ming é uma experiência surreal.",
+     "imgs": [
+      {
+       "img": "china-29.webp",
+       "orig": "media/posts/201909/17873284060456295.jpg"
+      }
+     ],
+     "posted": "2019-09-17T06:34:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-17",
+     "visitEstimated": true,
+     "caption_es": "La Torre de la Campana, símbolo de la ciudad y una de las muchas atracciones de Xi'an.",
+     "caption_en": "The Bell Tower, symbol of the city and one of the many attractions of Xi'an.",
+     "caption_pt": "A Torre do Sino, símbolo da cidade e uma das muitas atrações de Xi'an.",
+     "imgs": [
+      {
+       "img": "china-30.webp",
+       "orig": "media/posts/201909/18028816513223743.jpg"
+      }
+     ],
+     "posted": "2019-09-17T06:45:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-19",
+     "visitEstimated": true,
+     "caption_es": "Ayer visité lo que es considerado la octava Maravilla del Mundo, el asombroso Mausoleo de Qin Shi Huang, primer emperador de la Dinastía Qin, unificador de China y constructor de la Gran Muralla. Defendido en la otra vida por su famoso Ejército de Terracota.",
+     "caption_en": "Yesterday I visited what is considered the eighth Wonder of the World, the astonishing Mausoleum of Qin Shi Huang, first emperor of the Qin Dynasty, unifier of China and builder of the Great Wall. Defended in the afterlife by his famous Terracotta Army.",
+     "caption_pt": "Ontem visitei o que é considerado a oitava Maravilha do Mundo, o incrível Mausoléu de Qin Shi Huang, primeiro imperador da Dinastia Qin, unificador da China e construtor da Grande Muralha. Defendido na outra vida por seu famoso Exército de Terracota.",
+     "imgs": [
+      {
+       "img": "china-31.webp",
+       "orig": "media/posts/201909/17913207874348222.jpg"
+      }
+     ],
+     "posted": "2019-09-19T08:20:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-19",
+     "visitEstimated": true,
+     "caption_es": "Se estima que hay unas 8000 esculturas de guerreros de tamaño natural, cada una diferente, entre los 3 sitios descubiertos. Se me hace cada vez más difícil elegir 1 o 2 fotos por día para postear. Voy a tener que hacer álbumes cuando vuelva.",
+     "caption_en": "It's estimated that there are about 8000 life-size warrior sculptures, each one different, across the 3 discovered sites. It's getting harder and harder for me to choose 1 or 2 photos a day to post. I'm going to have to make albums when I get back.",
+     "caption_pt": "Estima-se que há cerca de 8000 esculturas de guerreiros em tamanho real, cada uma diferente, entre os 3 sítios descobertos. Está cada vez mais difícil escolher 1 ou 2 fotos por dia para postar. Vou ter que fazer álbuns quando voltar.",
+     "imgs": [
+      {
+       "img": "china-32.webp",
+       "orig": "media/posts/201909/17845282429653831.jpg"
+      }
+     ],
+     "posted": "2019-09-19T08:31:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-19",
+     "visitEstimated": true,
+     "caption_es": "Por la noche, un fantástico show de danzas y música tradicional de la dinastía Tang. Xi'an no tiene desperdicio.",
+     "caption_en": "At night, a fantastic show of traditional Tang dynasty dance and music. Xi'an has no waste.",
+     "caption_pt": "À noite, um show fantástico de danças e música tradicional da dinastia Tang. Xi'an não tem desperdício.",
+     "imgs": [
+      {
+       "img": "china-33.webp",
+       "orig": "media/posts/201909/17851150990593922.jpg"
+      }
+     ],
+     "posted": "2019-09-19T08:36:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-20",
+     "visitEstimated": true,
+     "caption_es": "La Gran Pagoda del Ganso Salvaje, en Xi'an, construida en el 648 durante la maravillosa dinastía Tang, se convirtió en el centro de traducción más importante de textos budistas en China. Es Patrimonio de la Humanidad.",
+     "caption_en": "The Great Wild Goose Pagoda, in Xi'an, built in 648 during the wonderful Tang dynasty, became the most important translation center for Buddhist texts in China. It is a World Heritage Site.",
+     "caption_pt": "A Grande Pagode do Ganso Selvagem, em Xi'an, construída em 648 durante a maravilhosa dinastia Tang, se tornou o centro de tradução mais importante de textos budistas na China. É Patrimônio da Humanidade.",
+     "imgs": [
+      {
+       "img": "china-34.webp",
+       "orig": "media/posts/201909/17842603582677296.jpg"
+      }
+     ],
+     "posted": "2019-09-20T05:48:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-20",
+     "visitEstimated": true,
+     "caption_es": "El Museo de Historia de Shaanxi te cuenta la importancia de la provincia en la historia de China al ser el inicio de la famosa y lucrativa Ruta de la Seda.",
+     "caption_en": "The Shaanxi History Museum tells you about the importance of the province in China's history as the starting point of the famous and lucrative Silk Road.",
+     "caption_pt": "O Museu de História de Shaanxi conta a importância da província na história da China por ser o início da famosa e lucrativa Rota da Seda.",
+     "imgs": [
+      {
+       "img": "china-35.webp",
+       "orig": "media/posts/201909/17872966618456991.jpg"
+      }
+     ],
+     "posted": "2019-09-20T05:53:00"
+    },
+    {
+     "place": "Zhangjiajie",
+     "visit": "2019-09-21",
+     "visitEstimated": true,
+     "caption_es": "Este es el asombroso paisaje en el que se basó Cameron para imaginar las montañas flotantes de Pandora, en Avatar. Parque Wulingyuan, Zhangjiajie. Patrimonio de la Humanidad.",
+     "caption_en": "This is the amazing landscape that Cameron based himself on to imagine the floating mountains of Pandora, in Avatar. Wulingyuan Park, Zhangjiajie. World Heritage Site.",
+     "caption_pt": "Esta é a incrível paisagem na qual Cameron se baseou para imaginar as montanhas flutuantes de Pandora, em Avatar. Parque Wulingyuan, Zhangjiajie. Patrimônio da Humanidade.",
+     "imgs": [
+      {
+       "img": "china-36.webp",
+       "orig": "media/posts/201909/17862086629508265.jpg"
+      }
+     ],
+     "posted": "2019-09-21T06:01:00"
+    },
+    {
+     "place": "Zhangjiajie",
+     "visit": "2019-09-21",
+     "visitEstimated": true,
+     "caption_es": "En esta foto se puede ver que hay que ser muy zen para que no te tiemblen las piernas en esas pasarelas de piso de vidrio a 1400 m de altura de la legendaria Montaña Puerta del Cielo, en Zhangjiajie.",
+     "caption_en": "In this photo you can see that you have to be really zen so your legs don't shake on those glass-floor walkways 1400 m high on the legendary Heaven's Gate Mountain, in Zhangjiajie.",
+     "caption_pt": "Nesta foto dá pra ver que é preciso ser muito zen pra não tremer as pernas nessas passarelas de piso de vidro a 1400 m de altura da lendária Montanha Portal do Céu, em Zhangjiajie.",
+     "imgs": [
+      {
+       "img": "china-37.webp",
+       "orig": "media/posts/201909/17893903945376815.jpg"
+      }
+     ],
+     "posted": "2019-09-21T06:10:00"
+    },
+    {
+     "place": "Zhangjiajie",
+     "visit": "2019-09-21",
+     "visitEstimated": true,
+     "caption_es": "El vértigo no te dejará visitar esta increíble montaña, mejor subir con los ojos cerrados…",
+     "caption_en": "Vertigo won't let you visit this incredible mountain, better go up with your eyes closed…",
+     "caption_pt": "A vertigem não vai te deixar visitar essa montanha incrível, melhor subir de olhos fechados…",
+     "imgs": [
+      {
+       "img": "china-38.webp",
+       "orig": "media/posts/201909/17866421773488502.jpg"
+      }
+     ],
+     "posted": "2019-09-21T06:16:00"
+    },
+    {
+     "place": "Zhangjiajie",
+     "visit": "2019-09-21",
+     "visitEstimated": true,
+     "caption_es": "La Puerta del Cielo en la legendaria Tianmen Mountain. 999 escalones.",
+     "caption_en": "Heaven's Gate on the legendary Tianmen Mountain. 999 steps.",
+     "caption_pt": "O Portal do Céu na lendária Montanha Tianmen. 999 degraus.",
+     "imgs": [
+      {
+       "img": "china-39.webp",
+       "orig": "media/posts/201909/17847748174619571.jpg"
+      }
+     ],
+     "posted": "2019-09-21T06:20:00"
+    },
+    {
+     "place": "Zhangjiajie",
+     "visit": "2019-09-22",
+     "visitEstimated": true,
+     "caption_es": "El puente de vidrio de Zhangjiajie es el puente con piso de vidrio más largo y más alto del mundo.430 m de excelencia en diseño y vértigo.",
+     "caption_en": "The Zhangjiajie glass bridge is the longest and highest glass-floor bridge in the world. 430 m of design excellence and vertigo.",
+     "caption_pt": "A ponte de vidro de Zhangjiajie é a ponte com piso de vidro mais longa e mais alta do mundo. 430 m de excelência em design e vertigem.",
+     "imgs": [
+      {
+       "img": "china-40.webp",
+       "orig": "media/posts/201909/17845857139638527.jpg"
+      }
+     ],
+     "posted": "2019-09-22T06:51:00"
+    },
+    {
+     "place": "Guilin",
+     "visit": "2019-09-22",
+     "visitEstimated": true,
+     "caption_es": "Al mediodía volé a Guilin y fui a la Reed Flute Cave, la caverna más espectacular que he visto. Es antigua; hace 1200 años que viene sorprendiendo a los visitantes.",
+     "caption_en": "At noon I flew to Guilin and went to the Reed Flute Cave, the most spectacular cavern I've ever seen. It's ancient; it's been amazing visitors for 1200 years.",
+     "caption_pt": "Ao meio-dia voei para Guilin e fui à Reed Flute Cave, a caverna mais espetacular que já vi. É antiga; há 1200 anos vem surpreendendo os visitantes.",
+     "imgs": [
+      {
+       "img": "china-41.webp",
+       "orig": "media/posts/201909/17853856606565223.jpg"
+      }
+     ],
+     "posted": "2019-09-22T06:59:00"
+    },
+    {
+     "place": "Guilin",
+     "visit": "2019-09-22",
+     "visitEstimated": true,
+     "caption_es": "Una puesta de sol memorable entre los picos calcáreos de Guilin desde el Pico de la Belleza Solitaria.",
+     "caption_en": "A memorable sunset among the limestone peaks of Guilin from the Solitary Beauty Peak.",
+     "caption_pt": "Um pôr do sol memorável entre os picos calcários de Guilin, visto do Pico da Beleza Solitária.",
+     "imgs": [
+      {
+       "img": "china-42.webp",
+       "orig": "media/posts/201909/17886752554417239.jpg"
+      }
+     ],
+     "posted": "2019-09-22T07:04:00"
+    },
+    {
+     "place": "Guilin",
+     "visit": "2019-09-22",
+     "visitEstimated": true,
+     "caption_es": "La belleza nocturna de las pagodas gemelas del Sol y la Luna en el lago Shan, en Guilin. Conectadas por un túnel subacuático, es la única que he visto con un ascensor.",
+     "caption_en": "The nighttime beauty of the twin Sun and Moon pagodas on Shan Lake, in Guilin. Connected by an underwater tunnel, it's the only one I've seen with an elevator.",
+     "caption_pt": "A beleza noturna dos pagodes gêmeos do Sol e da Lua no lago Shan, em Guilin. Conectados por um túnel subaquático, é o único que já vi com elevador.",
+     "imgs": [
+      {
+       "img": "china-43.webp",
+       "orig": "media/posts/201909/18101417902048537.jpg"
+      }
+     ],
+     "posted": "2019-09-22T07:11:00"
+    },
+    {
+     "place": "Guilin",
+     "visit": "2019-09-23",
+     "visitEstimated": true,
+     "caption_es": "Las fantásticas Terrazas de Arroz de Longsheng, o Longhi (columna de dragón), toman su nombre por el parecido de sus curvas con las escamas de un dragón, doradas en otoño, cuando el arroz está casi listo para ser cosechado.",
+     "caption_en": "The fantastic Longsheng Rice Terraces, or Longji (dragon's backbone), take their name from the resemblance of their curves to a dragon's scales, golden in autumn, when the rice is almost ready to be harvested.",
+     "caption_pt": "Os fantásticos Terraços de Arroz de Longsheng, ou Longji (coluna do dragão), recebem esse nome pela semelhança de suas curvas com as escamas de um dragão, douradas no outono, quando o arroz está quase pronto para ser colhido.",
+     "imgs": [
+      {
+       "img": "china-44.webp",
+       "orig": "media/posts/201909/17910740668358323.jpg"
+      }
+     ],
+     "posted": "2019-09-23T06:46:00"
+    },
+    {
+     "place": "Guilin",
+     "visit": "2019-09-23",
+     "visitEstimated": true,
+     "caption_es": "Este paisaje de ensueño fue creado por las minorías étnicas Yao hace 700 años, y ellos todavía viven del cultivo de arroz en Dazhai. Sus mujeres tienen el cabello más largo del mundo, pasando el metro de longitud.",
+     "caption_en": "This dreamlike landscape was created by the Yao ethnic minorities 700 years ago, and they still live off rice farming in Dazhai. Their women have the longest hair in the world, exceeding a meter in length.",
+     "caption_pt": "Esta paisagem de sonho foi criada pelas minorias étnicas Yao há 700 anos, e elas ainda vivem do cultivo de arroz em Dazhai. Suas mulheres têm o cabelo mais longo do mundo, ultrapassando um metro de comprimento.",
+     "imgs": [
+      {
+       "img": "china-45.webp",
+       "orig": "media/posts/201909/18032384872215296.jpg"
+      }
+     ],
+     "posted": "2019-09-23T06:55:00"
+    },
+    {
+     "place": "Guilin",
+     "visit": "2019-09-23",
+     "visitEstimated": true,
+     "caption_es": "¿Y hoy qué hay de cena? Comida china. Antes de venir, tenía una noción severamente limitada de lo que es la comida china.",
+     "caption_en": "And what's for dinner today? Chinese food. Before coming, I had a severely limited notion of what Chinese food is.",
+     "caption_pt": "E hoje o que tem para o jantar? Comida chinesa. Antes de vir, eu tinha uma noção extremamente limitada do que é a comida chinesa.",
+     "imgs": [
+      {
+       "img": "china-46.webp",
+       "orig": "media/posts/201909/18056474320175910.jpg"
+      }
+     ],
+     "posted": "2019-09-23T07:13:00"
+    },
+    {
+     "place": "Yangshuo",
+     "visit": "2019-09-24",
+     "visitEstimated": true,
+     "caption_es": "Un perfecto día soleado para admirar la belleza del río Yulong, en Yangshuo.",
+     "caption_en": "A perfect sunny day to admire the beauty of the Yulong River, in Yangshuo.",
+     "caption_pt": "Um dia perfeitamente ensolarado para admirar a beleza do rio Yulong, em Yangshuo.",
+     "imgs": [
+      {
+       "img": "china-47.webp",
+       "orig": "media/posts/201909/17917785793341174.jpg"
+      }
+     ],
+     "posted": "2019-09-24T05:38:00"
+    },
+    {
+     "place": "Yangshuo",
+     "visit": "2019-09-24",
+     "visitEstimated": true,
+     "caption_es": "La felicidad de sacarme las ganas de manejar en China, sin carnet ni casco, por las orillas de los idílicos ríos Li y Yulong, en la poética Yangshuo.",
+     "caption_en": "The happiness of satisfying my urge to drive in China, without a license or helmet, along the banks of the idyllic Li and Yulong rivers, in poetic Yangshuo.",
+     "caption_pt": "A felicidade de saciar minha vontade de dirigir na China, sem carteira nem capacete, pelas margens dos idílicos rios Li e Yulong, na poética Yangshuo.",
+     "imgs": [
+      {
+       "img": "china-48.webp",
+       "orig": "media/posts/201909/17917859035339350.jpg"
+      }
+     ],
+     "posted": "2019-09-24T05:45:00"
+    },
+    {
+     "place": "Yangshuo",
+     "visit": "2019-09-24",
+     "visitEstimated": true,
+     "caption_es": "La calle oriental en Yangshuo es conocida como la calle extranjera y tiene una antigüedad de 1400 años, durante los cuales ha sido el mayor centro de actividad y cultura occidental de toda China.",
+     "caption_en": "The eastern street in Yangshuo is known as the foreigner street and is 1400 years old, during which it has been the biggest center of Western activity and culture in all of China.",
+     "caption_pt": "A rua oriental em Yangshuo é conhecida como a rua estrangeira e tem uma antiguidade de 1400 anos, durante os quais foi o maior centro de atividade e cultura ocidental de toda a China.",
+     "imgs": [
+      {
+       "img": "china-49.webp",
+       "orig": "media/posts/201909/17896549417382588.jpg"
+      }
+     ],
+     "posted": "2019-09-24T05:53:00"
+    },
+    {
+     "place": "Guangzhou",
+     "visit": "2019-09-25",
+     "visitEstimated": true,
+     "caption_es": "Guangzhou (más conocida como Cantón) es la tercera ciudad de China, con 15 millones, aunque si se consideran las ciudades pegadas a ella, es uno de los mayores conglomerados urbanos del mundo.",
+     "caption_en": "Guangzhou (better known as Canton) is the third city of China, with 15 million people, although if you consider the cities attached to it, it's one of the biggest urban conglomerates in the world.",
+     "caption_pt": "Guangzhou (mais conhecida como Cantão) é a terceira cidade da China, com 15 milhões, embora se considerarmos as cidades coladas a ela, seja um dos maiores conglomerados urbanos do mundo.",
+     "imgs": [
+      {
+       "img": "china-50.webp",
+       "orig": "media/posts/201909/17848495024628175.jpg"
+      }
+     ],
+     "posted": "2019-09-25T07:18:00"
+    },
+    {
+     "place": "Guangzhou",
+     "visit": "2019-09-25",
+     "visitEstimated": true,
+     "caption_es": "La Torre de Cantón, segunda más alta del mundo con 604 m, tiene el juego (ride) más alto del planeta, un sky drop de unos pocos segundos desde 485 m de altura. ¿Que si yo fui? Claro que fui.",
+     "caption_en": "The Canton Tower, second tallest in the world at 604 m, has the highest ride on the planet, a sky drop of a few seconds from 485 m high. Did I go on it? Of course I did.",
+     "caption_pt": "A Torre de Cantão, segunda mais alta do mundo com 604 m, tem o brinquedo (ride) mais alto do planeta, um sky drop de poucos segundos a partir de 485 m de altura. Se eu fui? Claro que fui.",
+     "imgs": [
+      {
+       "img": "china-51.webp",
+       "orig": "media/posts/201909/17842651099703568.jpg"
+      }
+     ],
+     "posted": "2019-09-25T07:35:00"
+    },
+    {
+     "place": "Guangzhou",
+     "visit": "2019-09-26",
+     "visitEstimated": true,
+     "caption_es": "La cocina cantonesa está considerada como una de las mejores del mundo, y el restaurante Tao Tao Ju es considerado el mejor de Guangzhou (Cantón). Los tradicionales dim sum (tapas, petiscos, snacks) se saborean con distintos tipos de té.",
+     "caption_en": "Cantonese cuisine is considered one of the best in the world, and the Tao Tao Ju restaurant is considered the best in Guangzhou (Canton). The traditional dim sum (tapas, petiscos, snacks) are savored with different types of tea.",
+     "caption_pt": "A culinária cantonesa é considerada uma das melhores do mundo, e o restaurante Tao Tao Ju é considerado o melhor de Guangzhou (Cantão). Os tradicionais dim sum (tapas, petiscos, snacks) são saboreados com diferentes tipos de chá.",
+     "imgs": [
+      {
+       "img": "china-52.webp",
+       "orig": "media/posts/201909/17876684719453452.jpg"
+      }
+     ],
+     "posted": "2019-09-26T07:26:00"
+    },
+    {
+     "place": "Guangzhou",
+     "visit": "2019-09-26",
+     "visitEstimated": true,
+     "caption_es": "Cuando mi capacidad de asombro parecía agotada, los chinos volvieron al ataque. En el crucero por el río Pearl de anoche pude ver un mensaje de celebración de los 70 años de la Fundación de la República de China escrito en el cielo por drones luminosos, unos 200.",
+     "caption_en": "Just when my capacity for amazement seemed exhausted, the Chinese struck again. On last night's cruise along the Pearl River I got to see a celebratory message for the 70th anniversary of the Founding of the People's Republic of China written in the sky by luminous drones, about 200 of them.",
+     "caption_pt": "Quando minha capacidade de espanto parecia esgotada, os chineses voltaram ao ataque. No cruzeiro pelo rio Pearl de ontem à noite pude ver uma mensagem de celebração dos 70 anos da Fundação da República da China escrita no céu por drones luminosos, uns 200.",
+     "imgs": [
+      {
+       "img": "china-53.webp",
+       "orig": "media/posts/201909/17854570714574640.jpg"
+      }
+     ],
+     "posted": "2019-09-26T07:33:00"
+    },
+    {
+     "place": "Guangzhou",
+     "visit": "2019-09-26",
+     "visitEstimated": true,
+     "caption_es": "El Memorial a Sun Yat-sen, padre de la patria china, primer presidente, capo máximo, número uno, grosisimo muchacho, es reverenciado tanto aquí como en Taiwán.",
+     "caption_en": "The Sun Yat-sen Memorial, father of the Chinese nation, first president, top dog, number one, super awesome guy, is revered both here and in Taiwan.",
+     "caption_pt": "O Memorial a Sun Yat-sen, pai da pátria chinesa, primeiro presidente, chefão máximo, número um, cara super incrível, é reverenciado tanto aqui quanto em Taiwan.",
+     "imgs": [
+      {
+       "img": "china-54.webp",
+       "orig": "media/posts/201909/17881837264431745.jpg"
+      }
+     ],
+     "posted": "2019-09-26T07:51:00"
+    },
+    {
+     "place": "Huangshan",
+     "visit": "2019-09-28",
+     "visitEstimated": true,
+     "caption_es": "Huangshan, la montaña amarilla, no se llama así por sus colores sino por el mítico Emperador Amarillo, que supuestamente vivió aquí en la legendaria prehistoria china y dio origen a los Han. Es Patrimonio de la Humanidad y uno de los sitios turísticos más visitados de China.",
+     "caption_en": "Huangshan, the yellow mountain, isn't named that for its colors but for the mythical Yellow Emperor, who supposedly lived here in legendary Chinese prehistory and gave rise to the Han people. It's a World Heritage Site and one of the most visited tourist sites in China.",
+     "caption_pt": "Huangshan, a montanha amarela, não se chama assim por causa de suas cores, mas sim pelo mítico Imperador Amarelo, que supostamente viveu aqui na lendária pré-história chinesa e deu origem aos Han. É Patrimônio da Humanidade e um dos pontos turísticos mais visitados da China.",
+     "imgs": [
+      {
+       "img": "china-55.webp",
+       "orig": "media/posts/201909/17881042366436962.jpg"
+      }
+     ],
+     "posted": "2019-09-28T01:31:00"
+    },
+    {
+     "place": "Huangshan",
+     "visit": "2019-09-28",
+     "visitEstimated": true,
+     "caption_es": "Algunos días envuelta en mares de nubes, esta montaña es de una belleza legendaria. Es famosa por tener más de 60.000 escalones, muchos de ellos tallados en la roca, en los bordes de vertiginosos precipicios. Subí y bajé los que parecieron millones.",
+     "caption_en": "Some days wrapped in seas of clouds, this mountain has a legendary beauty. It's famous for having more than 60,000 steps, many of them carved into the rock, on the edges of vertiginous cliffs. I climbed up and down what felt like millions.",
+     "caption_pt": "Alguns dias envolta em mares de nuvens, essa montanha tem uma beleza lendária. É famosa por ter mais de 60.000 degraus, muitos deles esculpidos na rocha, nas bordas de precipícios vertiginosos. Subi e desci o que pareceram milhões.",
+     "imgs": [
+      {
+       "img": "china-56.webp",
+       "orig": "media/posts/201909/17863293517510498.jpg"
+      }
+     ],
+     "posted": "2019-09-28T06:46:00"
+    },
+    {
+     "place": "Huangshan",
+     "visit": "2019-09-28",
+     "visitEstimated": true,
+     "caption_es": "La gran aventura del viaje fue cuando me cerró el teleférico y tenía que bajar la montaña a pie, 4 horas a oscuras. Un grupo de estudiantes de ingeniería me ofreció desinteresadamente una de sus carpas, abrigo y hasta compartieron su comida conmigo. Los chinos se ganaron mi corazón con esta y otras actitudes maravillosas.",
+     "caption_en": "The great adventure of the trip was when the cable car closed on me and I had to walk down the mountain, 4 hours in the dark. A group of engineering students selflessly offered me one of their tents, warmth, and even shared their food with me. The Chinese won my heart with this and other wonderful attitudes.",
+     "caption_pt": "A grande aventura da viagem foi quando o teleférico fechou e eu tive que descer a montanha a pé, 4 horas no escuro. Um grupo de estudantes de engenharia me ofereceu desinteressadamente uma de suas barracas, agasalho e até compartilharam a comida comigo. Os chineses conquistaram meu coração com essa e outras atitudes maravilhosas.",
+     "imgs": [
+      {
+       "img": "china-57.webp",
+       "orig": "media/posts/201909/17911715191356806.jpg"
+      }
+     ],
+     "posted": "2019-09-28T06:55:00"
+    },
+    {
+     "place": "Huangshan",
+     "visit": "2019-09-28",
+     "visitEstimated": true,
+     "caption_es": "Receta infalible para ver el mejor amanecer de tu vida: subir miles de escalones, pasar la noche en una carpa prestada, despertar a las 4am para conseguir el mejor lugar de la montaña, recordar a tus seres queridos. Una experiencia mística en Huangshan.",
+     "caption_en": "Infallible recipe for seeing the best sunrise of your life: climb thousands of steps, spend the night in a borrowed tent, wake up at 4am to get the best spot on the mountain, remember your loved ones. A mystical experience in Huangshan.",
+     "caption_pt": "Receita infalível para ver o melhor amanhecer da sua vida: subir milhares de degraus, passar a noite em uma barraca emprestada, acordar às 4h para conseguir o melhor lugar da montanha, lembrar dos seus entes queridos. Uma experiência mística em Huangshan.",
+     "imgs": [
+      {
+       "img": "china-58.webp",
+       "orig": "media/posts/201909/17881168861437099.jpg"
+      }
+     ],
+     "posted": "2019-09-28T16:21:00"
+    },
+    {
+     "place": "Huangshan",
+     "visit": "2019-09-28",
+     "visitEstimated": true,
+     "caption_es": "Uno de los preciosos picos, Lotus, es el más alto de Huangshan (1868 m). Notar los escalones a la derecha de la foto.",
+     "caption_en": "One of the precious peaks, Lotus, is the highest in Huangshan (1868 m). Notice the steps on the right side of the photo.",
+     "caption_pt": "Um dos preciosos picos, Lotus, é o mais alto de Huangshan (1868 m). Repare nos degraus à direita da foto.",
+     "imgs": [
+      {
+       "img": "china-59.webp",
+       "orig": "media/posts/201909/17907136678366772.jpg"
+      }
+     ],
+     "posted": "2019-09-28T16:38:00"
+    },
+    {
+     "place": "Hangzhou",
+     "visit": "2019-09-29",
+     "visitEstimated": true,
+     "caption_es": "Hangzhou, la impresionante cuarta ciudad de China con una población metropolitana de 21 millones, es la última de mi viaje. Sede de la mega empresa Alibaba, ha sido nombrada por Forbes como la mejor ciudad comercial de China.",
+     "caption_en": "Hangzhou, the impressive fourth city of China with a metropolitan population of 21 million, is the last one on my trip. Home to the mega company Alibaba, it has been named by Forbes as the best commercial city in China.",
+     "caption_pt": "Hangzhou, a impressionante quarta cidade da China com uma população metropolitana de 21 milhões, é a última da minha viagem. Sede da megaempresa Alibaba, foi nomeada pela Forbes como a melhor cidade comercial da China.",
+     "imgs": [
+      {
+       "img": "china-60.webp",
+       "orig": "media/posts/201909/17842855297700743.jpg"
+      }
+     ],
+     "posted": "2019-09-29T06:49:00"
+    },
+    {
+     "place": "Hangzhou",
+     "visit": "2019-09-29",
+     "visitEstimated": true,
+     "caption_es": "Bellezas chinas de Hangzhou.",
+     "caption_en": "Chinese beauties of Hangzhou.",
+     "caption_pt": "Belezas chinesas de Hangzhou.",
+     "imgs": [
+      {
+       "img": "china-61.webp",
+       "orig": "media/posts/201909/17842863055701528.jpg"
+      }
+     ],
+     "posted": "2019-09-29T07:34:00"
+    },
+    {
+     "place": "Hangzhou",
+     "visit": "2019-09-29",
+     "visitEstimated": true,
+     "caption_es": "Prueba relámpago: ¿quién es la persona más joven en esta foto?",
+     "caption_en": "Lightning quiz: who is the youngest person in this photo?",
+     "caption_pt": "Teste relâmpago: quem é a pessoa mais jovem nesta foto?",
+     "imgs": [
+      {
+       "img": "china-62.webp",
+       "orig": "media/posts/201909/17843439856696716.jpg"
+      }
+     ],
+     "posted": "2019-09-29T07:43:00"
+    },
+    {
+     "place": "Hangzhou",
+     "visit": "2019-09-29",
+     "visitEstimated": true,
+     "caption_es": "¿Me creen si les digo que esto es un barco que navega con turistas por el famoso lago occidental en Hangzhou?",
+     "caption_en": "Would you believe me if I told you this is a boat that sails with tourists across the famous West Lake in Hangzhou?",
+     "caption_pt": "Vocês acreditam se eu disser que isso é um barco que navega com turistas pelo famoso lago ocidental em Hangzhou?",
+     "imgs": [
+      {
+       "img": "china-63.webp",
+       "orig": "media/posts/201909/17877602695449712.jpg"
+      }
+     ],
+     "posted": "2019-09-29T07:57:00"
+    },
+    {
+     "place": "Hangzhou",
+     "visit": "2019-09-30",
+     "visitEstimated": true,
+     "caption_es": "Esta es la foto de un muchacho en una isla que está en un lago que está en una isla que está en un lago. Three pools mirroring the moon, Fairy Island, Hangzhou.",
+     "caption_en": "This is the photo of a boy on an island that’s on a lake that’s on an island that’s on a lake. Three pools mirroring the moon, Fairy Island, Hangzhou.",
+     "caption_pt": "Esta é a foto de um menino em uma ilha que está em um lago que está em uma ilha que está em um lago. Três piscinas refletindo a lua, Ilha das Fadas, Hangzhou.",
+     "imgs": [
+      {
+       "img": "china-64.webp",
+       "orig": "media/posts/201909/17855172286568258.jpg"
+      }
+     ],
+     "posted": "2019-09-30T03:09:00"
+    },
+    {
+     "place": "Hangzhou",
+     "visit": "2019-09-30",
+     "visitEstimated": true,
+     "caption_es": "Última puesta de sol emocionante en China desde la Pagoda Leifeng, Hangzhou.",
+     "caption_en": "Last exciting sunset in China from Leifeng Pagoda, Hangzhou.",
+     "caption_pt": "Último pôr do sol emocionante na China a partir da Pagode Leifeng, Hangzhou.",
+     "imgs": [
+      {
+       "img": "china-65.webp",
+       "orig": "media/posts/201909/17847274681634814.jpg"
+      }
+     ],
+     "posted": "2019-09-30T04:41:00"
+    },
+    {
+     "place": "Hangzhou",
+     "visit": "2019-09-30",
+     "visitEstimated": true,
+     "caption_es": "Una cena china típica consiste en pedir muchísimos platos deliciosos y compartirlos entre los comensales sin boxearse. Restaurante top en Hangzhou.",
+     "caption_en": "A typical Chinese dinner consists of ordering tons of delicious dishes and sharing them among the diners without fighting over them. Top restaurant in Hangzhou.",
+     "caption_pt": "Um jantar chinês típico consiste em pedir muitíssimos pratos deliciosos e compartilhá-los entre os comensais sem brigar. Restaurante top em Hangzhou.",
+     "imgs": [
+      {
+       "img": "china-66.webp",
+       "orig": "media/posts/201909/18104883316005623.jpg"
+      }
+     ],
+     "posted": "2019-09-30T05:30:00"
+    },
+    {
+     "place": "Shanghai",
+     "visit": "2019-10-02",
+     "visitEstimated": true,
+     "caption_es": "El ultramoderno aeropuerto internacional de Pudong en Shanghái es el tercero en el mundo por cargas y noveno por pasajeros. Mi salida coincidió con la mega celebración del 70 aniversario de la creación de la República Popular China. Impresionante.",
+     "caption_en": "The ultramodern Pudong International Airport in Shanghai is the third in the world by cargo and ninth by passengers. My departure coincided with the mega celebration of the 70th anniversary of the creation of the People's Republic of China. Impressive.",
+     "caption_pt": "O ultramoderno aeroporto internacional de Pudong em Xangai é o terceiro do mundo em cargas e nono em passageiros. Minha saída coincidiu com a megacelebração do 70º aniversário da criação da República Popular da China. Impressionante.",
+     "imgs": [
+      {
+       "img": "china-67.webp",
+       "orig": "media/posts/201910/18069116422180964.jpg"
+      }
+     ],
+     "posted": "2019-10-02T02:54:00"
+    },
+    {
+     "place": "Shanghai",
+     "visit": "2019-10-02",
+     "visitEstimated": true,
+     "caption_es": "Mi viaje a la fabulosa y sorprendente China ha llegado a su fin. Espero que les hayan gustado las fotos y los comentarios y que sigan mi consejo de visitar este país llamado a ocupar la primera posición en el ranking mundial.",
+     "caption_en": "My trip to fabulous and surprising China has come to an end. I hope you liked the photos and the comments and that you follow my advice to visit this country destined to take the first position in the world ranking.",
+     "caption_pt": "Minha viagem à fabulosa e surpreendente China chegou ao fim. Espero que vocês tenham gostado das fotos e dos comentários e que sigam meu conselho de visitar este país destinado a ocupar a primeira posição no ranking mundial.",
+     "imgs": [
+      {
+       "img": "china-68.webp",
+       "orig": "media/posts/201910/17934138511308443.jpg"
+      }
+     ],
+     "posted": "2019-10-02T02:59:00"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "Shanghai": {
+   "lat": 31.22435,
+   "lng": 121.47592,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Suzhou": {
+   "lat": 31.30408,
+   "lng": 120.5954,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Nanjing": {
+   "lat": 32.06167,
+   "lng": 118.7778,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Beijing": {
+   "lat": 39.90591,
+   "lng": 116.3913,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Pingyao": {
+   "lat": 37.20379,
+   "lng": 112.1771,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Xi'an": {
+   "lat": 34.26488,
+   "lng": 108.94426,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Zhangjiajie": {
+   "lat": 29.12944,
+   "lng": 110.4783,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Guilin": {
+   "lat": 25.26989,
+   "lng": 110.28987,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Yangshuo": {
+   "lat": 24.78081,
+   "lng": 110.4897,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Guangzhou": {
+   "lat": 23.11667,
+   "lng": 113.25,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Huangshan": {
+   "lat": 29.71139,
+   "lng": 118.3125,
+   "src": "trips.json",
+   "chapter": "china"
+  },
+  "Hangzhou": {
+   "lat": 30.27398,
+   "lng": 120.17297,
+   "src": "trips.json",
+   "chapter": "china"
+  }
+ }
+}

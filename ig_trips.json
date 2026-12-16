@@ -81,5 +81,25 @@
   "dates_en": "Dec 6 – Jan 24, 2016",
   "dates_pt": "6 Dez – 24 Jan, 2016",
   "dates_es": "6 Dic – 24 Ene, 2016"
+ },
+ {
+  "id": "china-2019",
+  "tripId": 7,
+  "folder": "China2019",
+  "file": "ig_trips/china-2019.json",
+  "photos": 68,
+  "videos": 0,
+  "countries": [
+   "cn"
+  ],
+  "name_en": "China 2019",
+  "name_pt": "China 2019",
+  "name_es": "China 2019",
+  "title_en": "China 2019 Trip",
+  "title_pt": "Viagem à China 2019",
+  "title_es": "Viaje a China 2019",
+  "dates_en": "Sep 1 – Oct 3, 2019",
+  "dates_pt": "1 Set – 3 Out, 2019",
+  "dates_es": "1 Sep – 3 Oct, 2019"
  }
 ]
