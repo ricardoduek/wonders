@@ -62,6 +62,22 @@
      "place": "Shanghai",
      "visit": "2019-09-07",
      "visitEstimated": true,
+     "caption_es": "Best view Éver.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-01.webm",
+       "orig": "media/posts/201909/17866652224471932.mp4",
+       "poster": "china-video-01.webp"
+      }
+     ],
+     "posted": "2019-09-07T05:35:00"
+    },
+    {
+     "place": "Shanghai",
+     "visit": "2019-09-07",
+     "visitEstimated": true,
      "caption_es": "3 de los edificios más altos del mundo en la misma foto. De izquierda a derecha, Shanghái World Financial Center, Jin Mao Tower y Shanghái Tower, el segundo edificio más alto del planeta.",
      "caption_en": "3 of the world's tallest buildings in the same photo. From left to right, Shanghai World Financial Center, Jin Mao Tower and Shanghai Tower, the second tallest building on the planet.",
      "caption_pt": "3 dos prédios mais altos do mundo na mesma foto. Da esquerda para a direita, Shanghai World Financial Center, Jin Mao Tower e Shanghai Tower, o segundo prédio mais alto do planeta.",
@@ -87,6 +103,22 @@
       }
      ],
      "posted": "2019-09-08T07:38:00"
+    },
+    {
+     "place": "Shanghai",
+     "visit": "2019-09-08",
+     "visitEstimated": true,
+     "caption_es": "A las 7pm en punto se prenden todas las luces de los edificios del Bund, el famoso paseo costero. Beautiful.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-02.webm",
+       "orig": "media/posts/201909/17880844252426794.mp4",
+       "poster": "china-video-02.webp"
+      }
+     ],
+     "posted": "2019-09-08T08:00:00"
     },
     {
      "place": "Suzhou",
@@ -117,6 +149,22 @@
       }
      ],
      "posted": "2019-09-09T04:57:00"
+    },
+    {
+     "place": "Suzhou",
+     "visit": "2019-09-09",
+     "visitEstimated": true,
+     "caption_es": "Un poco de la Suzhou musical. Notar la antigua percusión del final.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-03.webm",
+       "orig": "your_facebook_activity/posts/media/videos/10157691088884656.mp4",
+       "poster": "china-video-03.webp"
+      }
+     ],
+     "posted": "2019-09-09T10:02:57"
     },
     {
      "place": "Suzhou",
@@ -165,6 +213,22 @@
     },
     {
      "place": "Nanjing",
+     "visit": "2019-09-10",
+     "visitEstimated": true,
+     "caption_es": "Nanjing Ancient City Wall",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-04.webm",
+       "orig": "media/posts/201909/18080025157110363.mp4",
+       "poster": "china-video-04.webp"
+      }
+     ],
+     "posted": "2019-09-10T15:01:00"
+    },
+    {
+     "place": "Nanjing",
      "visit": "2019-09-11",
      "visitEstimated": true,
      "caption_es": "Hoy en Nanjing. A la distancia se ve la Zifeng Tower, con 450 m; es la 14.ª más alta del mundo, aunque lo más lindo es ese mar de flores de loto atrás de mí.",
@@ -177,6 +241,22 @@
       }
      ],
      "posted": "2019-09-11T04:13:00"
+    },
+    {
+     "place": "Nanjing",
+     "visit": "2019-09-11",
+     "visitEstimated": true,
+     "caption_es": "Nanjing Fuzimiao.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-05.webm",
+       "orig": "media/posts/201909/17860718116506081.mp4",
+       "poster": "china-video-05.webp"
+      }
+     ],
+     "posted": "2019-09-11T04:23:00"
     },
     {
      "place": "Nanjing",
@@ -227,6 +307,22 @@
      "place": "Beijing",
      "visit": "2019-09-12",
      "visitEstimated": true,
+     "caption_es": "La espectacular Ciudad Prohibida, Beijing.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-06.webm",
+       "orig": "media/posts/201909/17864744833482592.mp4",
+       "poster": "china-video-06.webp"
+      }
+     ],
+     "posted": "2019-09-12T05:12:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-12",
+     "visitEstimated": true,
      "caption_es": "Por la tarde, el Parque Tiananmen y el icónico Salón de la Paz, símbolo de Beijing y otro de los 7 Patrimonios de la Humanidad que tiene Beijing.",
      "caption_en": "In the afternoon, Tiananmen Park and the iconic Hall of Peace, symbol of Beijing and another of the 7 World Heritage Sites that Beijing has.",
      "caption_pt": "À tarde, o Parque Tiananmen e o icônico Salão da Paz, símbolo de Pequim e mais um dos 7 Patrimônios da Humanidade que Pequim tem.",
@@ -237,6 +333,22 @@
       }
      ],
      "posted": "2019-09-12T05:27:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-12",
+     "visitEstimated": true,
+     "caption_es": "Salón de Oración por la Buena Cosecha, Beijing.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-07.webm",
+       "orig": "media/posts/201909/17853799075555394.mp4",
+       "poster": "china-video-07.webp"
+      }
+     ],
+     "posted": "2019-09-12T05:31:00"
     },
     {
      "place": "Beijing",
@@ -332,6 +444,22 @@
      "place": "Beijing",
      "visit": "2019-09-14",
      "visitEstimated": true,
+     "caption_es": "Bajada de tobogán de la Gran Muralla en Mutianyu.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-08.webm",
+       "orig": "media/posts/201909/18054300325175628.mp4",
+       "poster": "china-video-08.webp"
+      }
+     ],
+     "posted": "2019-09-14T06:49:00"
+    },
+    {
+     "place": "Beijing",
+     "visit": "2019-09-14",
+     "visitEstimated": true,
      "caption_es": "El Pabellón de las 10.000 felicidades, Templo Yonghe, Beijing. Contiene una estatua gigante de 18 metros de altura de Buda Maitreya hecha de sándalo blanco tallado de una sola pieza. Impresionante.",
      "caption_en": "The Hall of 10,000 Happinesses, Yonghe Temple, Beijing. It contains a giant 18-meter-tall statue of Maitreya Buddha carved from a single piece of white sandalwood. Impressive.",
      "caption_pt": "O Pavilhão das 10.000 felicidades, Templo Yonghe, Pequim. Contém uma estátua gigante de 18 metros de altura do Buda Maitreya, esculpida em uma única peça de sândalo branco. Impressionante.",
@@ -404,6 +532,22 @@
      "posted": "2019-09-15T15:20:00"
     },
     {
+     "place": "Beijing",
+     "visit": "2019-09-15",
+     "visitEstimated": true,
+     "caption_es": "Argentina en la Copa del Mundo de Básquet 2019, un excelente segundo puesto, felicitaciones muchachos. Clasificación directa para los Juegos Olímpicos.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-09.webm",
+       "orig": "media/posts/201909/17888503459406481.mp4",
+       "poster": "china-video-09.webp"
+      }
+     ],
+     "posted": "2019-09-15T15:28:00"
+    },
+    {
      "place": "Pingyao",
      "visit": "2019-09-16",
      "visitEstimated": true,
@@ -434,6 +578,22 @@
      "posted": "2019-09-17T00:52:00"
     },
     {
+     "place": "Pingyao",
+     "visit": "2019-09-17",
+     "visitEstimated": true,
+     "caption_es": "Pingyao de noche en 360°.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-10.webm",
+       "orig": "media/posts/201909/18004079047252144.mp4",
+       "poster": "china-video-10.webp"
+      }
+     ],
+     "posted": "2019-09-17T05:04:00"
+    },
+    {
      "place": "Xi'an",
      "visit": "2019-09-17",
      "visitEstimated": true,
@@ -462,6 +622,22 @@
       }
      ],
      "posted": "2019-09-17T06:45:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-17",
+     "visitEstimated": true,
+     "caption_es": "El Barrio Musulmán de Xi'an y sus callejuelas llenss de puestos de comida son algo como nunca vi.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-11.webm",
+       "orig": "media/posts/201909/17856517714547863.mp4",
+       "poster": "china-video-11.webp"
+      }
+     ],
+     "posted": "2019-09-17T06:50:00"
     },
     {
      "place": "Xi'an",
@@ -507,6 +683,38 @@
       }
      ],
      "posted": "2019-09-19T08:36:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-19",
+     "visitEstimated": true,
+     "caption_es": "Show tradicional de la dinastía Tang en Xi'an.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-12.webm",
+       "orig": "media/posts/201909/18003005344250096.mp4",
+       "poster": "china-video-12.webp"
+      }
+     ],
+     "posted": "2019-09-19T08:44:00"
+    },
+    {
+     "place": "Xi'an",
+     "visit": "2019-09-20",
+     "visitEstimated": true,
+     "caption_es": "Ésta es Xi'an. Vídeo top. Velo.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-13.webm",
+       "orig": "media/posts/201909/18070482049140206.mp4",
+       "poster": "china-video-13.webp"
+      }
+     ],
+     "posted": "2019-09-20T05:36:00"
     },
     {
      "place": "Xi'an",
@@ -597,6 +805,21 @@
       }
      ],
      "posted": "2019-09-21T06:20:00"
+    },
+    {
+     "place": "Zhangjiajie",
+     "visit": "2019-09-21",
+     "visitEstimated": true,
+     "caption_es": "El maravilloso Parque Nacional de Wulingyuan, Hallelujah Mountains, Zhangjiajie.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-69.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10157722336404656.jpg"
+      }
+     ],
+     "posted": "2019-09-21T11:25:17"
     },
     {
      "place": "Zhangjiajie",
@@ -692,6 +915,22 @@
      "place": "Guilin",
      "visit": "2019-09-23",
      "visitEstimated": true,
+     "caption_es": "Vista épica de las terrazas de arroz en Dazhai, bajando 800m desde la cima de las montañas hasta el valle,",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-14.webm",
+       "orig": "media/posts/201909/17849493283606236.mp4",
+       "poster": "china-video-14.webp"
+      }
+     ],
+     "posted": "2019-09-23T07:02:00"
+    },
+    {
+     "place": "Guilin",
+     "visit": "2019-09-23",
+     "visitEstimated": true,
      "caption_es": "¿Y hoy qué hay de cena? Comida china. Antes de venir, tenía una noción severamente limitada de lo que es la comida china.",
      "caption_en": "And what's for dinner today? Chinese food. Before coming, I had a severely limited notion of what Chinese food is.",
      "caption_pt": "E hoje o que tem para o jantar? Comida chinesa. Antes de vir, eu tinha uma noção extremamente limitada do que é a comida chinesa.",
@@ -777,6 +1016,38 @@
       }
      ],
      "posted": "2019-09-25T07:35:00"
+    },
+    {
+     "place": "Guangzhou",
+     "visit": "2019-09-25",
+     "visitEstimated": true,
+     "caption_es": "70 segundos de pura adrenalina. Récord Guiness de más alto juego del mundo. Mayor cagaso de mi vida.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-15.webm",
+       "orig": "media/posts/201909/17846427001649132.mp4",
+       "poster": "china-video-15.webp"
+      }
+     ],
+     "posted": "2019-09-25T07:42:00"
+    },
+    {
+     "place": "Guangzhou",
+     "visit": "2019-09-25",
+     "visitEstimated": true,
+     "caption_es": "La espléndida Torre de Cantón de noche.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "china-video-16.webm",
+       "orig": "media/posts/201909/18071543638090659.mp4",
+       "poster": "china-video-16.webp"
+      }
+     ],
+     "posted": "2019-09-25T07:49:00"
     },
     {
      "place": "Guangzhou",
