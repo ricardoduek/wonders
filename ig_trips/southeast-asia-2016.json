@@ -1,0 +1,1593 @@
+{
+ "id": "southeast-asia-2016",
+ "tripId": 13,
+ "folder": "SoutheastAsia2016",
+ "chapters": [
+  {
+   "slug": "thailand",
+   "iso": "th",
+   "name_en": "Thailand",
+   "name_pt": "Tailândia",
+   "name_es": "Tailandia",
+   "country_en": "Thailand",
+   "country_pt": "Tailândia",
+   "country_es": "Tailandia",
+   "posts": [
+    {
+     "place": "Bangkok",
+     "visit": "2016-12-07",
+     "visitEstimated": true,
+     "caption_es": "La diversa oferta culinaria callejera en el famoso Chinatown de Bangkok nos tienta con el clásico escarabajo salado, nutritivos escorpiones, hormigas, saltamontes y otras delicias chinas y tailandesas. Comer en la calle sin miedo forma parte de la iniciación a la cultura del sudoeste asiático.",
+     "caption_en": "The diverse street food offerings in Bangkok's famous Chinatown tempt us with the classic salted beetle, nutritious scorpions, ants, grasshoppers and other Chinese and Thai delicacies. Eating on the street without fear is part of the initiation into Southeast Asian culture.",
+     "caption_pt": "A diversa oferta culinária de rua na famosa Chinatown de Bangkok nos tenta com o clássico besouro salgado, nutritivos escorpiões, formigas, gafanhotos e outras delícias chinesas e tailandesas. Comer na rua sem medo faz parte da iniciação à cultura do sudeste asiático.",
+     "imgs": [
+      {
+       "img": "thailand-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154860692719656.jpg"
+      }
+     ],
+     "posted": "2016-12-07T15:34:56"
+    },
+    {
+     "place": "Bangkok",
+     "visit": "2016-12-08",
+     "visitEstimated": true,
+     "caption_es": "El mayor Buda recostado del mundo está en el templo de Wat Pho, en Bangkok. No sólo mide 47m de longitud (casi media cuadra), sino que también está bañado en oro.",
+     "caption_en": "The largest reclining Buddha in the world is at the Wat Pho temple, in Bangkok. Not only is it 47m long (almost half a block), but it's also covered in gold.",
+     "caption_pt": "O maior Buda reclinado do mundo está no templo de Wat Pho, em Bangkok. Não só mede 47m de comprimento (quase meio quarteirão), como também está banhado em ouro.",
+     "imgs": [
+      {
+       "img": "thailand-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154866380109656.jpg"
+      }
+     ],
+     "posted": "2016-12-08T13:37:41"
+    },
+    {
+     "place": "Bangkok",
+     "visit": "2016-12-08",
+     "visitEstimated": true,
+     "caption_es": "El espectacular complejo del Gran Palacio en Rattanakosin, el centro histórico de Bangkok es inmenso y te deja de boca abierta. Entró cómodamente en mi lista de lugares que hay que conocer antes de morir.",
+     "caption_en": "The spectacular Grand Palace complex in Rattanakosin, Bangkok's historic center, is immense and leaves you speechless. It comfortably made it onto my list of places you must see before you die.",
+     "caption_pt": "O espetacular complexo do Grande Palácio em Rattanakosin, o centro histórico de Bangkok, é imenso e deixa a gente de boca aberta. Entrou facilmente na minha lista de lugares que é preciso conhecer antes de morrer.",
+     "imgs": [
+      {
+       "img": "thailand-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154868920514656.jpg"
+      }
+     ],
+     "posted": "2016-12-08T22:48:11"
+    },
+    {
+     "place": "Bangkok",
+     "visit": "2016-12-08",
+     "visitEstimated": true,
+     "caption_es": "Ultra moderno conjunto comercial de Siam Center, en el corazón de Bangkok downtown, elegido el mejor shopping de Asia, con pasarelas peatonales suspendidas, sky trains y el mejor patio de comidas que he visto. Anoche comí como un príncipe.",
+     "caption_en": "Ultra modern shopping complex of Siam Center, in the heart of downtown Bangkok, chosen as the best shopping mall in Asia, with elevated pedestrian walkways, sky trains and the best food court I've ever seen. Last night I ate like a prince.",
+     "caption_pt": "Ultra moderno complexo comercial do Siam Center, no coração do centro de Bangkok, eleito o melhor shopping da Ásia, com passarelas de pedestres suspensas, sky trains e o melhor praça de alimentação que já vi. Ontem à noite comi como um príncipe.",
+     "imgs": [
+      {
+       "img": "thailand-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154868987714656.jpg"
+      }
+     ],
+     "posted": "2016-12-08T23:03:28"
+    },
+    {
+     "place": "Bangkok",
+     "visit": "2016-12-09",
+     "visitEstimated": true,
+     "caption_es": "El parque arqueológico de Ayutthaya, a 80km al norte de Bangkok, fue la capital del poderoso Reino de Siam. Comparada por los franceses con la París de su época por su belleza extraordinaria, fue completamente destruida por el Ejército de Burma en 1767.",
+     "caption_en": "The archaeological park of Ayutthaya, 80km north of Bangkok, was the capital of the powerful Kingdom of Siam. Compared by the French to the Paris of its time for its extraordinary beauty, it was completely destroyed by the Burmese Army in 1767.",
+     "caption_pt": "O parque arqueológico de Ayutthaya, a 80km ao norte de Bangkok, foi a capital do poderoso Reino de Siam. Comparada pelos franceses à Paris de sua época por sua beleza extraordinária, foi completamente destruída pelo Exército da Birmânia em 1767.",
+     "imgs": [
+      {
+       "img": "thailand-05.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154873126264656.jpg"
+      }
+     ],
+     "posted": "2016-12-09T14:18:34"
+    },
+    {
+     "place": "Bangkok",
+     "visit": "2016-12-10",
+     "visitEstimated": true,
+     "caption_es": "Amphawa Floating Market es el segundo mayor de los alrededores de Bangkok, pero es el más auténtico. Innumerables barcazas se aglomeran al costado de los canales para vender sus productos, en su mayoría deliciosos mariscos y peces cocinados en el momento. En los muelles se apiñan centenas de puestos ofreciendo diversas comidas y artículos en general.",
+     "caption_en": "Amphawa Floating Market is the second largest around Bangkok, but it's the most authentic. Countless barges crowd along the sides of the canals to sell their products, mostly delicious seafood and fish cooked on the spot. On the docks, hundreds of stalls cram together offering various foods and general items.",
+     "caption_pt": "Amphawa Floating Market é o segundo maior dos arredores de Bangkok, mas é o mais autêntico. Inúmeras barcaças se aglomeram às margens dos canais para vender seus produtos, em sua maioria deliciosos frutos do mar e peixes cozinhados na hora. Nos cais se amontoam centenas de barracas oferecendo diversas comidas e artigos em geral.",
+     "imgs": [
+      {
+       "img": "thailand-06.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154876985819656.jpg"
+      }
+     ],
+     "posted": "2016-12-10T15:24:15"
+    },
+    {
+     "place": "Chiang Mai",
+     "visit": "2016-12-10",
+     "visitEstimated": true,
+     "caption_es": "Zoe in Yellow es donde se concentra la mejor movida de sábado por la noche en la pituca Chiang Mai, en el norte de Tailandia.",
+     "caption_en": "Zoe in Yellow is where the best Saturday night scene is concentrated in posh Chiang Mai, in northern Thailand.",
+     "caption_pt": "Zoe in Yellow é onde se concentra a melhor agitação de sábado à noite na chique Chiang Mai, no norte da Tailândia.",
+     "imgs": [
+      {
+       "img": "thailand-07.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154876991689656.jpg"
+      }
+     ],
+     "posted": "2016-12-10T15:26:37"
+    },
+    {
+     "place": "Chiang Mai",
+     "visit": "2016-12-11",
+     "visitEstimated": true,
+     "caption_es": "Danza y música tradicional tailandesa en el Festival de la Música de Chiang Mai. Además hoy pude conocer el Walking Sunday Market, el mayor de Tailandia.",
+     "caption_en": "Traditional Thai dance and music at the Chiang Mai Music Festival. Also today I got to visit the Walking Sunday Market, the biggest one in Thailand.",
+     "caption_pt": "Dança e música tradicional tailandesa no Festival de Música de Chiang Mai. Além disso, hoje pude conhecer o Walking Sunday Market, o maior da Tailândia.",
+     "imgs": [
+      {
+       "img": "thailand-08.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154881002114656.jpg"
+      }
+     ],
+     "posted": "2016-12-11T12:25:13"
+    },
+    {
+     "place": "Chiang Mai",
+     "visit": "2016-12-11",
+     "visitEstimated": true,
+     "caption_es": "El Wat Phra That Doi Suthep es probablemente el templo más lindo de Tailandia. Queda en los montes por encima de la ciudad, lo que genera unas vistas increíbles. Alquilé una motito para recorrer algunos de los 700 templos que tiene Chiang Mai.",
+     "caption_en": "Wat Phra That Doi Suthep is probably the most beautiful temple in Thailand. It's located in the mountains above the city, which creates incredible views. I rented a little motorbike to visit some of the 700 temples that Chiang Mai has.",
+     "caption_pt": "O Wat Phra That Doi Suthep é provavelmente o templo mais lindo da Tailândia. Fica nas montanhas acima da cidade, o que gera vistas incríveis. Aluguei uma motinho para percorrer alguns dos 700 templos que Chiang Mai tem.",
+     "imgs": [
+      {
+       "img": "thailand-09.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154881029204656.jpg"
+      }
+     ],
+     "posted": "2016-12-11T12:32:49"
+    },
+    {
+     "place": "Phuket",
+     "visit": "2017-01-01",
+     "visitEstimated": true,
+     "caption_es": "La famosa isla de Phuket, al sur de Tailandia, posee una gran cantidad de bellísimas playas. Patong Beach, donde estoy ahora, es la mayor, y es el balneario que todas las otras ciudades con playa quisieran ser: seguro, inmenso, con una enorme cantidad de turistas de todos los países del mundo, con cientos de comercios, con una vida nocturna como nunca había visto, con playas limpias y hermosas, y muy barato. Ya no se ven ni vestigios del tsunami que asoló sus costas en 2004. En la foto, una de las deliciosas playas que pululan alrededor de la isla.",
+     "caption_en": "The famous island of Phuket, in southern Thailand, has a great number of beautiful beaches. Patong Beach, where I am now, is the biggest, and it's the resort town that every other beach city would want to be: safe, immense, with a huge number of tourists from all countries in the world, with hundreds of shops, with a nightlife like I had never seen, with clean and beautiful beaches, and very cheap. You can no longer even see traces of the tsunami that devastated its coasts in 2004. In the photo, one of the delightful beaches that abound around the island.",
+     "caption_pt": "A famosa ilha de Phuket, ao sul da Tailândia, possui uma grande quantidade de praias belíssimas. Patong Beach, onde estou agora, é a maior, e é o balneário que todas as outras cidades com praia gostariam de ser: seguro, imenso, com uma enorme quantidade de turistas de todos os países do mundo, com centenas de comércios, com uma vida noturna como nunca tinha visto, com praias limpas e lindas, e muito barato. Já não se veem nem vestígios do tsunami que assolou suas costas em 2004. Na foto, uma das deliciosas praias que pululam ao redor da ilha.",
+     "imgs": [
+      {
+       "img": "thailand-10.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154970605049656.jpg"
+      }
+     ],
+     "posted": "2017-01-01T15:13:26"
+    },
+    {
+     "place": "Phuket",
+     "visit": "2017-01-01",
+     "visitEstimated": true,
+     "caption_es": "En esa moderna motito recorrí hoy la isla de Phuket. El templo budista de Wat Chalang es el más importante y el más visitado de la isla.",
+     "caption_en": "On that modern little motorbike I rode around the island of Phuket today. The Buddhist temple of Wat Chalong is the most important and most visited on the island.",
+     "caption_pt": "Nessa moderna motinho percorri hoje a ilha de Phuket. O templo budista de Wat Chalong é o mais importante e o mais visitado da ilha.",
+     "imgs": [
+      {
+       "img": "thailand-11.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154970614754656.jpg"
+      }
+     ],
+     "posted": "2017-01-01T15:15:55"
+    },
+    {
+     "place": "Phuket",
+     "visit": "2017-01-01",
+     "visitEstimated": true,
+     "caption_es": "Soi Bangla, el corazón de Patong Beach, 400m de night clubs, pubs y joda en su más intensa definición. Puritanos abstenerse.",
+     "caption_en": "Soi Bangla, the heart of Patong Beach, 400m of night clubs, pubs and partying in its most intense definition. Puritans abstain.",
+     "caption_pt": "Soi Bangla, o coração de Patong Beach, 400m de boates, pubs e farra na sua mais intensa definição. Puritanos abstenham-se.",
+     "imgs": [
+      {
+       "img": "thailand-12.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154970640104656.jpg"
+      }
+     ],
+     "posted": "2017-01-01T15:24:25"
+    },
+    {
+     "place": "Ko Phi Phi",
+     "visit": "2017-01-02",
+     "visitEstimated": true,
+     "caption_es": "Ko Phi Phi Don es la mayor isla del archipiélago de Phi Phi, a 2 horas de ferry de Phuket, en Tailandia. De una belleza indescriptible, fue completamente arrasada en el tsunami de 2004. Olas de más de 6m de altura penetraron desde las 2 bellas bahías y destruyeron el 70% de las construcciones de la isla. Un esfuerzo privado y voluntario la volvió a dejar como nueva. Hoy recibe mil turistas por día y es uno de los destinos más populares de Tailandia.",
+     "caption_en": "Ko Phi Phi Don is the largest island of the Phi Phi archipelago, 2 hours by ferry from Phuket, Thailand. Of indescribable beauty, it was completely devastated in the 2004 tsunami. Waves over 6m high came in from the 2 beautiful bays and destroyed 70% of the island's buildings. A private and voluntary effort made it look like new again. Today it receives a thousand tourists a day and is one of the most popular destinations in Thailand.",
+     "caption_pt": "Ko Phi Phi Don é a maior ilha do arquipélago de Phi Phi, a 2 horas de ferry de Phuket, na Tailândia. De uma beleza indescritível, foi completamente arrasada pelo tsunami de 2004. Ondas de mais de 6m de altura invadiram pelas 2 belas baías e destruíram 70% das construções da ilha. Um esforço privado e voluntário a deixou como nova novamente. Hoje recebe mil turistas por dia e é um dos destinos mais populares da Tailândia.",
+     "imgs": [
+      {
+       "img": "thailand-13.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154973334554656.jpg"
+      }
+     ],
+     "posted": "2017-01-02T14:32:56"
+    },
+    {
+     "place": "Ko Phi Phi",
+     "visit": "2017-01-02",
+     "visitEstimated": true,
+     "caption_es": "El archipiélago de Phi Phi se transformó en un fenómeno turístico internacional después de aparecer en la película \"The beach\", con Leonardo DiCaprio.",
+     "caption_en": "The Phi Phi archipelago became an international tourist phenomenon after appearing in the movie \"The Beach\", starring Leonardo DiCaprio.",
+     "caption_pt": "O arquipélago de Phi Phi se transformou em um fenômeno turístico internacional depois de aparecer no filme \"The Beach\", com Leonardo DiCaprio.",
+     "imgs": [
+      {
+       "img": "thailand-14.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154973380154656.jpg"
+      }
+     ],
+     "posted": "2017-01-02T14:41:23"
+    },
+    {
+     "place": "Ko Phi Phi",
+     "visit": "2017-01-02",
+     "visitEstimated": true,
+     "caption_es": "Ko Phi Phi es una isla completamente peatonal, no se permiten autos ni motos. Hay que recorrerla caminando y es por eso que hoy mis pies duelen más que de costumbre. Pero con una sonrisa, estoy viviendo cada día como si fuera el último.",
+     "caption_en": "Ko Phi Phi is a completely pedestrian island, no cars or motorbikes are allowed. You have to get around on foot, which is why today my feet hurt more than usual. But with a smile, I'm living each day as if it were the last.",
+     "caption_pt": "Ko Phi Phi é uma ilha totalmente pedestre, não são permitidos carros nem motos. É preciso percorrê-la caminhando e é por isso que hoje meus pés doem mais que o normal. Mas com um sorriso, estou vivendo cada dia como se fosse o último.",
+     "imgs": [
+      {
+       "img": "thailand-15.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154973391054656.jpg"
+      }
+     ],
+     "posted": "2017-01-02T14:47:44"
+    },
+    {
+     "place": "Ko Phi Phi",
+     "visit": "2017-01-03",
+     "visitEstimated": true,
+     "caption_es": "Maya Beach, en Ko Phi Phi Leh, es probablemente la playa más famosa del mundo gracias a la película “The beach”, con Leo DiCaprio. Diariamente entre 5 y 10 mil turistas invaden la faja de arena de 250m de longitud. Poder sacar una foto como ésta, en donde no se ve casi nadie, es extremadamente difícil. Uno tiene que levantarse 5:30am, pagar top dolar, hacerle caso a mi muchacho Bob e ignorar la lluvia porque “Maya soon no rain”, aguantar el aguacero durante la travesía y confiar en Dios. Cuando llegamos, la lluvia paró y teníamos la playa para nosotros solos. Nadé y saqué fotos con una sonrisa que todavía me dura.",
+     "caption_en": "Maya Beach, on Ko Phi Phi Leh, is probably the most famous beach in the world thanks to the movie “The Beach”, with Leo DiCaprio. Every day between 5 and 10 thousand tourists invade the 250m long strip of sand. Being able to take a photo like this one, where almost no one is visible, is extremely difficult. You have to get up at 5:30am, pay top dollar, listen to my guy Bob and ignore the rain because “Maya soon no rain”, endure the downpour during the crossing, and trust in God. When we arrived, the rain stopped and we had the beach all to ourselves. I swam and took photos with a smile that still hasn't faded.",
+     "caption_pt": "Maya Beach, em Ko Phi Phi Leh, é provavelmente a praia mais famosa do mundo graças ao filme “The Beach”, com Leo DiCaprio. Diariamente entre 5 e 10 mil turistas invadem a faixa de areia de 250m de comprimento. Conseguir tirar uma foto como essa, em que quase não se vê ninguém, é extremamente difícil. É preciso levantar às 5:30am, pagar caro, dar ouvidos ao meu amigo Bob e ignorar a chuva porque “Maya soon no rain”, aguentar o temporal durante a travessia e confiar em Deus. Quando chegamos, a chuva parou e tínhamos a praia só para nós. Nadei e tirei fotos com um sorriso que ainda dura.",
+     "imgs": [
+      {
+       "img": "thailand-16.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154976004309656.jpg"
+      }
+     ],
+     "posted": "2017-01-03T11:47:15"
+    },
+    {
+     "place": "Ko Phi Phi",
+     "visit": "2017-01-03",
+     "visitEstimated": true,
+     "caption_es": "Long Beach, en Ko Phi Phi Don, es una de esas playas que quedarán grabadas en tu memoria para siempre. No sólo por el color turquesa transparente del mar, o por la arena que parece talco, o por la exuberante vegetación, sino por los cientos de peces de colores que nadan contigo compartiendo la belleza del lugar.",
+     "caption_en": "Long Beach, on Ko Phi Phi Don, is one of those beaches that will stay etched in your memory forever. Not only for the transparent turquoise color of the sea, or the sand that looks like talcum powder, or the lush vegetation, but for the hundreds of colorful fish that swim with you, sharing the beauty of the place.",
+     "caption_pt": "Long Beach, em Ko Phi Phi Don, é uma dessas praias que ficarão gravadas na sua memória para sempre. Não só pela cor turquesa transparente do mar, ou pela areia que parece talco, ou pela vegetação exuberante, mas pelas centenas de peixes coloridos que nadam com você compartilhando a beleza do lugar.",
+     "imgs": [
+      {
+       "img": "thailand-17.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154976027004656.jpg"
+      }
+     ],
+     "posted": "2017-01-03T11:58:21"
+    },
+    {
+     "place": "Ko Phi Phi",
+     "visit": "2017-01-03",
+     "visitEstimated": true,
+     "caption_es": "Monkey Beach es una curiosa playa de asombroso encanto. En ella vive una comunidad de simpáticos monos que interactúan con los turistas y se dejan fotografiar sin chistar. No les des de comer o te seguirán hasta el fin de los tiempos.",
+     "caption_en": "Monkey Beach is a curious beach of amazing charm. A community of friendly monkeys lives there, interacting with tourists and letting themselves be photographed without complaint. Don't feed them or they'll follow you until the end of time.",
+     "caption_pt": "Monkey Beach é uma curiosa praia de encanto surpreendente. Nela vive uma comunidade de simpáticos macacos que interagem com os turistas e se deixam fotografar sem reclamar. Não dê comida a eles ou vão te seguir até o fim dos tempos.",
+     "imgs": [
+      {
+       "img": "thailand-18.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154976050119656.jpg"
+      }
+     ],
+     "posted": "2017-01-03T12:09:09"
+    }
+   ]
+  },
+  {
+   "slug": "hong-kong",
+   "iso": "hk",
+   "name_en": "Hong Kong",
+   "name_pt": "Hong Kong",
+   "name_es": "Hong Kong",
+   "country_en": "Hong Kong",
+   "country_pt": "Hong Kong",
+   "country_es": "Hong Kong",
+   "posts": [
+    {
+     "place": "Hong Kong",
+     "visit": "2016-12-12",
+     "visitEstimated": true,
+     "caption_es": "Nada te prepara para la experiencia de conocer Hong Kong. La futurista megápolis con la mayor cantidad de rascacielos del mundo tiene también una de las densidades de población más altas. Desde que llegué estoy con la boca abierta.",
+     "caption_en": "Nothing prepares you for the experience of visiting Hong Kong. The futuristic megalopolis with the largest number of skyscrapers in the world also has one of the highest population densities. Since I arrived I've had my jaw on the floor.",
+     "caption_pt": "Nada te prepara para a experiência de conhecer Hong Kong. A futurista megalópole com a maior quantidade de arranha-céus do mundo também tem uma das densidades populacionais mais altas. Desde que cheguei estou de boca aberta.",
+     "imgs": [
+      {
+       "img": "hong-kong-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154884825609656.jpg"
+      }
+     ],
+     "posted": "2016-12-12T08:09:42"
+    },
+    {
+     "place": "Hong Kong",
+     "visit": "2016-12-12",
+     "visitEstimated": true,
+     "caption_es": "En vivo desde The Peak, con luna llena. Lugar top 10 de mis favoritos en todo el mundo.",
+     "caption_en": "Live from The Peak, with a full moon. Top 10 spot among my favorites in the whole world.",
+     "caption_pt": "Ao vivo de The Peak, com lua cheia. Lugar top 10 dos meus favoritos no mundo todo.",
+     "imgs": [
+      {
+       "img": "hong-kong-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154884937889656.jpg"
+      }
+     ],
+     "posted": "2016-12-12T08:47:31"
+    },
+    {
+     "place": "Hong Kong",
+     "visit": "2016-12-14",
+     "visitEstimated": true,
+     "caption_es": "Una noche de carreras de caballos en el Happy Valley Jockey Club de Hong Kong.",
+     "caption_en": "A night of horse racing at the Happy Valley Jockey Club in Hong Kong.",
+     "caption_pt": "Uma noite de corridas de cavalos no Happy Valley Jockey Club de Hong Kong.",
+     "imgs": [
+      {
+       "img": "hong-kong-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154895805439656.jpg"
+      }
+     ],
+     "posted": "2016-12-14T14:26:03"
+    },
+    {
+     "place": "Hong Kong",
+     "visit": "2016-12-14",
+     "visitEstimated": true,
+     "caption_es": "No sabías que Hong Kong tiene playas? Son más de 40 aptas para baño. Ésta es la bonita Repulse Bay, la más popular y en la que el metro cuadrado cuesta un riñón.",
+     "caption_en": "Didn't know Hong Kong has beaches? There are more than 40 suitable for swimming. This is the beautiful Repulse Bay, the most popular one, where a square meter costs an arm and a leg.",
+     "caption_pt": "Não sabia que Hong Kong tem praias? São mais de 40 próprias para banho. Esta é a linda Repulse Bay, a mais popular e onde o metro quadrado custa os olhos da cara.",
+     "imgs": [
+      {
+       "img": "hong-kong-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154895831704656.jpg"
+      }
+     ],
+     "posted": "2016-12-14T14:40:19"
+    },
+    {
+     "place": "Hong Kong",
+     "visit": "2016-12-14",
+     "visitEstimated": true,
+     "caption_es": "El sistema público de escaleras rodantes cubiertas de las calles de Hong Kong tiene 800m y es el más largo del mundo. Hice el recorrido completo de 135m de altura y llegué arriba fresco como una lechuga.",
+     "caption_en": "The public system of covered escalators on the streets of Hong Kong is 800m long and is the longest in the world. I did the full 135m-high route and arrived at the top fresh as a daisy.",
+     "caption_pt": "O sistema público de escadas rolantes cobertas das ruas de Hong Kong tem 800m e é o mais longo do mundo. Fiz o percurso completo de 135m de altura e cheguei no topo fresquinho como uma alface.",
+     "imgs": [
+      {
+       "img": "hong-kong-05.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154895859464656.jpg"
+      }
+     ],
+     "posted": "2016-12-14T14:53:24"
+    },
+    {
+     "place": "Hong Kong",
+     "visit": "2016-12-15",
+     "visitEstimated": true,
+     "caption_es": "El archipiélago de Hong Kong tiene unas 200 islas. La ciudad de Aberdeen, de 80.000 habitantes, es famosa por su gran flota pesquera y su villa flotante, donde miles de personas viven en botes.",
+     "caption_en": "The Hong Kong archipelago has about 200 islands. The city of Aberdeen, with 80,000 inhabitants, is famous for its large fishing fleet and its floating village, where thousands of people live on boats.",
+     "caption_pt": "O arquipélago de Hong Kong tem cerca de 200 ilhas. A cidade de Aberdeen, com 80.000 habitantes, é famosa por sua grande frota pesqueira e sua vila flutuante, onde milhares de pessoas vivem em barcos.",
+     "imgs": [
+      {
+       "img": "hong-kong-06.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154899235769656.jpg"
+      }
+     ],
+     "posted": "2016-12-15T12:31:21"
+    }
+   ]
+  },
+  {
+   "slug": "macau",
+   "iso": "mo",
+   "name_en": "Macau",
+   "name_pt": "Macau",
+   "name_es": "Macao",
+   "country_en": "Macau",
+   "country_pt": "Macau",
+   "country_es": "Macao",
+   "posts": [
+    {
+     "place": "Macau",
+     "visit": "2016-12-13",
+     "visitEstimated": true,
+     "caption_es": "Macao, ex colonia portuguesa hasta 1999, es tan extraordinaria como su vecina Hong Kong, a la que se llega en una hora de super ferry. Es el mayor centro timbero del mundo por encima de Las Vegas, la región más densamente poblada del mundo y la más rica por cápita. Los hoteles casino son de otro planeta, como el Grand Lisboa.",
+     "caption_en": "Macau, a former Portuguese colony until 1999, is as extraordinary as its neighbor Hong Kong, which you can reach in an hour by super ferry. It's the biggest gambling hub in the world, surpassing Las Vegas, the most densely populated region in the world and the richest per capita. The casino hotels are out of this world, like the Grand Lisboa.",
+     "caption_pt": "Macau, ex colônia portuguesa até 1999, é tão extraordinária quanto sua vizinha Hong Kong, que se chega em uma hora de super ferry. É o maior centro de jogos do mundo, superando Las Vegas, a região mais densamente povoada do mundo e a mais rica per capita. Os hotéis cassino são de outro planeta, como o Grand Lisboa.",
+     "imgs": [
+      {
+       "img": "macau-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154890554309656.jpg"
+      }
+     ],
+     "posted": "2016-12-13T14:13:44"
+    },
+    {
+     "place": "Macau",
+     "visit": "2016-12-13",
+     "visitEstimated": true,
+     "caption_es": "No todo es timba en Macao. También su centro histórico está en la lista de la UNESCO como Patrimonio de la Humanidad por sus 25 sitios preservados con su única mezcla cultural sino-portuguesa.",
+     "caption_en": "Not everything is gambling in Macau. Its historic center is also on the UNESCO World Heritage list for its 25 preserved sites with their unique Sino-Portuguese cultural blend.",
+     "caption_pt": "Nem tudo é jogo em Macau. Seu centro histórico também está na lista da UNESCO como Patrimônio da Humanidade por seus 25 sítios preservados com sua única mistura cultural sino-portuguesa.",
+     "imgs": [
+      {
+       "img": "macau-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154890582529656.jpg"
+      }
+     ],
+     "posted": "2016-12-13T14:21:03"
+    }
+   ]
+  },
+  {
+   "slug": "vietnam",
+   "iso": "vn",
+   "name_en": "Vietnam",
+   "name_pt": "Vietnã",
+   "name_es": "Vietnam",
+   "country_en": "Vietnam",
+   "country_pt": "Vietnã",
+   "country_es": "Vietnam",
+   "posts": [
+    {
+     "place": "Hanoi",
+     "visit": "2016-12-15",
+     "visitEstimated": true,
+     "caption_es": "Consistentemente votada en el top ten de los mejores destinos turísticos del mundo por Tripadvisor, Hanoi, la pintoresca capital de Vietnam, es muy linda, diferente y extremadamente barata.",
+     "caption_en": "Consistently voted in the top ten of the world's best tourist destinations by Tripadvisor, Hanoi, the picturesque capital of Vietnam, is very pretty, different and extremely cheap.",
+     "caption_pt": "Consistentemente votada no top ten dos melhores destinos turísticos do mundo pelo Tripadvisor, Hanói, a pitoresca capital do Vietnã, é muito linda, diferente e extremamente barata.",
+     "imgs": [
+      {
+       "img": "vietnam-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154899289959656.jpg"
+      }
+     ],
+     "posted": "2016-12-15T12:45:22"
+    },
+    {
+     "place": "Hanoi",
+     "visit": "2016-12-16",
+     "visitEstimated": true,
+     "caption_es": "El Memorial a Ho Chi Minh, el adorado revolucionario responsable por la expulsión del Ejército colonial francés de Indochina y de la creación de la República socialista de Vietnam.",
+     "caption_en": "The Ho Chi Minh Memorial, dedicated to the beloved revolutionary responsible for the expulsion of the French colonial Army from Indochina and the creation of the socialist Republic of Vietnam.",
+     "caption_pt": "O Memorial a Ho Chi Minh, o adorado revolucionário responsável pela expulsão do Exército colonial francês da Indochina e pela criação da República socialista do Vietnã.",
+     "imgs": [
+      {
+       "img": "vietnam-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154904044164656.jpg"
+      }
+     ],
+     "posted": "2016-12-16T13:58:52"
+    },
+    {
+     "place": "Hanoi",
+     "visit": "2016-12-16",
+     "visitEstimated": true,
+     "caption_es": "Hanoi tiene casi 5 millones de scooters y motos circulando por la ciudad de casi 8 millones de habitantes. Es decir que prácticamente todos sus habitantes, sacando ancianos y niños, andan en moto. El caos que produce este maremoto de motos sólo puede ser vivenciado alquilando una moto y afrontando este desafío surrealista como hice hoy. Como beneficio, conseguí ver todo los puntos turísticos en un día. Aquí en el Museo del Ejército, donde se jactan de cómo le pintaron la cara a EE.UU. Atrás pueden verse restos de aviones enemigos derribados por el Viet Cong.",
+     "caption_en": "Hanoi has almost 5 million scooters and motorbikes circulating in the city of almost 8 million inhabitants. That means practically all of its inhabitants, except the elderly and children, ride motorbikes. The chaos produced by this tidal wave of motorbikes can only be experienced by renting a motorbike and facing this surreal challenge like I did today. As a bonus, I managed to see all the tourist spots in one day. Here at the Army Museum, where they brag about how they outsmarted the US. In the background you can see remains of enemy planes shot down by the Viet Cong.",
+     "caption_pt": "Hanói tem quase 5 milhões de scooters e motos circulando pela cidade de quase 8 milhões de habitantes. Ou seja, praticamente todos os seus habitantes, tirando idosos e crianças, andam de moto. O caos produzido por essa maré de motos só pode ser vivenciado alugando uma moto e enfrentando esse desafio surreal como fiz hoje. Como benefício, consegui ver todos os pontos turísticos em um dia. Aqui no Museu do Exército, onde se gabam de como enganaram os EUA. Atrás dá para ver restos de aviões inimigos derrubados pelo Viet Cong.",
+     "imgs": [
+      {
+       "img": "vietnam-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154904069354656.jpg"
+      }
+     ],
+     "posted": "2016-12-16T14:13:05"
+    },
+    {
+     "place": "Hạ Long",
+     "visit": "2016-12-17",
+     "visitEstimated": true,
+     "caption_es": "Ha Long Bay es una bahía de ensueño situada al noroeste de Vietnam e inscrita en la lista de la UNESCO como Patrimonio natural de la Humanidad. Contiene unos 2000 islotes de roca calcárea que se elevan abruptamente sobre el mar, dando al conjunto un aura sobrenatural.",
+     "caption_en": "Ha Long Bay is a dreamlike bay located in northeastern Vietnam and listed as a UNESCO Natural World Heritage Site. It contains about 2000 limestone islets that rise abruptly from the sea, giving the whole an otherworldly aura.",
+     "caption_pt": "Ha Long Bay é uma baía de sonho localizada no nordeste do Vietnã e inscrita na lista da UNESCO como Patrimônio Natural da Humanidade. Contém cerca de 2000 ilhotas de rocha calcária que se elevam abruptamente sobre o mar, dando ao conjunto uma aura sobrenatural.",
+     "imgs": [
+      {
+       "img": "vietnam-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154907430434656.jpg"
+      }
+     ],
+     "posted": "2016-12-17T13:41:29"
+    },
+    {
+     "place": "Hạ Long",
+     "visit": "2016-12-17",
+     "visitEstimated": true,
+     "caption_es": "Algunos de los islotes de Ha Long Bay contienen maravillosas grutas y cavernas como la de la foto. En 2012 la bahía fue elegida como una de las 7 Nuevas Maravillas del mundo natural.",
+     "caption_en": "Some of the islets of Ha Long Bay contain wonderful grottoes and caverns like the one in the photo. In 2012 the bay was chosen as one of the 7 New Wonders of the natural world.",
+     "caption_pt": "Alguns dos ilhéus de Ha Long Bay contêm maravilhosas grutas e cavernas como a da foto. Em 2012 a baía foi eleita como uma das 7 Novas Maravilhas do mundo natural.",
+     "imgs": [
+      {
+       "img": "vietnam-05.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154907459379656.jpg"
+      }
+     ],
+     "posted": "2016-12-17T13:56:15"
+    },
+    {
+     "place": "Hạ Long",
+     "visit": "2016-12-17",
+     "visitEstimated": true,
+     "caption_es": "Así se puede ver Ha Long Bay desde el aire.",
+     "caption_en": "This is how Ha Long Bay can be seen from the air.",
+     "caption_pt": "Assim se pode ver Ha Long Bay do ar.",
+     "imgs": [
+      {
+       "img": "vietnam-06.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154907470634656.jpg"
+      }
+     ],
+     "posted": "2016-12-17T14:01:44"
+    },
+    {
+     "place": "Hạ Long",
+     "visit": "2016-12-17",
+     "visitEstimated": true,
+     "caption_es": "Invitado a una cena típica vietnamita por locales y extranjeros apiadados de un argentino hambriento.",
+     "caption_en": "Invited to a typical Vietnamese dinner by locals and foreigners who took pity on a hungry Argentine.",
+     "caption_pt": "Convidado para um jantar típico vietnamita por locais e estrangeiros que tiveram pena de um argentino faminto.",
+     "imgs": [
+      {
+       "img": "vietnam-07.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154907476044656.jpg"
+      }
+     ],
+     "posted": "2016-12-17T14:04:33"
+    },
+    {
+     "place": "Da Nang",
+     "visit": "2016-12-18",
+     "visitEstimated": true,
+     "caption_es": "Después de un agradable vuelo (el séptimo) de poco más de una hora desde Hanoi, aterricé en Danang, la tercera ciudad de Vietnam en población. En el centro del país, Danang es conocida por sus hermosas playas que los GI americanos llamaban de China Beach. Lo que en la foto parece un acuario es en realidad un famoso restaurante y en esas decenas de piletas viven centenas de deliciosas iguarías marinas esperando ser elegidas, pesadas y masticadas por los hambrientos clientes.",
+     "caption_en": "After a pleasant flight (the seventh) of a little over an hour from Hanoi, I landed in Danang, Vietnam's third most populous city. In the center of the country, Danang is known for its beautiful beaches that American GIs called China Beach. What looks like an aquarium in the photo is actually a famous restaurant, and in those dozens of tanks live hundreds of delicious seafood delicacies waiting to be chosen, weighed and chewed by hungry customers.",
+     "caption_pt": "Depois de um agradável voo (o sétimo) de pouco mais de uma hora desde Hanói, aterrissei em Danang, a terceira cidade do Vietnã em população. No centro do país, Danang é conhecida por suas belas praias que os GIs americanos chamavam de China Beach. O que na foto parece um aquário é na verdade um famoso restaurante e nessas dezenas de tanques vivem centenas de deliciosas iguarias marinhas esperando ser escolhidas, pesadas e mastigadas pelos famintos clientes.",
+     "imgs": [
+      {
+       "img": "vietnam-08.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154914245219656.jpg"
+      }
+     ],
+     "posted": "2016-12-18T14:12:59"
+    },
+    {
+     "place": "Da Nang",
+     "visit": "2016-12-18",
+     "visitEstimated": true,
+     "caption_es": "Los mariscos son el fuerte de Danang. Langostas, camarones, cangrejos, anguilas, mejillones, almejas, peces de todos los colores y tamaños, y algunos bichos extraños que nunca había visto en mi vida. Más frescos, sólo en la Antártida.",
+     "caption_en": "Seafood is Danang's strong suit. Lobsters, shrimp, crabs, eels, mussels, clams, fish of all colors and sizes, and some strange creatures I had never seen in my life. Fresher, only in Antarctica.",
+     "caption_pt": "Os frutos do mar são o forte de Danang. Lagostas, camarões, caranguejos, enguias, mexilhões, amêijoas, peixes de todas as cores e tamanhos, e alguns bichos estranhos que eu nunca tinha visto na minha vida. Mais frescos, só na Antártida.",
+     "imgs": [
+      {
+       "img": "vietnam-09.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154914380514656.jpg"
+      }
+     ],
+     "posted": "2016-12-18T14:23:48"
+    },
+    {
+     "place": "Hoi An",
+     "visit": "2016-12-19",
+     "visitEstimated": true,
+     "caption_es": "La adorablemente bien preservada ciudad de Hoi An, a 30 minutos de scooter de Danang, es un sitio declarado Patrimonio de la Humanidad por la UNESCO. Este antiguo puerto comercial conserva en la actualidad su encanto intacto y es parada obligatoria en el circuito turístico de Vietnam. En la foto el famoso Puente Japonés, del siglo XVI.",
+     "caption_en": "The adorably well-preserved city of Hoi An, a 30-minute scooter ride from Danang, is a site declared a UNESCO World Heritage Site. This old trading port still preserves its charm intact today and is a mandatory stop on Vietnam's tourist circuit. In the photo, the famous Japanese Bridge, from the 16th century.",
+     "caption_pt": "A adoravelmente bem preservada cidade de Hoi An, a 30 minutos de scooter de Danang, é um sítio declarado Patrimônio da Humanidade pela UNESCO. Este antigo porto comercial conserva atualmente seu encanto intacto e é parada obrigatória no circuito turístico do Vietnã. Na foto a famosa Ponte Japonesa, do século XVI.",
+     "imgs": [
+      {
+       "img": "vietnam-10.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154920377124656.jpg"
+      }
+     ],
+     "posted": "2016-12-19T13:55:10"
+    },
+    {
+     "place": "Da Nang",
+     "visit": "2016-12-19",
+     "visitEstimated": true,
+     "caption_es": "El vagón camarote que me llevó de Danang a Hué por la costa vietnamita atraviesa unos de los más memorables panoramas del mundo, el paso Hai Van.",
+     "caption_en": "The sleeper cabin that took me from Danang to Hue along the Vietnamese coast crosses one of the most memorable landscapes in the world, the Hai Van Pass.",
+     "caption_pt": "O vagão-leito que me levou de Danang a Hué pela costa vietnamita atravessa uma das paisagens mais memoráveis do mundo, o passo de Hai Van.",
+     "imgs": [
+      {
+       "img": "vietnam-11.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154920396359656.jpg"
+      }
+     ],
+     "posted": "2016-12-19T14:05:54"
+    },
+    {
+     "place": "Huế",
+     "visit": "2016-12-19",
+     "visitEstimated": true,
+     "caption_es": "Pareciera que todas la ciudades tienen uno de éstos. Adivinen qué quiere decir \"tôi\" en vietnamita.",
+     "caption_en": "It seems like every city has one of these. Guess what \"tôi\" means in Vietnamese.",
+     "caption_pt": "Parece que todas as cidades têm um desses. Adivinhem o que significa \"tôi\" em vietnamita.",
+     "imgs": [
+      {
+       "img": "vietnam-12.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154920401479656.jpg"
+      }
+     ],
+     "posted": "2016-12-19T14:08:38"
+    },
+    {
+     "place": "Huế",
+     "visit": "2016-12-20",
+     "visitEstimated": true,
+     "caption_es": "La imponente ciudadela de Hué fue la sede imperial de la dinastía Nguyên, que dominó Vietnam por 150 años en el siglo XIX. Está rodeada por una muralla de 2km de cada lado y protegida por un foso. En su interior contiene la Ciudad Imperial, de la que forma parte la Ciudad Púrpura Prohibida, Patrimonio UNESCO de la Humanidad. Fue casi completamente destruida primero por los franceses y después por los norteamericanos, y los comunistas en el poder no tenían muchas intenciones de restaurarla por su alto significado burgués. Hoy se están haciendo esfuerzos para restaurarla en su totalidad.",
+     "caption_en": "The imposing citadel of Hue was the imperial seat of the Nguyen dynasty, which ruled Vietnam for 150 years in the 19th century. It is surrounded by a 2km wall on each side and protected by a moat. Inside it holds the Imperial City, of which the Purple Forbidden City is part, a UNESCO World Heritage Site. It was almost completely destroyed first by the French and later by the Americans, and the communists in power didn't have much intention of restoring it due to its strong bourgeois significance. Today efforts are being made to fully restore it.",
+     "caption_pt": "A imponente cidadela de Hué foi a sede imperial da dinastia Nguyên, que dominou o Vietnã por 150 anos no século XIX. Está cercada por uma muralha de 2km de cada lado e protegida por um fosso. Em seu interior contém a Cidade Imperial, da qual faz parte a Cidade Púrpura Proibida, Patrimônio da Humanidade pela UNESCO. Foi quase completamente destruída primeiro pelos franceses e depois pelos norte-americanos, e os comunistas no poder não tinham muita intenção de restaurá-la por seu alto significado burguês. Hoje estão sendo feitos esforços para restaurá-la em sua totalidade.",
+     "imgs": [
+      {
+       "img": "vietnam-13.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154922835269656.jpg"
+      }
+     ],
+     "posted": "2016-12-20T10:07:54"
+    },
+    {
+     "place": "Huế",
+     "visit": "2016-12-20",
+     "visitEstimated": true,
+     "caption_es": "El Emperador Ric Ardôh Dûéc, vigésimo de la poderosa dinastía Nguyên, más conocido como “el iluminado”, amado y venerado por sus súbditos, protector de profesores y futbolistas.",
+     "caption_en": "Emperor Ric Ardôh Dûéc, twentieth of the powerful Nguyen dynasty, better known as \"the enlightened one,\" loved and revered by his subjects, protector of teachers and footballers.",
+     "caption_pt": "O Imperador Ric Ardôh Dûéc, vigésimo da poderosa dinastia Nguyên, mais conhecido como \"o iluminado\", amado e venerado por seus súditos, protetor de professores e jogadores de futebol.",
+     "imgs": [
+      {
+       "img": "vietnam-14.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154922846479656.jpg"
+      }
+     ],
+     "posted": "2016-12-20T10:15:22"
+    },
+    {
+     "place": "Nha Trang",
+     "visit": "2016-12-22",
+     "visitEstimated": true,
+     "caption_es": "Uno de los chic beach clubs en la playa de Nha Trang. En éste se puede saborear cocodrilo a la parrilla y escuchar música electrónica.",
+     "caption_en": "One of the chic beach clubs on Nha Trang beach. Here you can enjoy grilled crocodile and listen to electronic music.",
+     "caption_pt": "Um dos chic beach clubs na praia de Nha Trang. Nele é possível saborear crocodilo grelhado e ouvir música eletrônica.",
+     "imgs": [
+      {
+       "img": "vietnam-15.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154929977014656.jpg"
+      }
+     ],
+     "posted": "2016-12-22T14:16:49"
+    },
+    {
+     "place": "Nha Trang",
+     "visit": "2016-12-22",
+     "visitEstimated": true,
+     "caption_es": "Nha Trang es el súper balneario de Vietnam. Ubicado en la costa entre Danang y Saigon, posee una impresionante y moderna infraestructura turística especialmente preparada para recibir la masiva afluencia de veraneantes rusos y chinos. Cuenta con todo tipo de restaurantes, islas, beach clubs, malls y tours, además del fabuloso parque temático Vinpearl Park.",
+     "caption_en": "Nha Trang is Vietnam's super seaside resort. Located on the coast between Danang and Saigon, it has an impressive and modern tourist infrastructure specially prepared to receive the massive influx of Russian and Chinese vacationers. It has all kinds of restaurants, islands, beach clubs, malls and tours, as well as the fabulous Vinpearl Park theme park.",
+     "caption_pt": "Nha Trang é o super balneário do Vietnã. Localizada na costa entre Danang e Saigon, possui uma impressionante e moderna infraestrutura turística especialmente preparada para receber a massiva afluência de veranistas russos e chineses. Conta com todo tipo de restaurantes, ilhas, beach clubs, shoppings e passeios, além do fabuloso parque temático Vinpearl Park.",
+     "imgs": [
+      {
+       "img": "vietnam-16.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154929978904656.jpg"
+      }
+     ],
+     "posted": "2016-12-22T14:17:51"
+    },
+    {
+     "place": "Ho Chi Minh",
+     "visit": "2016-12-23",
+     "visitEstimated": true,
+     "caption_es": "Ho Chi Minh City (Saigon para los amigos) es la mayor ciudad de Vietnam y su motor económico. Con más de 10 millones de habitantes y un tráfico como nunca viste (las motos circulan a alta velocidad hasta por las veredas), recibe más de 3 millones de turistas por año. La vista de la foto es desde el restaurante del modernísimo Bitexco Financial Tower, el tercer edificio más alto de Vietnam.",
+     "caption_en": "Ho Chi Minh City (Saigon to friends) is the largest city in Vietnam and its economic engine. With more than 10 million inhabitants and traffic like you've never seen (motorbikes zoom by at high speed even on the sidewalks), it receives more than 3 million tourists a year. The view in the photo is from the restaurant of the ultra-modern Bitexco Financial Tower, the third tallest building in Vietnam.",
+     "caption_pt": "Ho Chi Minh City (Saigon para os amigos) é a maior cidade do Vietnã e seu motor econômico. Com mais de 10 milhões de habitantes e um trânsito como você nunca viu (as motos circulam em alta velocidade até pelas calçadas), recebe mais de 3 milhões de turistas por ano. A vista da foto é do restaurante do moderníssimo Bitexco Financial Tower, o terceiro edifício mais alto do Vietnã.",
+     "imgs": [
+      {
+       "img": "vietnam-17.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154932439714656.jpg"
+      }
+     ],
+     "posted": "2016-12-23T08:48:36"
+    },
+    {
+     "place": "Ho Chi Minh",
+     "visit": "2016-12-23",
+     "visitEstimated": true,
+     "caption_es": "Show de alta producción en pleno centro de Ho Chi Minh City celebrando el aniversario del Ejército de Vietnam. Platea en primera fila para los turistas extranjeros cansados que llegan primero con derecho a salir en TV.",
+     "caption_en": "High-production show right in the center of Ho Chi Minh City celebrating the anniversary of the Vietnamese Army. Front row seats for the tired foreign tourists who arrive first, with the right to appear on TV.",
+     "caption_pt": "Show de alta produção bem no centro de Ho Chi Minh City celebrando o aniversário do Exército do Vietnã. Plateia na primeira fila para os turistas estrangeiros cansados que chegam primeiro, com direito a aparecer na TV.",
+     "imgs": [
+      {
+       "img": "vietnam-18.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154932451919656.jpg"
+      }
+     ],
+     "posted": "2016-12-23T08:55:35"
+    },
+    {
+     "place": "Ho Chi Minh",
+     "visit": "2016-12-23",
+     "visitEstimated": true,
+     "caption_es": "Vietnamitas concentrados jugando al xiangqi, o ajedrez chino. Hay un río, palacios o fortalezas, cañones y hay que capturar al rey. Me enseñaron un poco y cuando quisieron jugar por plata, decliné graciosamente.",
+     "caption_en": "Vietnamese people focused on playing xiangqi, or Chinese chess. There's a river, palaces or fortresses, cannons, and you have to capture the king. They taught me a bit, and when they wanted to play for money, I gracefully declined.",
+     "caption_pt": "Vietnamitas concentrados jogando xiangqi, ou xadrez chinês. Há um rio, palácios ou fortalezas, canhões, e é preciso capturar o rei. Me ensinaram um pouco e, quando quiseram jogar por dinheiro, declinei graciosamente.",
+     "imgs": [
+      {
+       "img": "vietnam-19.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154932461779656.jpg"
+      }
+     ],
+     "posted": "2016-12-23T09:00:58"
+    },
+    {
+     "place": "Ho Chi Minh",
+     "visit": "2016-12-23",
+     "visitEstimated": true,
+     "caption_es": "La ancha avenida peatonal Nguyen Hue, corazón social de Ho Chi Minh City, concurrida por miles de personas de todos los rincones del mundo al anochecer.",
+     "caption_en": "The wide pedestrian avenue Nguyen Hue, the social heart of Ho Chi Minh City, crowded with thousands of people from every corner of the world at nightfall.",
+     "caption_pt": "A larga avenida de pedestres Nguyen Hue, coração social de Ho Chi Minh City, cheia de milhares de pessoas de todos os cantos do mundo ao anoitecer.",
+     "imgs": [
+      {
+       "img": "vietnam-20.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154932468929656.jpg"
+      }
+     ],
+     "posted": "2016-12-23T09:12:50"
+    },
+    {
+     "place": "Ho Chi Minh",
+     "visit": "2016-12-24",
+     "visitEstimated": true,
+     "caption_es": "El chocante War Remnants Museum de Ho Chi Minh City muestra sin atenuantes el triste genocidio perpetrado directa e indirectamente por EEUU contra la población y el medio ambiente vietnamitas por 25 años. 3 millones de muertos (2 millones de civiles), 2 millones de heridos, millones de hectáreas de bosques destruidos intencionalmente, millones de litros del prohibido agente naranja rociados sobre tropas y civiles aliados y enemigos, cuyos terribles efectos negativos alcanzan hasta la cuarta generación, y un larguísimo etcétera. Lo peor es que todo esto sigue sucediendo en otras partes del mundo.",
+     "caption_en": "The shocking War Remnants Museum in Ho Chi Minh City shows without mitigation the sad genocide perpetrated directly and indirectly by the USA against the Vietnamese population and environment for 25 years. 3 million dead (2 million civilians), 2 million wounded, millions of hectares of forest intentionally destroyed, millions of liters of the banned Agent Orange sprayed on allied and enemy troops and civilians, whose terrible negative effects reach up to the fourth generation, and a very long etcetera. The worst part is that all this continues to happen in other parts of the world.",
+     "caption_pt": "O chocante War Remnants Museum de Ho Chi Minh City mostra sem atenuantes o triste genocídio perpetrado direta e indiretamente pelos EUA contra a população e o meio ambiente vietnamitas por 25 anos. 3 milhões de mortos (2 milhões de civis), 2 milhões de feridos, milhões de hectares de florestas destruídos intencionalmente, milhões de litros do proibido agente laranja pulverizados sobre tropas e civis aliados e inimigos, cujos terríveis efeitos negativos alcançam até a quarta geração, e um longuíssimo etecetera. O pior é que tudo isso continua acontecendo em outras partes do mundo.",
+     "imgs": [
+      {
+       "img": "vietnam-21.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154936715414656.jpg"
+      }
+     ],
+     "posted": "2016-12-24T14:35:22"
+    },
+    {
+     "place": "Ho Chi Minh",
+     "visit": "2016-12-24",
+     "visitEstimated": true,
+     "caption_es": "Ésta es la oferta culinaria de un puestito en la calle (street food en Saigon), imaginate en los restaurantes.",
+     "caption_en": "This is the culinary offer from a little street stall (street food in Saigon), just imagine what the restaurants are like.",
+     "caption_pt": "Esta é a oferta culinária de uma barraquinha na rua (street food em Saigon), imagina nos restaurantes.",
+     "imgs": [
+      {
+       "img": "vietnam-22.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154936789499656.jpg"
+      }
+     ],
+     "posted": "2016-12-24T14:58:33"
+    },
+    {
+     "place": "Ho Chi Minh",
+     "visit": "2016-12-24",
+     "visitEstimated": true,
+     "caption_es": "En la pagoda Giac Lam había una sesión de fotos con modelos y fotógrafos profesionales. El fotógrafo es de la India y el modelo de remera roja es de Mendoza. FELIZ NAVIDAD para todos mis amig@s de Facebook desde Vietnam.",
+     "caption_en": "At the Giac Lam pagoda there was a photo shoot with professional models and photographers. The photographer is from India and the model in the red shirt is from Mendoza. MERRY CHRISTMAS to all my Facebook friends from Vietnam.",
+     "caption_pt": "Na pagode Giac Lam havia uma sessão de fotos com modelos e fotógrafos profissionais. O fotógrafo é da Índia e o modelo de camiseta vermelha é de Mendoza. FELIZ NATAL para tod@s meus amig@s do Facebook desde o Vietnã.",
+     "imgs": [
+      {
+       "img": "vietnam-23.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154936851814656.jpg"
+      }
+     ],
+     "posted": "2016-12-24T15:12:32"
+    }
+   ]
+  },
+  {
+   "slug": "cambodia",
+   "iso": "kh",
+   "name_en": "Cambodia",
+   "name_pt": "Camboja",
+   "name_es": "Camboya",
+   "country_en": "Cambodia",
+   "country_pt": "Camboja",
+   "country_es": "Camboya",
+   "posts": [
+    {
+     "place": "Phnom Penh",
+     "visit": "2016-12-25",
+     "visitEstimated": true,
+     "caption_es": "Después de 11 días en Vietnam, conseguí arañar la superficie de un país muy interesante y complejo de 92 millones de habitantes. Hoy crucé la frontera con Camboya y enfrento mañana otro horrible genocidio, esta vez perpetrado por los comunistas del horrendo Khmer Rouge. La foto es en la frontera con Vietnam del lado camboyano.",
+     "caption_en": "After 11 days in Vietnam, I managed to scratch the surface of a very interesting and complex country of 92 million inhabitants. Today I crossed the border into Cambodia and tomorrow I face another horrible genocide, this time perpetrated by the communists of the horrendous Khmer Rouge. The photo is at the border with Vietnam on the Cambodian side.",
+     "caption_pt": "Depois de 11 dias no Vietnã, consegui arranhar a superfície de um país muito interessante e complexo de 92 milhões de habitantes. Hoje cruzei a fronteira com o Camboja e amanhã enfrento outro horrível genocídio, desta vez perpetrado pelos comunistas do horrendo Khmer Rouge. A foto é na fronteira com o Vietnã, do lado cambojano.",
+     "imgs": [
+      {
+       "img": "cambodia-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154941327044656.jpg"
+      }
+     ],
+     "posted": "2016-12-25T12:57:54"
+    },
+    {
+     "place": "Phnom Penh",
+     "visit": "2016-12-25",
+     "visitEstimated": true,
+     "caption_es": "El curioso Night Market de Phnom Phem, la capital de Camboya, abre sólo los fines de semana cuando no llueve. Además de los típicos puestos de artesanía y ropa, presenta un escenario para shows de dudosa calidad y puestos de comida camboyanos, en palitos, cerdo, pollo, carne, cangrejo, tofú, etc. Uno elige, te lo cocinan y te lo llevás al patio central en donde te sentás en alfombras dejando el calzado en la orilla, como en la India.",
+     "caption_en": "The curious Night Market of Phnom Penh, the capital of Cambodia, opens only on weekends when it's not raining. Besides the typical craft and clothing stalls, it features a stage for shows of dubious quality and Cambodian food stalls, on skewers, pork, chicken, beef, crab, tofu, etc. You choose, they cook it for you, and you take it to the central courtyard where you sit on rugs leaving your shoes at the edge, like in India.",
+     "caption_pt": "O curioso Night Market de Phnom Penh, a capital do Camboja, abre apenas nos fins de semana quando não chove. Além das típicas barracas de artesanato e roupas, apresenta um palco para shows de qualidade duvidosa e barracas de comida cambojana, em espetinhos, porco, frango, carne, caranguejo, tofu, etc. A gente escolhe, cozinham para você e você leva ao pátio central onde se senta em tapetes deixando os calçados na beira, como na Índia.",
+     "imgs": [
+      {
+       "img": "cambodia-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154941401939656.jpg"
+      }
+     ],
+     "posted": "2016-12-25T13:23:59"
+    },
+    {
+     "place": "Phnom Penh",
+     "visit": "2016-12-26",
+     "visitEstimated": true,
+     "caption_es": "El museo de Tuol Sleng muestra la macabra historia de los más de 20 mil camboyanos detenidos y torturados en lo que fue el infame Security Prison 21 durante el reino del terror del comunista Khmer Rouge, que asoló el país durante casi 4 años. Éste fue el mayor de más de 150 que existieron en todo el territorio de Camboya. Salí con el corazón destruido. Espero que todas estas experiencias me hagan una persona mejor en el futuro.",
+     "caption_en": "The Tuol Sleng museum shows the macabre history of the more than 20 thousand Cambodians detained and tortured in what was the infamous Security Prison 21 during the reign of terror of the communist Khmer Rouge, which devastated the country for almost 4 years. This was the largest of more than 150 that existed throughout the territory of Cambodia. I left with my heart destroyed. I hope all these experiences make me a better person in the future.",
+     "caption_pt": "O museu de Tuol Sleng mostra a macabra história dos mais de 20 mil cambojanos detidos e torturados no que foi a infame Prisão de Segurança 21 durante o reinado do terror do comunista Khmer Rouge, que devastou o país por quase 4 anos. Esta foi a maior de mais de 150 que existiram em todo o território do Camboja. Saí com o coração destruído. Espero que todas essas experiências me façam uma pessoa melhor no futuro.",
+     "imgs": [
+      {
+       "img": "cambodia-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154945267344656.jpg"
+      }
+     ],
+     "posted": "2016-12-26T13:08:42"
+    },
+    {
+     "place": "Phnom Penh",
+     "visit": "2016-12-26",
+     "visitEstimated": true,
+     "caption_es": "El Choeung Ek Memorial, el mayor de los tristemente famosos 200 “killing fields” en donde fue masacrada de la forma más barata y cruel posible entre 2 y 2,5 millones de camboyanos. Después de recibir un bombardeo sin piedad por parte de los EEUU como parte de su intervención en Vietnam, Camboya cayó en las garras de Pol Pot, el líder del Khmer Rouge, que hizo parecer como niños de pecho a tiranos totalitarios como Stalin o Hitler. Éste diabólico personaje exterminó a un cuarto de la población de su propio país por traidores o sospechosos. Evacuó todas las ciudades e hizo desplazarse a toda la población a áreas rurales para trabajar forzadamente en el campo. Un episodio vergonzoso para China que lo apoyó, además de Suecia, EEUU y hasta las Naciones Unidas.",
+     "caption_en": "The Choeung Ek Memorial, the largest of the sadly famous 200 \"killing fields\" where between 2 and 2.5 million Cambodians were massacred in the cheapest and cruelest way possible. After receiving merciless bombing from the USA as part of its intervention in Vietnam, Cambodia fell into the clutches of Pol Pot, the leader of the Khmer Rouge, who made totalitarian tyrants like Stalin or Hitler look like infants. This diabolical figure exterminated a quarter of his own country's population for being traitors or suspects. He evacuated all the cities and forced the entire population to move to rural areas to work forcibly in the fields. A shameful episode for China, which supported him, as well as Sweden, the USA, and even the United Nations.",
+     "caption_pt": "O Choeung Ek Memorial, o maior dos tristemente famosos 200 “campos de extermínio” onde foram massacrados da forma mais barata e cruel possível entre 2 e 2,5 milhões de cambojanos. Depois de receber um bombardeio impiedoso por parte dos EUA como parte de sua intervenção no Vietnã, o Camboja caiu nas garras de Pol Pot, o líder do Khmer Rouge, que fez parecer crianças de colo tiranos totalitários como Stalin ou Hitler. Esse personagem diabólico exterminou um quarto da população de seu próprio país por traidores ou suspeitos. Evacuou todas as cidades e fez toda a população se deslocar para áreas rurais para trabalhar forçadamente no campo. Um episódio vergonhoso para a China, que o apoiou, além da Suécia, EUA e até as Nações Unidas.",
+     "imgs": [
+      {
+       "img": "cambodia-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154945335139656.jpg"
+      }
+     ],
+     "posted": "2016-12-26T13:33:18"
+    },
+    {
+     "place": "Phnom Penh",
+     "visit": "2016-12-26",
+     "visitEstimated": true,
+     "caption_es": "Descanso merecido en la piscina del hotel para pies y alma cansados de un largo día lidiando con las mayores miserias sufridas por pueblo alguno en todo el mundo.",
+     "caption_en": "Well-deserved rest in the hotel pool for feet and soul tired from a long day dealing with the greatest miseries suffered by any people in the whole world.",
+     "caption_pt": "Descanso merecido na piscina do hotel para pés e alma cansados de um longo dia lidando com as maiores misérias sofridas por qualquer povo no mundo todo.",
+     "imgs": [
+      {
+       "img": "cambodia-05.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154945353414656.jpg"
+      }
+     ],
+     "posted": "2016-12-26T13:39:24"
+    },
+    {
+     "place": "Siem Reap",
+     "visit": "2016-12-27",
+     "visitEstimated": true,
+     "caption_es": "Hoy salí temprano de Phnom Penh y atravecé toda Camboya para llegar a Siem Reap, su capital turística y cuna de la octava maravilla del mundo: Angkor Wat. En la foto se puede ver el templo de Pre Rup, del 921 AC, desde donde puede verse la mejor puesta de sol del complejo de Angkor.",
+     "caption_en": "Today I left Phnom Penh early and crossed all of Cambodia to reach Siem Reap, its tourist capital and birthplace of the eighth wonder of the world: Angkor Wat. In the photo you can see the Pre Rup temple, from 921 AD, from where you can see the best sunset of the Angkor complex.",
+     "caption_pt": "Hoje saí cedo de Phnom Penh e atravessei todo o Camboja para chegar a Siem Reap, sua capital turística e berço da oitava maravilha do mundo: Angkor Wat. Na foto dá para ver o templo de Pre Rup, de 921 d.C., de onde se pode ver o melhor pôr do sol do complexo de Angkor.",
+     "imgs": [
+      {
+       "img": "cambodia-06.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154949607094656.jpg"
+      }
+     ],
+     "posted": "2016-12-27T14:45:24"
+    },
+    {
+     "place": "Siem Reap",
+     "visit": "2016-12-27",
+     "visitEstimated": true,
+     "caption_es": "Siem Reap recibe más de 2 millones de turistas por año y fue elegida la 4ta mejor ciudad turística en 2012. En la noche se transforma en un hervidero de turistas que ocupan sus cientos de restaurantes, pubs, casas de masajes y comercios de todo tipo. Una ciudad con muy buena onda.",
+     "caption_en": "Siem Reap receives more than 2 million tourists a year and was voted the 4th best tourist city in 2012. At night it turns into a beehive of tourists filling its hundreds of restaurants, pubs, massage parlors and all kinds of shops. A city with really good vibes.",
+     "caption_pt": "Siem Reap recebe mais de 2 milhões de turistas por ano e foi eleita a 4ª melhor cidade turística em 2012. À noite se transforma em um formigueiro de turistas que ocupam seus centenas de restaurantes, pubs, casas de massagem e comércios de todo tipo. Uma cidade com muito boa vibe.",
+     "imgs": [
+      {
+       "img": "cambodia-07.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154949633844656.jpg"
+      }
+     ],
+     "posted": "2016-12-27T14:53:41"
+    },
+    {
+     "place": "Siem Reap",
+     "visit": "2016-12-28",
+     "visitEstimated": true,
+     "caption_es": "Angkor, capital del poderoso Imperio Khmer (siglos IX a XV), fue la mayor y más populosa megaciudad pre-industrial del mundo. En su apogeo tenía una extensión mayor que la de la actual París. La cantidad de piedra utilizada en Angkor es mucho mayor que la sumatoria de todas las pirámides de Egipto combinadas. Las ruinas de sus templos son más de mil, incluyendo la del maravilloso Angkor Wat, el mayor monumento religioso de la historia de la Humanidad y Patrimonio cultural de la UNESCO. En la foto se puede apreciar su belleza extraordinaria al salir el sol. Me tuve que levantar a las 4:30am para sacarla.",
+     "caption_en": "Angkor, capital of the powerful Khmer Empire (9th to 15th centuries), was the largest and most populous pre-industrial megacity in the world. At its peak it had a larger extension than present-day Paris. The amount of stone used in Angkor is much greater than the sum of all the pyramids of Egypt combined. The ruins of its temples number more than a thousand, including the wonderful Angkor Wat, the largest religious monument in the history of Humanity and a UNESCO Cultural Heritage Site. In the photo you can appreciate its extraordinary beauty at sunrise. I had to get up at 4:30am to take it.",
+     "caption_pt": "Angkor, capital do poderoso Império Khmer (séculos IX a XV), foi a maior e mais populosa megacidade pré-industrial do mundo. Em seu auge tinha uma extensão maior do que a atual Paris. A quantidade de pedra utilizada em Angkor é muito maior do que a soma de todas as pirâmides do Egito combinadas. As ruínas de seus templos são mais de mil, incluindo a do maravilhoso Angkor Wat, o maior monumento religioso da história da Humanidade e Patrimônio cultural da UNESCO. Na foto dá para apreciar sua beleza extraordinária ao nascer do sol. Tive que acordar às 4:30h para tirá-la.",
+     "imgs": [
+      {
+       "img": "cambodia-08.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154954875634656.jpg"
+      }
+     ],
+     "posted": "2016-12-28T13:39:00"
+    },
+    {
+     "place": "Siem Reap",
+     "visit": "2016-12-28",
+     "visitEstimated": true,
+     "caption_es": "Al atardecer, los colores dan otra vida a Angkor Wat, al igual que a mi nueva remera. El monumento fue construido con 10 millones de bloques de piedra de hasta 1,5 toneladas. Pero en contraste con las pirámides de Egipto, que extrajo sus piedras de canteras ubicadas a no más de medio kilómetro, las de Angkor tuvieron que ser trasladadas unos 40km. Además casi todas sus superficies están talladas en elaborados bajo-relieves, los de mayor longitud que se hayan realizado en el mundo.",
+     "caption_en": "At sunset, the colors give new life to Angkor Wat, just like to my new t-shirt. The monument was built with 10 million stone blocks weighing up to 1.5 tons. But in contrast to the pyramids of Egypt, which extracted their stones from quarries located no more than half a kilometer away, those of Angkor had to be transported about 40km. Also, almost all its surfaces are carved in elaborate bas-reliefs, the longest ever made in the world.",
+     "caption_pt": "Ao entardecer, as cores dão outra vida a Angkor Wat, assim como à minha camiseta nova. O monumento foi construído com 10 milhões de blocos de pedra de até 1,5 toneladas. Mas em contraste com as pirâmides do Egito, que extraíram suas pedras de pedreiras localizadas a não mais de meio quilômetro, as de Angkor tiveram que ser transportadas por cerca de 40km. Além disso, quase todas as suas superfícies estão esculpidas em elaborados baixo-relevos, os de maior extensão já realizados no mundo.",
+     "imgs": [
+      {
+       "img": "cambodia-09.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154954936769656.jpg"
+      }
+     ],
+     "posted": "2016-12-28T14:01:11"
+    },
+    {
+     "place": "Siem Reap",
+     "visit": "2016-12-28",
+     "visitEstimated": true,
+     "caption_es": "El mítico templo de Ta Prohm en Angkor es uno de los favoritos de los turistas. Su increíble belleza radica en la combinación de naturaleza exuberante y ruinas semi devoradas por las raíces de magníficos árboles muy antiguos. Aquí se filmaron algunas escenas de Lara Croft, Tomb Rider con Angelina Jolie. Dicen que fue entonces que ella se enamoró de Camboya.",
+     "caption_en": "The legendary Ta Prohm temple in Angkor is one of the tourists' favorites. Its incredible beauty lies in the combination of lush nature and ruins half devoured by the roots of magnificent ancient trees. Some scenes of Lara Croft, Tomb Raider with Angelina Jolie were filmed here. They say that's when she fell in love with Cambodia.",
+     "caption_pt": "O mítico templo de Ta Prohm em Angkor é um dos favoritos dos turistas. Sua incrível beleza está na combinação de natureza exuberante e ruínas semi devoradas pelas raízes de magníficas árvores muito antigas. Aqui foram filmadas algumas cenas de Lara Croft, Tomb Raider com Angelina Jolie. Dizem que foi então que ela se apaixonou pelo Camboja.",
+     "imgs": [
+      {
+       "img": "cambodia-10.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154954969874656.jpg"
+      }
+     ],
+     "posted": "2016-12-28T14:13:31"
+    }
+   ]
+  },
+  {
+   "slug": "malaysia",
+   "iso": "my",
+   "name_en": "Malaysia",
+   "name_pt": "Malásia",
+   "name_es": "Malasia",
+   "country_en": "Malaysia",
+   "country_pt": "Malásia",
+   "country_es": "Malasia",
+   "posts": [
+    {
+     "place": "Kuala Lumpur",
+     "visit": "2016-12-29",
+     "visitEstimated": true,
+     "caption_es": "Las maravillosas Torres Petronas de Kuala Lumpur, Malasia. Diseñadas por el arquitecto argentino César Pelli, una torre fue construída por una empresa japonesa y la otra por una empresa coreana. Fueron el edificio más alto del mundo desde 1998 hasta 2004, aunque hoy continúan siendo las torres gemelas más altas y bellas del planeta.",
+     "caption_en": "The wonderful Petronas Towers of Kuala Lumpur, Malaysia. Designed by Argentine architect César Pelli, one tower was built by a Japanese company and the other by a Korean company. They were the tallest building in the world from 1998 to 2004, although today they continue to be the tallest and most beautiful twin towers on the planet.",
+     "caption_pt": "As maravilhosas Torres Petronas de Kuala Lumpur, Malásia. Projetadas pelo arquiteto argentino César Pelli, uma torre foi construída por uma empresa japonesa e a outra por uma empresa coreana. Foram o edifício mais alto do mundo de 1998 até 2004, embora hoje continuem sendo as torres gêmeas mais altas e bonitas do planeta.",
+     "imgs": [
+      {
+       "img": "malaysia-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154960752069656.jpg"
+      }
+     ],
+     "posted": "2016-12-29T15:04:01"
+    },
+    {
+     "place": "Kuala Lumpur",
+     "visit": "2016-12-30",
+     "visitEstimated": true,
+     "caption_es": "El skybridge de las Torres Petronas es el puente más alto del mundo. Se ubica a 170m de altura, mide 58m y pesa 750 toneladas. No está fijo a las torres sino que fue diseñado de manera que deslice entre las torres gemelas para evitar que se desmorone cuando las torres se balancean por causa del viento. Conseguir tickets para subir al skybridge y a la torre de observación en el piso 86 es extremadamente difícil, a menos que se tenga un amigo de Letonia (gracias Raimonds Groza) que se levante muy temprano para conseguirlas. La experiencia es inolvidable y las fotos, irrepetibles, especialmente por haber elegido subir a la hora de la puesta de sol.",
+     "caption_en": "The Petronas Towers skybridge is the tallest bridge in the world. It's located at 170m height, measures 58m and weighs 750 tons. It's not fixed to the towers but was designed to slide between the twin towers to prevent it from crumbling when the towers sway due to the wind. Getting tickets to go up to the skybridge and the observation tower on floor 86 is extremely difficult, unless you have a friend from Latvia (thanks Raimonds Groza) who gets up very early to get them. The experience is unforgettable and the photos, unrepeatable, especially since I chose to go up at sunset time.",
+     "caption_pt": "A skybridge das Torres Petronas é a ponte mais alta do mundo. Está localizada a 170m de altura, mede 58m e pesa 750 toneladas. Não está fixa às torres, mas foi projetada para deslizar entre as torres gêmeas para evitar que desmorone quando as torres balançam por causa do vento. Conseguir ingressos para subir à skybridge e à torre de observação no andar 86 é extremamente difícil, a menos que você tenha um amigo da Letônia (obrigado Raimonds Groza) que se levante bem cedo para consegui-los. A experiência é inesquecível e as fotos, irrepetíveis, especialmente por ter escolhido subir na hora do pôr do sol.",
+     "imgs": [
+      {
+       "img": "malaysia-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154963862934656.jpg"
+      }
+     ],
+     "posted": "2016-12-30T13:42:16"
+    },
+    {
+     "place": "Kuala Lumpur",
+     "visit": "2016-12-30",
+     "visitEstimated": true,
+     "caption_es": "Kuala Lumpur es la capital y la ciudad más importante de Malasia. Su área metropolitana cuenta con 7,2 millones de habitantes, de los cuales un 46% es malayo, un 43% es chino y un 10% es indio (descendientes de la India). Un 46% practica el islamismo, un 36% el budismo, un 9% el hinduismo y un 6% el cristianismo, o sea, una mezcla fascinante y potencialmente explosiva. En la foto se puede apreciar una buena cantidad de modernos rascacielos que pueblan la geografía de la ciudad.",
+     "caption_en": "Kuala Lumpur is the capital and the most important city of Malaysia. Its metropolitan area has 7.2 million inhabitants, of which 46% are Malay, 43% are Chinese and 10% are Indian (descendants from India). 46% practice Islam, 36% Buddhism, 9% Hinduism and 6% Christianity, that is, a fascinating and potentially explosive mix. In the photo you can see a good number of modern skyscrapers that populate the city's geography.",
+     "caption_pt": "Kuala Lumpur é a capital e a cidade mais importante da Malásia. Sua área metropolitana conta com 7,2 milhões de habitantes, dos quais 46% são malaios, 43% são chineses e 10% são indianos (descendentes da Índia). 46% praticam o islamismo, 36% o budismo, 9% o hinduísmo e 6% o cristianismo, ou seja, uma mistura fascinante e potencialmente explosiva. Na foto é possível apreciar uma boa quantidade de modernos arranha-céus que povoam a geografia da cidade.",
+     "imgs": [
+      {
+       "img": "malaysia-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154963896204656.jpg"
+      }
+     ],
+     "posted": "2016-12-30T13:57:44"
+    },
+    {
+     "place": "Kuala Lumpur",
+     "visit": "2016-12-30",
+     "visitEstimated": true,
+     "caption_es": "Rascacielos de Kuala Lumpur vistos desde el skybridge de las Torres Petronas al atardecer.",
+     "caption_en": "Skyscrapers of Kuala Lumpur seen from the Petronas Towers skybridge at sunset.",
+     "caption_pt": "Arranha-céus de Kuala Lumpur vistos a partir da skybridge das Torres Petronas ao entardecer.",
+     "imgs": [
+      {
+       "img": "malaysia-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154963900324656.jpg"
+      }
+     ],
+     "posted": "2016-12-30T14:00:33"
+    },
+    {
+     "place": "Kuala Lumpur",
+     "visit": "2016-12-31",
+     "visitEstimated": true,
+     "caption_es": "Los fuegos artificiales estuvieron fantásticos. Feliz año nuevo para todos mis amig@s desde Malasia.",
+     "caption_en": "The fireworks were fantastic. Happy new year to all my friends from Malaysia.",
+     "caption_pt": "Os fogos de artifício estiveram fantásticos. Feliz ano novo para tod@s meus amig@s desde a Malásia.",
+     "imgs": [
+      {
+       "img": "malaysia-05.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154967522829656.jpg"
+      }
+     ],
+     "posted": "2016-12-31T17:11:16"
+    },
+    {
+     "place": "Kuala Lumpur",
+     "visit": "2016-12-31",
+     "visitEstimated": true,
+     "caption_es": "Little India es el barrio de Kuala Lumpur mayoritariamente indio; colorido, desordenado, pintoresco y que me trasladó en el tiempo al viaje que hicimos con mi hermana Claudia hace 2 años y medio. La comida, muy picante y sazonada.",
+     "caption_en": "Little India is the mostly Indian neighborhood of Kuala Lumpur; colorful, chaotic, picturesque, and it took me back in time to the trip I made with my sister Claudia 2 and a half years ago. The food, very spicy and well seasoned.",
+     "caption_pt": "Little India é o bairro de Kuala Lumpur majoritariamente indiano; colorido, bagunçado, pitoresco e que me transportou no tempo à viagem que fizemos com minha irmã Claudia há 2 anos e meio. A comida, muito picante e temperada.",
+     "imgs": [
+      {
+       "img": "malaysia-06.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154967539729656.jpg"
+      }
+     ],
+     "posted": "2016-12-31T17:18:11"
+    }
+   ]
+  },
+  {
+   "slug": "indonesia",
+   "iso": "id",
+   "name_en": "Indonesia",
+   "name_pt": "Indonésia",
+   "name_es": "Indonesia",
+   "country_en": "Indonesia",
+   "country_pt": "Indonésia",
+   "country_es": "Indonesia",
+   "posts": [
+    {
+     "place": "Jakarta",
+     "visit": "2017-01-04",
+     "visitEstimated": true,
+     "caption_es": "Indonesia es el cuarto país más populoso del mundo, y su poderosa capital Jakarta, el segundo centro urbano del planeta en población (30 millones), después de Tokio. El 85% de sus habitantes son musulmanes suníes. El Monumento nacional (Monas) tiene una altura de 132m, es el orgulloso símbolo de la ciudad y representa la lucha por la independencia del poder colonial holandés.",
+     "caption_en": "Indonesia is the fourth most populous country in the world, and its powerful capital Jakarta, the second most populous urban center on the planet (30 million), after Tokyo. 85% of its inhabitants are Sunni Muslims. The National Monument (Monas) has a height of 132m, is the proud symbol of the city and represents the struggle for independence from Dutch colonial power.",
+     "caption_pt": "A Indonésia é o quarto país mais populoso do mundo, e sua poderosa capital Jakarta, o segundo centro urbano do planeta em população (30 milhões), depois de Tóquio. 85% de seus habitantes são muçulmanos sunitas. O Monumento Nacional (Monas) tem uma altura de 132m, é o orgulhoso símbolo da cidade e representa a luta pela independência do poder colonial holandês.",
+     "imgs": [
+      {
+       "img": "indonesia-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154978849349656.jpg"
+      }
+     ],
+     "posted": "2017-01-04T14:06:08"
+    },
+    {
+     "place": "Jakarta",
+     "visit": "2017-01-04",
+     "visitEstimated": true,
+     "caption_es": "Una fantástica panorámica nocturna del skyline de Jakarta desde el deck de observación de la torre del Monas a 117m de altura. Después de una hora de fila, la vista valió la pena.",
+     "caption_en": "A fantastic nighttime panoramic view of the Jakarta skyline from the observation deck of the Monas tower at 117m high. After an hour in line, the view was worth it.",
+     "caption_pt": "Uma panorâmica noturna fantástica do skyline de Jakarta a partir do deck de observação da torre do Monas, a 117m de altura. Depois de uma hora de fila, a vista valeu a pena.",
+     "imgs": [
+      {
+       "img": "indonesia-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154978867734656.jpg"
+      }
+     ],
+     "posted": "2017-01-04T14:19:02"
+    },
+    {
+     "place": "Jakarta",
+     "visit": "2017-01-05",
+     "visitEstimated": true,
+     "caption_es": "Taman Fatahillah, la antigua plaza central de Batavia, nombre que daban los holandeses a la capital de su colonia, es el corazón social de Jakarta. Tres de los mejores museos de Indonesia la rodean y está siempre poblada por miles de jóvenes que quieren hacerte preguntas para practicar su inglés y por supuesto, sacarse unas fotos contigo. Los pedidos de fotos no son tantos como en la India, pero vienen en segundo lugar.",
+     "caption_en": "Taman Fatahillah, the old central square of Batavia, the name the Dutch gave to the capital of their colony, is the social heart of Jakarta. Three of the best museums in Indonesia surround it and it's always crowded with thousands of young people who want to ask you questions to practice their English and, of course, take some photos with you. The photo requests aren't as many as in India, but they come in second place.",
+     "caption_pt": "Taman Fatahillah, a antiga praça central de Batávia, nome que os holandeses davam à capital de sua colônia, é o coração social de Jakarta. Três dos melhores museus da Indonésia a cercam e está sempre cheia de milhares de jovens que querem te fazer perguntas para praticar o inglês e, claro, tirar fotos com você. Os pedidos de fotos não são tantos quanto na Índia, mas ficam em segundo lugar.",
+     "imgs": [
+      {
+       "img": "indonesia-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154981493749656.jpg"
+      }
+     ],
+     "posted": "2017-01-05T14:28:39"
+    },
+    {
+     "place": "Jakarta",
+     "visit": "2017-01-05",
+     "visitEstimated": true,
+     "caption_es": "El antiguo puerto de Sunda Kelapa alberga hoy la última flota mercantil de finisi schooners en existencia del mundo. Estos veleros ahora motorizados todavía se utilizan para el transporte de mercancías entre las más de trece mil islas que componen el archipiélago de Indonesia.",
+     "caption_en": "The old port of Sunda Kelapa is home today to the last existing merchant fleet of pinisi schooners in the world. These now-motorized sailboats are still used to transport goods between the more than thirteen thousand islands that make up the Indonesian archipelago.",
+     "caption_pt": "O antigo porto de Sunda Kelapa abriga hoje a última frota mercante de escunas pinisi existente no mundo. Esses veleiros agora motorizados ainda são usados para o transporte de mercadorias entre as mais de treze mil ilhas que compõem o arquipélago da Indonésia.",
+     "imgs": [
+      {
+       "img": "indonesia-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154981495599656.jpg"
+      }
+     ],
+     "posted": "2017-01-05T14:28:48"
+    },
+    {
+     "place": "Jakarta",
+     "visit": "2017-01-06",
+     "visitEstimated": true,
+     "caption_es": "Taman Mini Indonesia Indah (TMII) o \"Hermoso Parque de Indonesia en Miniatura\", es un parque temático cultural en donde se representan en diferentes pabellones, la arquitectura, las vestimentas, las danzas, las religiones, la música y el arte de cada una de las 33 provincias que hoy componen al más multicultural, variado y heterogéneo país del mundo: Indonesia.",
+     "caption_en": "Taman Mini Indonesia Indah (TMII) or \"Beautiful Miniature Park of Indonesia\", is a cultural theme park where, in different pavilions, the architecture, clothing, dances, religions, music and art of each of the 33 provinces that today make up the most multicultural, varied and heterogeneous country in the world are represented: Indonesia.",
+     "caption_pt": "Taman Mini Indonesia Indah (TMII) ou \"Belo Parque da Indonésia em Miniatura\", é um parque temático cultural onde são representados em diferentes pavilhões, a arquitetura, as vestimentas, as danças, as religiões, a música e a arte de cada uma das 33 províncias que hoje compõem o país mais multicultural, variado e heterogêneo do mundo: a Indonésia.",
+     "imgs": [
+      {
+       "img": "indonesia-05.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154985003439656.jpg"
+      }
+     ],
+     "posted": "2017-01-06T15:10:45"
+    },
+    {
+     "place": "Jakarta",
+     "visit": "2017-01-06",
+     "visitEstimated": true,
+     "caption_es": "El parque presenta en su centro un gran lago artificial en donde están representadas las formas exactas de todas las islas que componen el archipiélago de Indonesia: Sumatra, Borneo, Java, Sulawesi, Papua, Molucas, etc. En la foto te muestro el pabellón de Sumatra Occidental. La entrada al parque cuesta menos de un dólar.",
+     "caption_en": "The park features at its center a large artificial lake where the exact shapes of all the islands that make up the Indonesian archipelago are represented: Sumatra, Borneo, Java, Sulawesi, Papua, Moluccas, etc. In the photo I show you the West Sumatra pavilion. Admission to the park costs less than a dollar.",
+     "caption_pt": "O parque apresenta em seu centro um grande lago artificial onde estão representadas as formas exatas de todas as ilhas que compõem o arquipélago da Indonésia: Sumatra, Bornéu, Java, Celebes, Papua, Molucas, etc. Na foto te mostro o pavilhão de Sumatra Ocidental. A entrada do parque custa menos de um dólar.",
+     "imgs": [
+      {
+       "img": "indonesia-06.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154985028589656.jpg"
+      }
+     ],
+     "posted": "2017-01-06T15:21:31"
+    },
+    {
+     "place": "Jakarta",
+     "visit": "2017-01-06",
+     "visitEstimated": true,
+     "caption_es": "Además de los pabellones, cuenta con 19 museos, templos de todas las religiones del país, un Imax, teatros, un parque acuático, hoteles, restaurantes, y otras yerbas en un espacio de un kilómetro cuadrado. La idea es brillante, uno puede aprender sobre cada aspecto de la multicultural Indonesia en un solo lugar, pero la realización no lo es tanto. Fue inaugurado en 1975 y le hace falta limpieza y pintura.",
+     "caption_en": "In addition to the pavilions, it has 19 museums, temples of all the country's religions, an Imax, theaters, a water park, hotels, restaurants, and other things, all within a space of one square kilometer. The idea is brilliant, you can learn about every aspect of multicultural Indonesia in one single place, but the execution is not so much. It was inaugurated in 1975 and it's in need of cleaning and paint.",
+     "caption_pt": "Além dos pavilhões, conta com 19 museus, templos de todas as religiões do país, um Imax, teatros, um parque aquático, hotéis, restaurantes, e outras coisas mais, em um espaço de um quilômetro quadrado. A ideia é brilhante, dá para aprender sobre cada aspecto da multicultural Indonésia em um só lugar, mas a realização não é tanto assim. Foi inaugurado em 1975 e precisa de limpeza e pintura.",
+     "imgs": [
+      {
+       "img": "indonesia-07.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154985066314656.jpg"
+      }
+     ],
+     "posted": "2017-01-06T15:33:19"
+    },
+    {
+     "place": "Jakarta",
+     "visit": "2017-01-07",
+     "visitEstimated": true,
+     "caption_es": "Masjid Istiqlal, la mezquita de la Independencia en Jakarta, es la tercera mayor del mundo después de Meca y Medina. Tiene capacidad para 200.000 fieles y fue terminada en 1978. Las cantidades de todos sus componentes arquitectónicos tienen un significado simbólico para el Islam o para Indonesia. La guía me dijo que ella había visto hasta 300.000 personas abarrotando la mezquita en días especiales.",
+     "caption_en": "Masjid Istiqlal, the Independence mosque in Jakarta, is the third largest in the world after Mecca and Medina. It has capacity for 200,000 worshippers and was completed in 1978. The quantities of all its architectural components have a symbolic meaning for Islam or for Indonesia. The guide told me she had seen up to 300,000 people packing the mosque on special days.",
+     "caption_pt": "Masjid Istiqlal, a mesquita da Independência em Jakarta, é a terceira maior do mundo depois de Meca e Medina. Tem capacidade para 200.000 fiéis e foi terminada em 1978. As quantidades de todos os seus componentes arquitetônicos têm um significado simbólico para o Islã ou para a Indonésia. A guia me disse que ela já tinha visto até 300.000 pessoas lotando a mesquita em dias especiais.",
+     "imgs": [
+      {
+       "img": "indonesia-08.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154987516234656.jpg"
+      }
+     ],
+     "posted": "2017-01-07T13:18:15"
+    },
+    {
+     "place": "Yogyakarta",
+     "visit": "2017-01-08",
+     "visitEstimated": true,
+     "caption_es": "El espectacular complejo de Borobudur, en el centro de la isla de Java, es el mayor monumento budista del mundo. Patrimonio cultural de la Humanidad, fue construído entre el siglo VIII y IX AC durante el reinado de la dinastía Syailendra, gobernadores de Java por 500 años. Este masivo templo fue proyectado como un inmenso mandala repleto de fantásticos bajorrelieves de 2500m2 de superficie, con 6 niveles de diseño cuadrado y 3 circulares, coronados por una gigantesca stupa. Atónitos los ojos que lo vieron.",
+     "caption_en": "The spectacular Borobudur complex, in the center of the island of Java, is the largest Buddhist monument in the world. A World Cultural Heritage site, it was built between the 8th and 9th centuries AD during the reign of the Syailendra dynasty, rulers of Java for 500 years. This massive temple was designed as an immense mandala filled with fantastic bas-reliefs covering 2500m2 of surface, with 6 square-design levels and 3 circular ones, crowned by a gigantic stupa. The eyes that saw it were astonished.",
+     "caption_pt": "O espetacular complexo de Borobudur, no centro da ilha de Java, é o maior monumento budista do mundo. Patrimônio cultural da Humanidade, foi construído entre o século VIII e IX d.C. durante o reinado da dinastia Syailendra, governantes de Java por 500 anos. Este templo maciço foi projetado como uma imensa mandala repleta de fantásticos baixos-relevos de 2500m2 de superfície, com 6 níveis de design quadrado e 3 circulares, coroados por uma gigantesca stupa. Atônitos os olhos que o viram.",
+     "imgs": [
+      {
+       "img": "indonesia-09.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154990458079656.jpg"
+      }
+     ],
+     "posted": "2017-01-08T14:13:18"
+    },
+    {
+     "place": "Yogyakarta",
+     "visit": "2017-01-08",
+     "visitEstimated": true,
+     "caption_es": "Rival de Borobudur, el macizo complejo de templos hindúes de Prabanan es también Patrimonio cultural de la Humanidad. Construidos por la dinastía Mataram, que destronó a la dinastía budista constructora de Borobudur, los originales 240 templos deben haber sido una de las grandes maravillas de su época. Hoy compiten con sus primos de Borobudur por atraer la mayor cantidad de estupefactos turistas.",
+     "caption_en": "A rival to Borobudur, the massive complex of Hindu temples at Prambanan is also a World Cultural Heritage site. Built by the Mataram dynasty, which dethroned the Buddhist dynasty that built Borobudur, the original 240 temples must have been one of the great wonders of their time. Today they compete with their Borobudur cousins to attract the greatest number of astonished tourists.",
+     "caption_pt": "Rival de Borobudur, o maciço complexo de templos hindus de Prambanan também é Patrimônio cultural da Humanidade. Construídos pela dinastia Mataram, que destronou a dinastia budista construtora de Borobudur, os originais 240 templos devem ter sido uma das grandes maravilhas de sua época. Hoje competem com seus primos de Borobudur para atrair a maior quantidade de turistas estupefatos.",
+     "imgs": [
+      {
+       "img": "indonesia-10.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154990496304656.jpg"
+      }
+     ],
+     "posted": "2017-01-08T14:31:10"
+    },
+    {
+     "place": "Yogyakarta",
+     "visit": "2017-01-08",
+     "visitEstimated": true,
+     "caption_es": "Día completísimo en Yogyakarta. Además de los asombrosos complejos de templos hindúes y budistas, visité el Kraton Ngayogyakarta Hadiningrat, el palacio del sultán del estado de Yogyakarta. Hoy domingo había danzas típicas indonesias en el Palacio. Mejor imposible.",
+     "caption_en": "A super complete day in Yogyakarta. Besides the amazing Hindu and Buddhist temple complexes, I visited the Kraton Ngayogyakarta Hadiningrat, the palace of the sultan of the state of Yogyakarta. Today, Sunday, there were typical Indonesian dances at the Palace. Couldn't be better.",
+     "caption_pt": "Dia completíssimo em Yogyakarta. Além dos surpreendentes complexos de templos hindus e budistas, visitei o Kraton Ngayogyakarta Hadiningrat, o palácio do sultão do estado de Yogyakarta. Hoje, domingo, havia danças típicas indonésias no Palácio. Impossível ser melhor.",
+     "imgs": [
+      {
+       "img": "indonesia-11.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154990520634656.jpg"
+      }
+     ],
+     "posted": "2017-01-08T14:44:39"
+    },
+    {
+     "place": "Bali",
+     "visit": "2017-01-10",
+     "visitEstimated": true,
+     "caption_es": "Simplemente Bali.",
+     "caption_en": "Simply Bali.",
+     "caption_pt": "Simplesmente Bali.",
+     "imgs": [
+      {
+       "img": "indonesia-12.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154996007569656.jpg"
+      }
+     ],
+     "posted": "2017-01-10T14:05:52"
+    }
+   ]
+  },
+  {
+   "slug": "singapore",
+   "iso": "sg",
+   "name_en": "Singapore",
+   "name_pt": "Singapura",
+   "name_es": "Singapur",
+   "country_en": "Singapore",
+   "country_pt": "Singapura",
+   "country_es": "Singapur",
+   "posts": [
+    {
+     "place": "Singapore",
+     "visit": "2017-01-12",
+     "visitEstimated": true,
+     "caption_es": "Singapur parece haber sido diseñada y proyectada por un grupo de arquitectos muy originales y creativos sin ninguna restricción presupuestaria. Tipo: \"hagan lo mejor y no se fijen en gastos\". Además pareciera que la terminaron de construir ayer. Entró directamente en mi top ten de ciudades favoritas. En la foto el famoso Marina Bay Sands Hotel y su fabuloso skypark en la terraza.",
+     "caption_en": "Singapore seems to have been designed and planned by a group of very original and creative architects with no budget restrictions whatsoever. Like: \"do your best and don't worry about the cost.\" Plus it seems like they just finished building it yesterday. It went straight into my top ten favorite cities. In the photo, the famous Marina Bay Sands Hotel and its fabulous rooftop skypark.",
+     "caption_pt": "Cingapura parece ter sido desenhada e projetada por um grupo de arquitetos muito originais e criativos sem nenhuma restrição orçamentária. Tipo: \"façam o melhor e não se preocupem com gastos\". Além disso, parece que acabaram de construí-la ontem. Entrou direto no meu top dez de cidades favoritas. Na foto o famoso Marina Bay Sands Hotel e seu fabuloso skypark no terraço.",
+     "imgs": [
+      {
+       "img": "singapore-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155003691249656.jpg"
+      }
+     ],
+     "posted": "2017-01-12T15:06:28"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-12",
+     "visitEstimated": true,
+     "caption_es": "El icónico merlión (mitad pez, mitad león), símbolo de Singapur, hace de las suyas en el Merlion Park.",
+     "caption_en": "The iconic merlion (half fish, half lion), symbol of Singapore, does its thing at Merlion Park.",
+     "caption_pt": "O icônico merlion (metade peixe, metade leão), símbolo de Singapura, faz das suas no Merlion Park.",
+     "imgs": [
+      {
+       "img": "singapore-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155003727649656.jpg"
+      }
+     ],
+     "posted": "2017-01-12T15:18:00"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-12",
+     "visitEstimated": true,
+     "caption_es": "Este alucinante parque que parece extraterrestre se llama Gardens by the Bay y es uno de los lugares más extraordinarios en los que he estado. Inaugurado en 2012, recibe casi 7 millones de personas por año. Cada noche, un show gratis de luz y música maravilloso.",
+     "caption_en": "This mind-blowing park that looks like something from outer space is called Gardens by the Bay and it's one of the most extraordinary places I've ever been. Opened in 2012, it welcomes almost 7 million people a year. Every night, a wonderful free light and music show.",
+     "caption_pt": "Esse parque alucinante que parece extraterrestre se chama Gardens by the Bay e é um dos lugares mais extraordinários em que já estive. Inaugurado em 2012, recebe quase 7 milhões de pessoas por ano. Toda noite, um show gratuito de luz e música maravilhoso.",
+     "imgs": [
+      {
+       "img": "singapore-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155003749739656.jpg"
+      }
+     ],
+     "posted": "2017-01-12T15:25:54"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-12",
+     "visitEstimated": true,
+     "caption_es": "Singapur es la nación con mayor preparación tecnológica, la principal ciudad para la celebración de reuniones internacionales, el lugar con mejor potencial de inversión, el segundo país más competitivo, el tercer mercado de divisas más grande, el tercer centro financiero de mayor envergadura, el tercer centro de refinado y comercio de petróleo más importante, y el segundo puerto de contenedores con mayor actividad.",
+     "caption_en": "Singapore is the most \"technology-ready\" nation, top International-meetings city, best investment potential, second-most competitive country, third-largest foreign exchange market, third-largest financial centre, third-largest oil refining and trading centre, and the second-busiest container port.",
+     "caption_pt": "Singapura é a nação mais \"preparada para a tecnologia\", a principal cidade para reuniões internacionais, o local com o melhor potencial de investimento, o segundo país mais competitivo, o terceiro maior mercado de câmbio, o terceiro maior centro financeiro, o terceiro maior centro de refino e comércio de petróleo e o segundo porto de contêineres mais movimentado.",
+     "imgs": [
+      {
+       "img": "singapore-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155003754019656.jpg"
+      }
+     ],
+     "posted": "2017-01-12T15:27:17"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-13",
+     "visitEstimated": true,
+     "caption_es": "Orchard Road, la avenida comercial más famosa de toda Asia. Decenas de shopping centers de alta gama se alinean compitiendo por el galardón de ser el mayor, mejor o más arquitectónicamente original. En la foto se pueden ver lado a lado las casas de Louis Vuitton, Dior, Tiffany y Dolce & Gabbana en el espectacular ION Orchard, uno de los top de Singapur. Suerte que no llevé la tarjeta.",
+     "caption_en": "Orchard Road, the most famous shopping avenue in all of Asia. Dozens of high-end shopping centers line up competing for the title of biggest, best, or most architecturally original. In the photo you can see side by side the houses of Louis Vuitton, Dior, Tiffany and Dolce & Gabbana in the spectacular ION Orchard, one of Singapore's top spots. Good thing I didn't bring my card.",
+     "caption_pt": "Orchard Road, a avenida comercial mais famosa de toda a Ásia. Dezenas de shopping centers de alto padrão se alinham competindo pelo título de maior, melhor ou mais arquitetonicamente original. Na foto dá pra ver lado a lado as casas de Louis Vuitton, Dior, Tiffany e Dolce & Gabbana no espetacular ION Orchard, um dos tops de Singapura. Sorte que não levei o cartão.",
+     "imgs": [
+      {
+       "img": "singapore-05.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155007137669656.jpg"
+      }
+     ],
+     "posted": "2017-01-13T14:58:58"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-13",
+     "visitEstimated": true,
+     "caption_es": "La excepcional Singapore City Gallery muestra, entre otras interesantísimas cosas, una fabulosa maqueta de la ciudad-estado de Singapur en escala 1:400 con TODOS los edificios de la ciudad. Impresionante.",
+     "caption_en": "The exceptional Singapore City Gallery shows, among other really interesting things, a fabulous model of the city-state of Singapore at a 1:400 scale with ALL the buildings in the city. Impressive.",
+     "caption_pt": "A excepcional Singapore City Gallery mostra, entre outras coisas interessantíssimas, uma fabulosa maquete da cidade-estado de Singapura na escala 1:400 com TODOS os prédios da cidade. Impressionante.",
+     "imgs": [
+      {
+       "img": "singapore-06.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155007170889656.jpg"
+      }
+     ],
+     "posted": "2017-01-13T15:08:03"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-13",
+     "visitEstimated": true,
+     "caption_es": "Gardens by the Bay y el Marina Bay Sands Hotel al atardecer.",
+     "caption_en": "Gardens by the Bay and the Marina Bay Sands Hotel at sunset.",
+     "caption_pt": "Gardens by the Bay e o Marina Bay Sands Hotel ao entardecer.",
+     "imgs": [
+      {
+       "img": "singapore-07.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155007180384656.jpg"
+      }
+     ],
+     "posted": "2017-01-13T15:11:09"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-14",
+     "visitEstimated": true,
+     "caption_es": "La fabulosa piscina de borde infinito del Marina Bay Sands Hotel del piso 57 en el skypark tiene vistas que te cortan la respiración.",
+     "caption_en": "The fabulous infinity pool of the Marina Bay Sands Hotel on the 57th floor at the skypark has views that take your breath away.",
+     "caption_pt": "A fabulosa piscina de borda infinita do Marina Bay Sands Hotel no 57º andar, no skypark, tem vistas de tirar o fôlego.",
+     "imgs": [
+      {
+       "img": "singapore-08.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155011699224656.jpg"
+      }
+     ],
+     "posted": "2017-01-14T22:42:15"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-14",
+     "visitEstimated": true,
+     "caption_es": "Se imponía un delicioso chapuzón en Palawan Beach, Sentosa Island.",
+     "caption_en": "A delicious dip at Palawan Beach, Sentosa Island, was in order.",
+     "caption_pt": "Impunha-se um delicioso mergulho em Palawan Beach, Sentosa Island.",
+     "imgs": [
+      {
+       "img": "singapore-09.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155011699734656.jpg"
+      }
+     ],
+     "posted": "2017-01-14T22:42:25"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-14",
+     "visitEstimated": true,
+     "caption_es": "Sentosa Island, al sur de Singapur, es una isla completamente dedicada al entretenimiento. Cuenta con playas paradisíacas, parques acuáticos, Universal Studios, casino, restaurantes, teatros y decenas de atracciones temáticas como el mayor túnel de viento privado para hacer sky diving. Además incluye el punto más meridional de todo el continente asiático. A Singapur realmente no le falta nada.",
+     "caption_en": "Sentosa Island, south of Singapore, is an island completely dedicated to entertainment. It has paradise-like beaches, water parks, Universal Studios, a casino, restaurants, theaters and dozens of themed attractions such as the largest private wind tunnel for sky diving. It also includes the southernmost point of the entire Asian continent. Singapore really has it all.",
+     "caption_pt": "Sentosa Island, ao sul de Singapura, é uma ilha totalmente dedicada ao entretenimento. Conta com praias paradisíacas, parques aquáticos, Universal Studios, cassino, restaurantes, teatros e dezenas de atrações temáticas como o maior túnel de vento privado para fazer sky diving. Além disso, inclui o ponto mais meridional de todo o continente asiático. Em Singapura realmente não falta nada.",
+     "imgs": [
+      {
+       "img": "singapore-10.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155011700304656.jpg"
+      }
+     ],
+     "posted": "2017-01-14T22:42:38"
+    },
+    {
+     "place": "Singapore",
+     "visit": "2017-01-14",
+     "visitEstimated": true,
+     "caption_es": "Desde el skywalk en Gardens by the Bay.",
+     "caption_en": "From the skywalk at Gardens by the Bay.",
+     "caption_pt": "Do skywalk em Gardens by the Bay.",
+     "imgs": [
+      {
+       "img": "singapore-11.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155011706764656.jpg"
+      }
+     ],
+     "posted": "2017-01-14T22:45:56"
+    }
+   ]
+  },
+  {
+   "slug": "qatar",
+   "iso": "qa",
+   "name_en": "Qatar",
+   "name_pt": "Catar",
+   "name_es": "Catar",
+   "country_en": "Qatar",
+   "country_pt": "Catar",
+   "country_es": "Catar",
+   "posts": [
+    {
+     "place": "Doha",
+     "visit": "2016-12-06",
+     "visitEstimated": true,
+     "caption_es": "El nuevo Hamad International Airport en Doha, Qatar, inaugurado en 2014, es uno de los más modernos del mundo. En este país se va a disputar la Copa del Mundo en 2022. Es base de la excelente Qatar Airways y mi primer destino de la gira de verano por el Sudeste Asiático.",
+     "caption_en": "The new Hamad International Airport in Doha, Qatar, opened in 2014, is one of the most modern in the world. This country will host the World Cup in 2022. It's the base of the excellent Qatar Airways and my first destination on my summer tour through Southeast Asia.",
+     "caption_pt": "O novo Hamad International Airport em Doha, Catar, inaugurado em 2014, é um dos mais modernos do mundo. Nesse país vai acontecer a Copa do Mundo em 2022. É a base da excelente Qatar Airways e meu primeiro destino da turnê de verão pelo Sudeste Asiático.",
+     "imgs": [
+      {
+       "img": "qatar-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154857102244656.jpg"
+      }
+     ],
+     "posted": "2016-12-06T19:53:46"
+    },
+    {
+     "place": "Doha",
+     "visit": "2017-01-15",
+     "visitEstimated": true,
+     "caption_es": "Doha es la capital de Qatar, el país con el más alto ingreso por cápita del mundo. Es un inmenso muestrario de los más futuristas edificios del mundo en el que la gran mayoría de sus habitantes es inmigrante de otros países de Asia y África. Crece a un ritmo abrumador y se está preparando para hospedar la Copa del Mundo de fútbol de 2022, que ganará la Argentina de Leo Messi.",
+     "caption_en": "Doha is the capital of Qatar, the country with the highest per capita income in the world. It is an immense showcase of the most futuristic buildings in the world, in which the vast majority of its inhabitants are immigrants from other countries in Asia and Africa. It grows at an overwhelming pace and is preparing to host the 2022 football World Cup, which Leo Messi's Argentina will win.",
+     "caption_pt": "Doha é a capital do Catar, o país com a maior renda per capita do mundo. É uma imensa vitrine dos edifícios mais futuristas do mundo, no qual a grande maioria dos habitantes é imigrante de outros países da Ásia e da África. Cresce em um ritmo avassalador e está se preparando para sediar a Copa do Mundo de futebol de 2022, que será vencida pela Argentina de Leo Messi.",
+     "imgs": [
+      {
+       "img": "qatar-01.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155013789449656.jpg"
+      }
+     ],
+     "posted": "2017-01-15T16:06:22"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "Bangkok": {
+   "lat": 13.75398,
+   "lng": 100.5014,
+   "src": "trips.json",
+   "chapter": "thailand"
+  },
+  "Chiang Mai": {
+   "lat": 18.79038,
+   "lng": 98.98468,
+   "src": "trips.json",
+   "chapter": "thailand"
+  },
+  "Hong Kong": {
+   "lat": 22.3031,
+   "lng": 114.1773,
+   "src": "trips.json",
+   "chapter": "hong-kong"
+  },
+  "Macau": {
+   "lat": 22.20056,
+   "lng": 113.5461,
+   "src": "trips.json",
+   "chapter": "macau"
+  },
+  "Hanoi": {
+   "lat": 21.0341,
+   "lng": 105.8372,
+   "src": "trips.json",
+   "chapter": "vietnam"
+  },
+  "Hạ Long": {
+   "lat": 20.95045,
+   "lng": 107.0734,
+   "src": "trips.json",
+   "chapter": "vietnam"
+  },
+  "Da Nang": {
+   "lat": 16.06778,
+   "lng": 108.2208,
+   "src": "trips.json",
+   "chapter": "vietnam"
+  },
+  "Huế": {
+   "lat": 16.4619,
+   "lng": 107.5955,
+   "src": "trips.json",
+   "chapter": "vietnam"
+  },
+  "Nha Trang": {
+   "lat": 12.24507,
+   "lng": 109.1943,
+   "src": "trips.json",
+   "chapter": "vietnam"
+  },
+  "Ho Chi Minh": {
+   "lat": 10.758,
+   "lng": 106.6534,
+   "src": "trips.json",
+   "chapter": "vietnam"
+  },
+  "Phnom Penh": {
+   "lat": 11.56245,
+   "lng": 104.916,
+   "src": "trips.json",
+   "chapter": "cambodia"
+  },
+  "Siem Reap": {
+   "lat": 13.36179,
+   "lng": 103.8606,
+   "src": "trips.json",
+   "chapter": "cambodia"
+  },
+  "Kuala Lumpur": {
+   "lat": 3.145,
+   "lng": 101.69,
+   "src": "trips.json",
+   "chapter": "malaysia"
+  },
+  "Phuket": {
+   "lat": 7.87699,
+   "lng": 98.38664,
+   "src": "trips.json",
+   "chapter": "thailand"
+  },
+  "Ko Phi Phi": {
+   "lat": 7.75011,
+   "lng": 98.77842,
+   "src": "trips.json",
+   "chapter": "thailand"
+  },
+  "Jakarta": {
+   "lat": -6.21454,
+   "lng": 106.8451,
+   "src": "trips.json",
+   "chapter": "indonesia"
+  },
+  "Yogyakarta": {
+   "lat": -7.80139,
+   "lng": 110.3647,
+   "src": "trips.json",
+   "chapter": "indonesia"
+  },
+  "Bali": {
+   "lat": -8.5,
+   "lng": 115.0,
+   "src": "trips.json",
+   "chapter": "indonesia"
+  },
+  "Singapore": {
+   "lat": 1.28974,
+   "lng": 103.8501,
+   "src": "trips.json",
+   "chapter": "singapore"
+  },
+  "Doha": {
+   "lat": 25.28545,
+   "lng": 51.53096,
+   "src": "trips.json",
+   "chapter": "qatar"
+  },
+  "Hoi An": {
+   "lat": 15.5,
+   "lng": 108.283,
+   "src": "facebook",
+   "chapter": "vietnam"
+  }
+ }
+}

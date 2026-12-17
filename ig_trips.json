@@ -101,5 +101,34 @@
   "dates_en": "Sep 1 – Oct 3, 2019",
   "dates_pt": "1 Set – 3 Out, 2019",
   "dates_es": "1 Sep – 3 Oct, 2019"
+ },
+ {
+  "id": "southeast-asia-2016",
+  "tripId": 13,
+  "folder": "SoutheastAsia2016",
+  "file": "ig_trips/southeast-asia-2016.json",
+  "photos": 90,
+  "videos": 0,
+  "countries": [
+   "th",
+   "hk",
+   "mo",
+   "vn",
+   "kh",
+   "my",
+   "id",
+   "sg",
+   "qa"
+  ],
+  "source": "facebook",
+  "name_en": "Southeast Asia 2016",
+  "name_pt": "Sudeste Ásia 2016",
+  "name_es": "Sudeste Asia 2016",
+  "title_en": "Southeast Asia 2016 Trip",
+  "title_pt": "Viagem pelo Sudeste Asiático 2016",
+  "title_es": "Viaje por el Sudeste Asiático 2016",
+  "dates_en": "Dec 7 – Jan 16, 2017",
+  "dates_pt": "7 Dez – 16 Jan, 2017",
+  "dates_es": "7 Dic – 16 Ene, 2017"
  }
 ]
