@@ -130,5 +130,28 @@
   "dates_en": "Dec 7 – Jan 16, 2017",
   "dates_pt": "7 Dez – 16 Jan, 2017",
   "dates_es": "7 Dic – 16 Ene, 2017"
+ },
+ {
+  "id": "rivieras-2016",
+  "tripId": 15,
+  "folder": "Rivieras2016",
+  "file": "ig_trips/rivieras-2016.json",
+  "photos": 31,
+  "videos": 0,
+  "countries": [
+   "fr",
+   "mc",
+   "it"
+  ],
+  "source": "facebook",
+  "name_en": "Rivieras 2016",
+  "name_pt": "Rivieras 2016",
+  "name_es": "Rivieras 2016",
+  "title_en": "Rivieras 2016 Trip",
+  "title_pt": "Viagem Rivieras 2016",
+  "title_es": "Viaje Rivieras 2016",
+  "dates_en": "Jul 16 – Jul 27, 2016",
+  "dates_pt": "16 Jul – 27 Jul, 2016",
+  "dates_es": "16 Jul – 27 Jul, 2016"
  }
 ]

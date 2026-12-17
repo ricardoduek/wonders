@@ -1,0 +1,636 @@
+{
+ "id": "rivieras-2016",
+ "tripId": 15,
+ "folder": "Rivieras2016",
+ "chapters": [
+  {
+   "slug": "france",
+   "iso": "fr",
+   "name_en": "France",
+   "name_pt": "França",
+   "name_es": "Francia",
+   "country_en": "France",
+   "country_pt": "França",
+   "country_es": "Francia",
+   "posts": [
+    {
+     "place": "Paris",
+     "visit": "2016-07-16",
+     "visitEstimated": true,
+     "caption_es": "From the highest point in the city, la Basilique du Sacré-Coeur, in the delightful Montmartre.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154415847509656.avif"
+      }
+     ],
+     "posted": "2016-07-16T19:14:53"
+    },
+    {
+     "place": "Paris",
+     "visit": "2016-07-16",
+     "visitEstimated": true,
+     "caption_es": "A boy can take pictures. Sunset as seen through the pyramid of the Louvre Museum, the best and largest in the world. So good to be back here.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-02.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154415864939656.avif"
+      }
+     ],
+     "posted": "2016-07-16T19:24:34"
+    },
+    {
+     "place": "Arles",
+     "visit": "2016-07-17",
+     "visitEstimated": true,
+     "caption_es": "The medieval city of Arles, Provence is the second with the most quantity of Roman ruins in the world after Rome. In the picture, the UNESCO World Heritage site: the Arena.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-03.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154418595579656.avif"
+      }
+     ],
+     "posted": "2016-07-17T18:28:25"
+    },
+    {
+     "place": "Les Baux-de-Provence",
+     "visit": "2016-07-17",
+     "visitEstimated": true,
+     "caption_es": "The spectacular village of Les-Baux-de-Provence is one of the most beautiful in France. It has 22 inhabitants and receives a record of 1.6 million tourists per year. It also gave its name to the mineral Bauxite, which was discovered here.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-04.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154418613239656.avif"
+      }
+     ],
+     "posted": "2016-07-17T18:38:11"
+    },
+    {
+     "place": "Avignon",
+     "visit": "2016-07-17",
+     "visitEstimated": true,
+     "caption_es": "The medieval city of Avignon, Provence, was the home of the Popes for 68 years and is now the theater capital of the world. The UNESCO Heritage site of the Palais des Papes is the most fortified and beautiful house in existence. It's great to be here during the famous Festival, one of the best of its kind. The bright light in the sky is the moon.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-05.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154418658274656.avif"
+      }
+     ],
+     "posted": "2016-07-17T19:01:33"
+    },
+    {
+     "place": "Gordes",
+     "visit": "2016-07-18",
+     "visitEstimated": true,
+     "caption_es": "A perfect day driving around the beautiful Provence. Here in Gordes, facing the Luberon mountains.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-06.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154421633929656.avif"
+      }
+     ],
+     "posted": "2016-07-18T19:33:58"
+    },
+    {
+     "place": "Sénanque Abbey",
+     "visit": "2016-07-18",
+     "visitEstimated": true,
+     "caption_es": "Lavender day around Provence. The iconic postcard famous Abbaye de Sénanque and its delightful lavender fields.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-07.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154421646429656.avif"
+      }
+     ],
+     "posted": "2016-07-18T19:39:40"
+    },
+    {
+     "place": "Roussillon",
+     "visit": "2016-07-18",
+     "visitEstimated": true,
+     "caption_es": "The amazing ochre village of Roussillon.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-08.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154421654754656.avif"
+      }
+     ],
+     "posted": "2016-07-18T19:43:40"
+    },
+    {
+     "place": "Manosque",
+     "visit": "2016-07-19",
+     "visitEstimated": true,
+     "caption_es": "Lavender fields extending to infinity in Valensole, Provence.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-09.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154424695549656.avif"
+      }
+     ],
+     "posted": "2016-07-19T20:40:24"
+    },
+    {
+     "place": "Marseille",
+     "visit": "2016-07-19",
+     "visitEstimated": true,
+     "caption_es": "Marseille is the second largest city in France and the oldest. It's also the biggest port.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-10.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154424712979656.avif"
+      }
+     ],
+     "posted": "2016-07-19T20:51:31"
+    },
+    {
+     "place": "Saint-Tropez",
+     "visit": "2016-07-20",
+     "visitEstimated": true,
+     "caption_es": "Terribly chic, expensive and classy is the delicious Saint-Tropez. Tonight Leonardo di Caprio is hosting a fundraiser at 10,000€ the head. Sorry Leo, I wish I had the time...",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-11.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154426856589656.avif"
+      }
+     ],
+     "posted": "2016-07-20T15:55:25"
+    },
+    {
+     "place": "Saint-Tropez",
+     "visit": "2016-07-20",
+     "visitEstimated": true,
+     "caption_es": "Topless in Saint-Tropez. 30 degrees, sunny and beautiful.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-12.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154426864184656.avif"
+      }
+     ],
+     "posted": "2016-07-20T15:58:50"
+    },
+    {
+     "place": "Cannes",
+     "visit": "2016-07-20",
+     "visitEstimated": true,
+     "caption_es": "Confirming that my car key doesn't open the Bugatti's door in Cannes, Côte d'Azur.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-13.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154427470594656.avif"
+      }
+     ],
+     "posted": "2016-07-20T19:11:50"
+    },
+    {
+     "place": "Saint-Raphaël",
+     "visit": "2016-07-20",
+     "visitEstimated": true,
+     "caption_es": "Beach day along the Côte d'Azur, the French Riviera.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-14.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154427481634656.avif"
+      }
+     ],
+     "posted": "2016-07-20T19:14:39"
+    },
+    {
+     "place": "Agay",
+     "visit": "2016-07-20",
+     "visitEstimated": true,
+     "caption_es": "Marina of Agay, Corniche de L'Esterel, Côte d'Azur.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-15.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154427495699656.avif"
+      }
+     ],
+     "posted": "2016-07-20T19:22:38"
+    },
+    {
+     "place": "Cannes",
+     "visit": "2016-07-21",
+     "visitEstimated": true,
+     "caption_es": "On the beach with the rich and the famous in Cannes, home of the posh annual Cannes Film Festival.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-16.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154430490574656.avif"
+      }
+     ],
+     "posted": "2016-07-21T18:50:56"
+    },
+    {
+     "place": "Antibes",
+     "visit": "2016-07-21",
+     "visitEstimated": true,
+     "caption_es": "The largest yachting harbour in Europe, and home to one of the biggest sea parks in the world in Antibes.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-17.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154430506509656.avif"
+      }
+     ],
+     "posted": "2016-07-21T18:53:53"
+    },
+    {
+     "place": "Nice",
+     "visit": "2016-07-22",
+     "visitEstimated": true,
+     "caption_es": "The urban beach in Nice is composed of stones, not sand. That's why the color of the water is so cristal clear and clean. Relaxing in the sun in Nice.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-18.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154433557724656.avif"
+      }
+     ],
+     "posted": "2016-07-22T20:05:56"
+    },
+    {
+     "place": "Nice",
+     "visit": "2016-07-22",
+     "visitEstimated": true,
+     "caption_es": "After discovering and then using the Segway, my life as a tourist will never be the same. The ultimate sightseeing tool for pros. Just get one. Exploring Nice was a picnic in the sun.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-19.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154433557984656.avif"
+      }
+     ],
+     "posted": "2016-07-22T20:06:08"
+    },
+    {
+     "place": "Nice",
+     "visit": "2016-07-22",
+     "visitEstimated": true,
+     "caption_es": "The Promenade des Anglais, Nice, where a week ago a crazy guy run over 84 people with a truck. The city still mourns the tragedy and tonight we attended a beneficent concert to raise money for the family of the victims.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-20.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154433582674656.avif"
+      }
+     ],
+     "posted": "2016-07-22T20:19:31"
+    },
+    {
+     "place": "Villefranche-sur-Mer",
+     "visit": "2016-07-23",
+     "visitEstimated": true,
+     "caption_es": "Extraordinary colors in Villefranche-sur-Mer.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-21.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154436260774656.avif"
+      }
+     ],
+     "posted": "2016-07-23T20:52:28"
+    },
+    {
+     "place": "Saint-Jean-Cap-Ferrat",
+     "visit": "2016-07-23",
+     "visitEstimated": true,
+     "caption_es": "Cap Ferrat, where la crème de la crème spend their holidays. It cannot get more luxurious than here.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-22.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154436277359656.avif"
+      }
+     ],
+     "posted": "2016-07-23T21:01:25"
+    },
+    {
+     "place": "Menton",
+     "visit": "2016-07-25",
+     "visitEstimated": true,
+     "caption_es": "The surprisingly photogenic city of Menton, a well-kept hidden French jewel.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-23.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154442147004656.avif"
+      }
+     ],
+     "posted": "2016-07-25T19:19:28"
+    },
+    {
+     "place": "Menton",
+     "visit": "2016-07-25",
+     "visitEstimated": true,
+     "caption_es": "Menton, \"la perle de la France\".",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-24.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154442155254656.avif"
+      }
+     ],
+     "posted": "2016-07-25T19:21:42"
+    },
+    {
+     "place": "Èze",
+     "visit": "2016-07-25",
+     "visitEstimated": true,
+     "caption_es": "The favorite of Walt Disney, the incredible hanging city of Éze, overlooking the French Riviera, near Nice.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "france-25.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154442169744656.avif"
+      }
+     ],
+     "posted": "2016-07-25T19:29:51"
+    }
+   ]
+  },
+  {
+   "slug": "monaco",
+   "iso": "mc",
+   "name_en": "Monaco",
+   "name_pt": "Mônaco",
+   "name_es": "Mónaco",
+   "country_en": "Monaco",
+   "country_pt": "Mônaco",
+   "country_es": "Mónaco",
+   "posts": [
+    {
+     "place": "Monaco",
+     "visit": "2016-07-23",
+     "visitEstimated": true,
+     "caption_es": "The glamourous Principality of Monaco, a sovereign country and my 51st.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "monaco-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154436294484656.jpg"
+      }
+     ],
+     "posted": "2016-07-23T21:08:57"
+    },
+    {
+     "place": "Monaco",
+     "visit": "2016-07-23",
+     "visitEstimated": true,
+     "caption_es": "The Casino in Monte Carlo, the most famous in the world, was built by Garnier in 1878.\nHoy me acordé mucho de vos papá @[100008156141865:2048:Luis Duek].",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "monaco-02.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154436309524656.jpg"
+      }
+     ],
+     "posted": "2016-07-23T21:18:06"
+    },
+    {
+     "place": "Monaco",
+     "visit": "2016-07-24",
+     "visitEstimated": true,
+     "caption_es": "I was very happy, so I told the pilot that it was my first helicopter flight. He said: it's my first flight too. 😂",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "monaco-03.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154439139409656.jpg"
+      }
+     ],
+     "posted": "2016-07-24T19:36:46"
+    },
+    {
+     "place": "Monaco",
+     "visit": "2016-07-24",
+     "visitEstimated": true,
+     "caption_es": "My first helicopter ride, and it was over the beautiful Monaco, the French and the Italian Rivieras. I'll remember this day for the rest of my life.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "monaco-04.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154439154299656.jpg"
+      }
+     ],
+     "posted": "2016-07-24T19:46:58"
+    },
+    {
+     "place": "Monaco",
+     "visit": "2016-07-24",
+     "visitEstimated": true,
+     "caption_es": "The Principality of Monaco as seen from the helicopter.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "monaco-05.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154439157719656.jpg"
+      }
+     ],
+     "posted": "2016-07-24T20:02:20"
+    }
+   ]
+  },
+  {
+   "slug": "italy",
+   "iso": "it",
+   "name_en": "Italy",
+   "name_pt": "Itália",
+   "name_es": "Italia",
+   "country_en": "Italy",
+   "country_pt": "Itália",
+   "country_es": "Italia",
+   "posts": [
+    {
+     "place": "Sanremo",
+     "visit": "2016-07-25",
+     "visitEstimated": true,
+     "caption_es": "Relaxing in the sunny beaches of Sanremo, and visiting its famous Casino.",
+     "caption_en": "",
+     "caption_pt": "",
+     "imgs": [
+      {
+       "img": "italy-01.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154442138829656.avif"
+      }
+     ],
+     "posted": "2016-07-25T19:15:58"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "Paris": {
+   "lat": 48.85666,
+   "lng": 2.35204,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Arles": {
+   "lat": 43.67681,
+   "lng": 4.63031,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Les Baux-de-Provence": {
+   "lat": 43.74364,
+   "lng": 4.79513,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Avignon": {
+   "lat": 43.94834,
+   "lng": 4.80892,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Gordes": {
+   "lat": 43.91106,
+   "lng": 5.2002,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Sénanque Abbey": {
+   "lat": 43.92833,
+   "lng": 5.18694,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Roussillon": {
+   "lat": 43.90239,
+   "lng": 5.29274,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Manosque": {
+   "lat": 43.82883,
+   "lng": 5.78688,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Marseille": {
+   "lat": 43.29695,
+   "lng": 5.38107,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Saint-Tropez": {
+   "lat": 43.27272,
+   "lng": 6.64052,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Cannes": {
+   "lat": 43.55135,
+   "lng": 7.01275,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Saint-Raphaël": {
+   "lat": 43.42332,
+   "lng": 6.7735,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Agay": {
+   "lat": 43.43167,
+   "lng": 6.85667,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Antibes": {
+   "lat": 43.58579,
+   "lng": 7.10831,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Nice": {
+   "lat": 43.70313,
+   "lng": 7.26608,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Saint-Jean-Cap-Ferrat": {
+   "lat": 43.68996,
+   "lng": 7.33274,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Monaco": {
+   "lat": 43.73333,
+   "lng": 7.41667,
+   "src": "trips.json",
+   "chapter": "monaco"
+  },
+  "Sanremo": {
+   "lat": 43.81725,
+   "lng": 7.7772,
+   "src": "trips.json",
+   "chapter": "italy"
+  },
+  "Menton": {
+   "lat": 43.77649,
+   "lng": 7.50435,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Èze": {
+   "lat": 43.72889,
+   "lng": 7.36207,
+   "src": "trips.json",
+   "chapter": "france"
+  },
+  "Villefranche-sur-Mer": {
+   "lat": 43.7,
+   "lng": 7.31667,
+   "src": "facebook",
+   "chapter": "france"
+  }
+ }
+}

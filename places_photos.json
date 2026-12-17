@@ -630,6 +630,83 @@
       }
     ]
   },
+  "CHINA": {
+    "Beijing": [
+      {
+        "file": "china_beijing.webp"
+      }
+    ],
+    "Guangzhou": [
+      {
+        "file": "china_guangzhou.webp"
+      }
+    ],
+    "Guilin": [
+      {
+        "file": "china_guilin.webp"
+      }
+    ],
+    "Hangzhou": [
+      {
+        "file": "china_hangzhou.webp"
+      }
+    ],
+    "Huangshan": [
+      {
+        "file": "china_huangshan.webp"
+      }
+    ],
+    "Longji": [
+      {
+        "file": "china_longji.webp",
+        "caption": {
+          "en": "Longsheng Rice Terraces, Longji",
+          "pt": "Terraços de Arroz de Longsheng, Longji",
+          "es": "Terrazas de Arroz de Longsheng, Longji"
+        }
+      }
+    ],
+    "Nanjing": [
+      {
+        "file": "china_nanjing.webp"
+      }
+    ],
+    "Pingyao": [
+      {
+        "file": "china_pingyao.webp"
+      }
+    ],
+    "Shanghai": [
+      {
+        "file": "china_shanghai.webp"
+      }
+    ],
+    "Suzhou": [
+      {
+        "file": "china_suzhou.webp"
+      }
+    ],
+    "Xi'an": [
+      {
+        "file": "china_xi-an.webp"
+      }
+    ],
+    "Yangshuo": [
+      {
+        "file": "china_yangshuo.webp",
+        "caption": {
+          "en": "Yulong River, Yangshuo",
+          "pt": "Rio Yulong, Yangshuo",
+          "es": "Río Yulong, Yangshuo"
+        }
+      }
+    ],
+    "Zhangjiajie": [
+      {
+        "file": "china_zhangjiajie.webp"
+      }
+    ]
+  },
   "COLOMBIA": {
     "Bogotá": [
       {
