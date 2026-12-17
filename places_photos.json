@@ -636,6 +636,16 @@
         "file": "china_beijing.webp"
       }
     ],
+    "Mutianyu Village": [
+      {
+        "file": "china_mutianyu-village.webp",
+        "caption": {
+          "en": "Great Wall of China, Mutianyu Village",
+          "pt": "Grande Muralha da China, Vila de Mutianyu",
+          "es": "Gran Muralla China, Pueblo de Mutianyu"
+        }
+      }
+    ],
     "Guangzhou": [
       {
         "file": "china_guangzhou.webp"
