@@ -15,11 +15,26 @@
    "posts": [
     {
      "place": "Paris",
+     "visit": "2016-07-15",
+     "visitEstimated": true,
+     "caption_es": "Un día soleado increíble en la ciudad más hermosa del mundo.",
+     "caption_en": "Amazing sunny day in the most beautiful city in the world.",
+     "caption_pt": "Um dia incrivelmente ensolarado na cidade mais linda do mundo.",
+     "imgs": [
+      {
+       "img": "france-26.webp",
+       "orig": "your_facebook_activity/posts/media/Mobileuploads_10153840817144656/10154413110949656.jpg"
+      }
+     ],
+     "posted": "2016-07-15T20:33:17"
+    },
+    {
+     "place": "Paris",
      "visit": "2016-07-16",
      "visitEstimated": true,
-     "caption_es": "From the highest point in the city, la Basilique du Sacré-Coeur, in the delightful Montmartre.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Desde el punto más alto de la ciudad, la Basílica del Sacré-Cœur, en el encantador Montmartre.",
+     "caption_en": "From the highest point in the city, la Basilique du Sacré-Coeur, in the delightful Montmartre.",
+     "caption_pt": "Do ponto mais alto da cidade, a Basílica do Sacré-Cœur, na encantadora Montmartre.",
      "imgs": [
       {
        "img": "france-01.webp",
@@ -32,9 +47,9 @@
      "place": "Paris",
      "visit": "2016-07-16",
      "visitEstimated": true,
-     "caption_es": "A boy can take pictures. Sunset as seen through the pyramid of the Louvre Museum, the best and largest in the world. So good to be back here.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Este chico puede tomar fotos. Atardecer visto a través de la pirámide del Museo del Louvre, el mejor y más grande del mundo. Qué bueno estar de vuelta aquí.",
+     "caption_en": "A boy can take pictures. Sunset as seen through the pyramid of the Louvre Museum, the best and largest in the world. So good to be back here.",
+     "caption_pt": "O garoto pode tirar fotos. Pôr do sol visto através da pirâmide do Museu do Louvre, a melhor e maior do mundo. Que bom estar de volta aqui.",
      "imgs": [
       {
        "img": "france-02.webp",
@@ -47,9 +62,9 @@
      "place": "Arles",
      "visit": "2016-07-17",
      "visitEstimated": true,
-     "caption_es": "The medieval city of Arles, Provence is the second with the most quantity of Roman ruins in the world after Rome. In the picture, the UNESCO World Heritage site: the Arena.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "La ciudad medieval de Arles, Provenza, es la segunda con mayor cantidad de ruinas romanas en el mundo después de Roma. En la foto, el sitio Patrimonio de la Humanidad de la UNESCO: la Arena.",
+     "caption_en": "The medieval city of Arles, Provence, has the greatest number of Roman ruins in the world after Rome. In the picture, the UNESCO World Heritage site: the Arena.",
+     "caption_pt": "A cidade medieval de Arles, na Provença, é a segunda com maior quantidade de ruínas romanas no mundo depois de Roma. Na foto, o sítio Patrimônio Mundial da UNESCO: a Arena.",
      "imgs": [
       {
        "img": "france-03.webp",
@@ -62,9 +77,9 @@
      "place": "Les Baux-de-Provence",
      "visit": "2016-07-17",
      "visitEstimated": true,
-     "caption_es": "The spectacular village of Les-Baux-de-Provence is one of the most beautiful in France. It has 22 inhabitants and receives a record of 1.6 million tourists per year. It also gave its name to the mineral Bauxite, which was discovered here.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "El espectacular pueblo de Les Baux-de-Provence es uno de los más hermosos de Francia. Tiene 22 habitantes y recibe un récord de 1,6 millones de turistas al año. También le dio su nombre al mineral bauxita, que fue descubierto aquí.",
+     "caption_en": "The spectacular village of Les-Baux-de-Provence is one of the most beautiful in France. It has 22 inhabitants and receives a record of 1.6 million tourists per year. It also gave its name to the mineral Bauxite, which was discovered here.",
+     "caption_pt": "A espetacular vila de Les-Baux-de-Provence é uma das mais belas da França. Tem 22 habitantes e recebe um recorde de 1,6 milhão de turistas por ano. Também deu seu nome ao mineral bauxita, que foi descoberto aqui.",
      "imgs": [
       {
        "img": "france-04.webp",
@@ -77,9 +92,9 @@
      "place": "Avignon",
      "visit": "2016-07-17",
      "visitEstimated": true,
-     "caption_es": "The medieval city of Avignon, Provence, was the home of the Popes for 68 years and is now the theater capital of the world. The UNESCO Heritage site of the Palais des Papes is the most fortified and beautiful house in existence. It's great to be here during the famous Festival, one of the best of its kind. The bright light in the sky is the moon.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "La ciudad medieval de Aviñón, Provenza, fue el hogar de los papas durante 68 años y ahora es la capital mundial del teatro. El sitio Patrimonio de la UNESCO del Palacio de los Papas es la casa más fortificada y hermosa que existe. Es genial estar aquí durante el famoso Festival, uno de los mejores en su tipo. La luz brillante en el cielo es la luna.",
+     "caption_en": "The medieval city of Avignon, Provence, was the home of the Popes for 68 years and is now the theater capital of the world. The UNESCO World Heritage site of the Palais des Papes is the most fortified and beautiful house in existence. It's great to be here during the famous Festival, one of the best of its kind. The bright light in the sky is the moon.",
+     "caption_pt": "A cidade medieval de Avignon, na Provença, foi o lar dos papas durante 68 anos e agora é a capital mundial do teatro. O sítio Patrimônio da UNESCO do Palácio dos Papas é a casa mais fortificada e bonita que existe. É ótimo estar aqui durante o famoso Festival, um dos melhores do gênero. A luz brilhante no céu é a lua.",
      "imgs": [
       {
        "img": "france-05.webp",
@@ -92,9 +107,9 @@
      "place": "Gordes",
      "visit": "2016-07-18",
      "visitEstimated": true,
-     "caption_es": "A perfect day driving around the beautiful Provence. Here in Gordes, facing the Luberon mountains.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Un día perfecto recorriendo la hermosa Provenza. Aquí en Gordes, frente a las montañas del Luberón.",
+     "caption_en": "A perfect day driving around beautiful Provence. Here in Gordes, facing the Luberon mountains.",
+     "caption_pt": "Um dia perfeito dirigindo pela linda Provença. Aqui em Gordes, de frente para as montanhas do Luberon.",
      "imgs": [
       {
        "img": "france-06.webp",
@@ -107,9 +122,9 @@
      "place": "Sénanque Abbey",
      "visit": "2016-07-18",
      "visitEstimated": true,
-     "caption_es": "Lavender day around Provence. The iconic postcard famous Abbaye de Sénanque and its delightful lavender fields.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Día de lavanda por la Provenza. La icónica y famosa Abbaye de Sénanque, digna de postal, y sus deliciosos campos de lavanda.",
+     "caption_en": "Lavender day around Provence. The iconic, postcard-famous Abbaye de Sénanque and its delightful lavender fields.",
+     "caption_pt": "Dia de lavanda na Provença. A icônica e famosa Abbaye de Sénanque, digna de cartão-postal, e seus deliciosos campos de lavanda.",
      "imgs": [
       {
        "img": "france-07.webp",
@@ -122,9 +137,9 @@
      "place": "Roussillon",
      "visit": "2016-07-18",
      "visitEstimated": true,
-     "caption_es": "The amazing ochre village of Roussillon.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "El asombroso pueblo ocre de Roussillon.",
+     "caption_en": "The amazing ochre village of Roussillon.",
+     "caption_pt": "A incrível vila ocre de Roussillon.",
      "imgs": [
       {
        "img": "france-08.webp",
@@ -137,9 +152,9 @@
      "place": "Manosque",
      "visit": "2016-07-19",
      "visitEstimated": true,
-     "caption_es": "Lavender fields extending to infinity in Valensole, Provence.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Campos de lavanda que se extienden hasta el infinito en Valensole, Provenza.",
+     "caption_en": "Lavender fields extending to infinity in Valensole, Provence.",
+     "caption_pt": "Campos de lavanda que se estendem até o infinito em Valensole, Provença.",
      "imgs": [
       {
        "img": "france-09.webp",
@@ -152,9 +167,9 @@
      "place": "Marseille",
      "visit": "2016-07-19",
      "visitEstimated": true,
-     "caption_es": "Marseille is the second largest city in France and the oldest. It's also the biggest port.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Marsella es la segunda ciudad más grande de Francia y la más antigua. También es el puerto más grande.",
+     "caption_en": "Marseille is the second-largest city in France and the oldest. It's also the biggest port.",
+     "caption_pt": "Marselha é a segunda maior cidade da França e a mais antiga. Também é o maior porto.",
      "imgs": [
       {
        "img": "france-10.webp",
@@ -167,9 +182,9 @@
      "place": "Saint-Tropez",
      "visit": "2016-07-20",
      "visitEstimated": true,
-     "caption_es": "Terribly chic, expensive and classy is the delicious Saint-Tropez. Tonight Leonardo di Caprio is hosting a fundraiser at 10,000€ the head. Sorry Leo, I wish I had the time...",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Terriblemente chic, caro y elegante es la deliciosa Saint-Tropez. Esta noche Leonardo DiCaprio organiza una recaudación de fondos de 10.000€ por cabeza. Lo siento, Leo, ojalá tuviera el tiempo...",
+     "caption_en": "Terribly chic, expensive, and classy is the delicious Saint-Tropez. Tonight Leonardo DiCaprio is hosting a fundraiser at 10,000€ the head. Sorry, Leo, I wish I had the time...",
+     "caption_pt": "Terrivelmente chique, caro e elegante é a deliciosa Saint-Tropez. Hoje à noite, Leonardo DiCaprio está organizando uma arrecadação de fundos a 10.000€ por cabeça. Desculpa Leo, queria ter tempo...",
      "imgs": [
       {
        "img": "france-11.webp",
@@ -182,9 +197,9 @@
      "place": "Saint-Tropez",
      "visit": "2016-07-20",
      "visitEstimated": true,
-     "caption_es": "Topless in Saint-Tropez. 30 degrees, sunny and beautiful.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Topless en Saint-Tropez. 30 grados, soleado y hermoso.",
+     "caption_en": "Topless in Saint-Tropez. 30 degrees, sunny and beautiful.",
+     "caption_pt": "Topless em Saint-Tropez. 30 graus, ensolarado e lindo.",
      "imgs": [
       {
        "img": "france-12.webp",
@@ -197,9 +212,9 @@
      "place": "Cannes",
      "visit": "2016-07-20",
      "visitEstimated": true,
-     "caption_es": "Confirming that my car key doesn't open the Bugatti's door in Cannes, Côte d'Azur.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Confirmando que la llave de mi auto no abre la puerta del Bugatti en Cannes, Côte d'Azur.",
+     "caption_en": "Confirming that my car key doesn't open the Bugatti's door in Cannes, Côte d'Azur.",
+     "caption_pt": "Confirmando que a chave do meu carro não abre a porta do Bugatti em Cannes, Côte d'Azur.",
      "imgs": [
       {
        "img": "france-13.webp",
@@ -212,9 +227,9 @@
      "place": "Saint-Raphaël",
      "visit": "2016-07-20",
      "visitEstimated": true,
-     "caption_es": "Beach day along the Côte d'Azur, the French Riviera.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Día de playa a lo largo de la Côte d'Azur, la Riviera Francesa.",
+     "caption_en": "Beach day along the Côte d'Azur, the French Riviera.",
+     "caption_pt": "Dia de praia ao longo da Côte d'Azur, a Riviera Francesa.",
      "imgs": [
       {
        "img": "france-14.webp",
@@ -227,9 +242,9 @@
      "place": "Agay",
      "visit": "2016-07-20",
      "visitEstimated": true,
-     "caption_es": "Marina of Agay, Corniche de L'Esterel, Côte d'Azur.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Marina de Agay, Corniche de L'Esterel, Côte d'Azur.",
+     "caption_en": "Marina of Agay, Corniche de L'Esterel, Côte d'Azur.",
+     "caption_pt": "Marina de Agay, Corniche de L'Esterel, Côte d'Azur.",
      "imgs": [
       {
        "img": "france-15.webp",
@@ -242,9 +257,9 @@
      "place": "Cannes",
      "visit": "2016-07-21",
      "visitEstimated": true,
-     "caption_es": "On the beach with the rich and the famous in Cannes, home of the posh annual Cannes Film Festival.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "En la playa con los ricos y famosos en Cannes, sede del elegante Festival de Cine de Cannes que se celebra cada año.",
+     "caption_en": "On the beach with the rich and the famous in Cannes, home of the posh annual Cannes Film Festival.",
+     "caption_pt": "Na praia com os ricos e famosos em Cannes, sede do elegante Festival de Cinema de Cannes que acontece todo ano.",
      "imgs": [
       {
        "img": "france-16.webp",
@@ -257,9 +272,9 @@
      "place": "Antibes",
      "visit": "2016-07-21",
      "visitEstimated": true,
-     "caption_es": "The largest yachting harbour in Europe, and home to one of the biggest sea parks in the world in Antibes.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "El puerto de yates más grande de Europa, y hogar de uno de los parques marinos más grandes del mundo en Antibes.",
+     "caption_en": "The largest yachting harbour in Europe, and home to one of the biggest sea parks in the world, is Antibes.",
+     "caption_pt": "O maior porto de iates da Europa, e lar de um dos maiores parques marinhos do mundo em Antibes.",
      "imgs": [
       {
        "img": "france-17.webp",
@@ -272,9 +287,9 @@
      "place": "Nice",
      "visit": "2016-07-22",
      "visitEstimated": true,
-     "caption_es": "The urban beach in Nice is composed of stones, not sand. That's why the color of the water is so cristal clear and clean. Relaxing in the sun in Nice.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "La playa urbana de Niza está compuesta de piedras, no de arena. Por eso el color del agua es tan cristalino y limpio. Relajándome al sol en Niza.",
+     "caption_en": "The urban beach in Nice is composed of stones, not sand. That's why the color of the water is so crystal clear and clean. Relaxing in the sun in Nice.",
+     "caption_pt": "A praia urbana de Nice é composta por pedras, não por areia. É por isso que a cor da água é tão cristalina e limpa. Relaxando ao sol em Nice.",
      "imgs": [
       {
        "img": "france-18.webp",
@@ -287,9 +302,9 @@
      "place": "Nice",
      "visit": "2016-07-22",
      "visitEstimated": true,
-     "caption_es": "After discovering and then using the Segway, my life as a tourist will never be the same. The ultimate sightseeing tool for pros. Just get one. Exploring Nice was a picnic in the sun.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Después de descubrir y luego usar el Segway, mi vida como turista nunca será la misma. La herramienta definitiva para hacer turismo como un profesional. Simplemente consíguete uno. Explorar Niza fue un picnic al sol.",
+     "caption_en": "After discovering and using the Segway, my life as a tourist will never be the same. The ultimate sightseeing tool for pros. Just get one. Exploring Nice was a picnic in the sun.",
+     "caption_pt": "Depois de descobrir e então usar o Segway, minha vida como turista nunca mais será a mesma. A ferramenta definitiva para turismo de profissionais. É só conseguir um. Explorar Nice foi um piquenique ao sol.",
      "imgs": [
       {
        "img": "france-19.webp",
@@ -302,9 +317,9 @@
      "place": "Nice",
      "visit": "2016-07-22",
      "visitEstimated": true,
-     "caption_es": "The Promenade des Anglais, Nice, where a week ago a crazy guy run over 84 people with a truck. The city still mourns the tragedy and tonight we attended a beneficent concert to raise money for the family of the victims.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "La Promenade des Anglais, en Niza, donde hace una semana un loco atropelló a 84 personas con un camión. La ciudad todavía está de luto por la tragedia y esta noche asistimos a un concierto benéfico para recaudar dinero para las familias de las víctimas.",
+     "caption_en": "The Promenade des Anglais, Nice, where a crazy guy ran over 84 people with a truck. The city still mourns the tragedy, and tonight we attended a benefit concert to raise money for the family of the victims.",
+     "caption_pt": "A Promenade des Anglais, em Nice, onde há uma semana um louco atropelou 84 pessoas com um caminhão. A cidade ainda está de luto pela tragédia e hoje à noite fomos a um concerto beneficente para arrecadar dinheiro para as famílias das vítimas.",
      "imgs": [
       {
        "img": "france-20.webp",
@@ -317,9 +332,9 @@
      "place": "Villefranche-sur-Mer",
      "visit": "2016-07-23",
      "visitEstimated": true,
-     "caption_es": "Extraordinary colors in Villefranche-sur-Mer.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Colores extraordinarios en Villefranche-sur-Mer.",
+     "caption_en": "Extraordinary colors in Villefranche-sur-Mer.",
+     "caption_pt": "Cores extraordinárias em Villefranche-sur-Mer.",
      "imgs": [
       {
        "img": "france-21.webp",
@@ -332,9 +347,9 @@
      "place": "Saint-Jean-Cap-Ferrat",
      "visit": "2016-07-23",
      "visitEstimated": true,
-     "caption_es": "Cap Ferrat, where la crème de la crème spend their holidays. It cannot get more luxurious than here.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Cap Ferrat, donde la crème de la crème pasa sus vacaciones. No se puede ser más lujoso que esto.",
+     "caption_en": "Cap Ferrat, where la crème de la crème spends their holidays. It cannot get more luxurious than here.",
+     "caption_pt": "Cap Ferrat, onde la crème de la crème passa suas férias. Não dá pra ficar mais luxuoso do que isso.",
      "imgs": [
       {
        "img": "france-22.webp",
@@ -347,9 +362,9 @@
      "place": "Menton",
      "visit": "2016-07-25",
      "visitEstimated": true,
-     "caption_es": "The surprisingly photogenic city of Menton, a well-kept hidden French jewel.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "La sorprendentemente fotogénica ciudad de Menton, una joya francesa escondida y bien guardada.",
+     "caption_en": "The surprisingly photogenic city of Menton, a well-kept hidden French jewel.",
+     "caption_pt": "A surpreendentemente fotogênica cidade de Menton, uma joia francesa escondida e bem guardada.",
      "imgs": [
       {
        "img": "france-23.webp",
@@ -363,8 +378,8 @@
      "visit": "2016-07-25",
      "visitEstimated": true,
      "caption_es": "Menton, \"la perle de la France\".",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_en": "Menton, \"la perle de la France\".",
+     "caption_pt": "Menton, \"la perle de la France\".",
      "imgs": [
       {
        "img": "france-24.webp",
@@ -377,9 +392,9 @@
      "place": "Èze",
      "visit": "2016-07-25",
      "visitEstimated": true,
-     "caption_es": "The favorite of Walt Disney, the incredible hanging city of Éze, overlooking the French Riviera, near Nice.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "El favorito de Walt Disney, la increíble ciudad colgante de Éze, con vista a la Riviera Francesa, cerca de Niza.",
+     "caption_en": "The favorite of Walt Disney, the incredible hanging city of Éze, overlooking the French Riviera, near Nice.",
+     "caption_pt": "O favorito de Walt Disney, a incrível cidade suspensa de Éze, com vista para a Riviera Francesa, perto de Nice.",
      "imgs": [
       {
        "img": "france-25.webp",
@@ -404,9 +419,9 @@
      "place": "Monaco",
      "visit": "2016-07-23",
      "visitEstimated": true,
-     "caption_es": "The glamourous Principality of Monaco, a sovereign country and my 51st.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "El glamoroso Principado de Mónaco, un país soberano y mi 51º.",
+     "caption_en": "The glamorous Principality of Monaco, a sovereign country and my 51st.",
+     "caption_pt": "O glamoroso Principado de Mônaco, um país soberano e o meu 51º.",
      "imgs": [
       {
        "img": "monaco-01.webp",
@@ -419,9 +434,9 @@
      "place": "Monaco",
      "visit": "2016-07-23",
      "visitEstimated": true,
-     "caption_es": "The Casino in Monte Carlo, the most famous in the world, was built by Garnier in 1878.\nHoy me acordé mucho de vos papá @[100008156141865:2048:Luis Duek].",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "El Casino de Montecarlo, el más famoso del mundo, fue construido por Garnier en 1878.\nHoy pensé mucho en vos, papá.",
+     "caption_en": "The Casino in Monte Carlo, the most famous in the world, was built by Garnier in 1878.\nToday I thought a lot about you, dad.",
+     "caption_pt": "O Cassino de Monte Carlo, o mais famoso do mundo, foi construído por Garnier em 1878.\nHoje pensei muito em você, pai.",
      "imgs": [
       {
        "img": "monaco-02.webp",
@@ -434,9 +449,9 @@
      "place": "Monaco",
      "visit": "2016-07-24",
      "visitEstimated": true,
-     "caption_es": "I was very happy, so I told the pilot that it was my first helicopter flight. He said: it's my first flight too. 😂",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Estaba muy feliz, así que le dije al piloto que era mi primer vuelo en helicóptero. Él dijo: \"También es mi primer vuelo\". 😂",
+     "caption_en": "I was very happy, so I told the pilot that it was my first helicopter flight. He said, \"It's my first flight too.\" 😂",
+     "caption_pt": "Eu estava muito feliz, então disse ao piloto que era o meu primeiro voo de helicóptero. Ele disse: \"Também é o meu primeiro voo.\" 😂",
      "imgs": [
       {
        "img": "monaco-03.webp",
@@ -449,9 +464,9 @@
      "place": "Monaco",
      "visit": "2016-07-24",
      "visitEstimated": true,
-     "caption_es": "My first helicopter ride, and it was over the beautiful Monaco, the French and the Italian Rivieras. I'll remember this day for the rest of my life.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Mi primer paseo en helicóptero fue sobre la hermosa Mónaco, la Riviera Francesa y la Italiana. Recordaré este día por el resto de mi vida.",
+     "caption_en": "My first helicopter ride, and it was over the beautiful Monaco, the French and the Italian Rivieras. I'll remember this day for the rest of my life.",
+     "caption_pt": "Meu primeiro passeio de helicóptero foi sobre a bela Mônaco, a Riviera Francesa e a Italiana. Vou me lembrar deste dia pelo resto da minha vida.",
      "imgs": [
       {
        "img": "monaco-04.webp",
@@ -464,9 +479,9 @@
      "place": "Monaco",
      "visit": "2016-07-24",
      "visitEstimated": true,
-     "caption_es": "The Principality of Monaco as seen from the helicopter.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "El Principado de Mónaco visto desde el helicóptero.",
+     "caption_en": "The Principality of Monaco as seen from the helicopter.",
+     "caption_pt": "O Principado de Mônaco visto do helicóptero.",
      "imgs": [
       {
        "img": "monaco-05.webp",
@@ -491,9 +506,9 @@
      "place": "Sanremo",
      "visit": "2016-07-25",
      "visitEstimated": true,
-     "caption_es": "Relaxing in the sunny beaches of Sanremo, and visiting its famous Casino.",
-     "caption_en": "",
-     "caption_pt": "",
+     "caption_es": "Relajándome en las soleadas playas de Sanremo, y visitando su famoso Casino.",
+     "caption_en": "Relaxing on the sunny beaches of Sanremo and visiting its famous Casino.",
+     "caption_pt": "Relaxando nas ensolaradas praias de Sanremo, e visitando seu famoso cassino.",
      "imgs": [
       {
        "img": "italy-01.webp",
@@ -501,6 +516,171 @@
       }
      ],
      "posted": "2016-07-25T19:15:58"
+    },
+    {
+     "place": "Sanremo",
+     "visit": "2016-07-30",
+     "visitEstimated": true,
+     "caption_es": "El día comenzó con un delicioso desayuno en la terraza del Best Western Hotel en Sanremo, Liguria, en la Riviera italiana.",
+     "caption_en": "The day started with a delicious breakfast on the terrace of the Best Western Hotel in Sanremo, Liguria, on the Italian Riviera.",
+     "caption_pt": "O dia começou com um delicioso café da manhã no terraço do Best Western Hotel em Sanremo, Ligúria, na Riviera italiana.",
+     "imgs": [
+      {
+       "img": "italy-02.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154456296974656.avif"
+      }
+     ],
+     "posted": "2016-07-30T17:24:20"
+    },
+    {
+     "place": "Imperia",
+     "visit": "2016-07-30",
+     "visitEstimated": true,
+     "caption_es": "Condujimos a lo largo de la Riviera di Ponente, la costa oeste de Liguria, Italia, tomándonos todo el día, deteniéndonos a menudo en el camino para fotos, baños, comida y bebidas. Aquí está la hermosa ciudad de Porto Maurizio, Imperia.",
+     "caption_en": "We drove along the Riviera di Ponente, the west coast of Liguria, Italy, taking all day, stopping often along the way for pictures, baths, food, and drinks. Here is the beautiful Porto Maurizio, Imperia.",
+     "caption_pt": "Dirigimo-nos ao longo da Riviera di Ponente, a costa oeste da Ligúria, Itália, durante o dia todo, parando frequentemente no caminho para fotos, banhos, comida e bebidas. Aqui está a bela Porto Maurizio, Imperia.",
+     "imgs": [
+      {
+       "img": "italy-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154456363664656.jpg"
+      }
+     ],
+     "posted": "2016-07-30T17:57:30"
+    },
+    {
+     "place": "Albenga",
+     "visit": "2016-07-30",
+     "visitEstimated": true,
+     "caption_es": "Calor (el clima), llevando nuestro propio sistema de sonido JBL a las aguas frescas y prístinas de las playas de Albenga.",
+     "caption_en": "Hot (the weather), carrying our own JBL Sound System to the cool and pristine waters of the Albenga beaches.",
+     "caption_pt": "Calor (o clima), levando nosso próprio Sistema de Som JBL para as águas frescas e cristalinas das praias de Albenga.",
+     "imgs": [
+      {
+       "img": "italy-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154456386274656.jpg"
+      }
+     ],
+     "posted": "2016-07-30T18:03:17"
+    },
+    {
+     "place": "Savona",
+     "visit": "2016-07-30",
+     "visitEstimated": true,
+     "caption_es": "Compartiendo la maravillosa vista de Savona con una orgullosa gaviota desde el Complesso Monumentale del Priamar.",
+     "caption_en": "Sharing the wonderful view of Savona with a proud seagull from the Complesso Monumentale del Priamar.",
+     "caption_pt": "Compartilhando a maravilhosa vista de Savona com uma orgulhosa gaivota do Complesso Monumentale del Priamar.",
+     "imgs": [
+      {
+       "img": "italy-05.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154456401074656.jpg"
+      }
+     ],
+     "posted": "2016-07-30T18:08:06"
+    },
+    {
+     "place": "Riomaggiore Cinque Terre",
+     "visit": "2016-07-31",
+     "visitEstimated": true,
+     "caption_es": "Penúltimo día del viaje: el asombroso Patrimonio de la Humanidad de la UNESCO de Cinque Terre, cinco pueblos construidos en terrazas sobre el paisaje escarpado y abrupto que cuelga de los acantilados con vista al mar. Aquí en Riomaggiore, el más meridional.",
+     "caption_en": "The day before last of the trip, the amazing UNESCO World Heritage Site of Cinque Terre, five villages built on terraces on the rugged, steep landscape hanging on the cliffs that overlook the sea. Here in the southernmost village, Riomaggiore.",
+     "caption_pt": "Penúltimo dia da viagem, o incrível Patrimônio Mundial da UNESCO de Cinque Terre, cinco vilarejos construídos em terraços na paisagem acidentada e íngreme, pendurados nos penhascos com vista para o mar. Aqui em Riomaggiore, o mais ao sul.",
+     "imgs": [
+      {
+       "img": "italy-06.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154458088589656.avif"
+      }
+     ],
+     "posted": "2016-07-31T09:08:32"
+    },
+    {
+     "place": "Riomaggiore Cinque Terre",
+     "visit": "2016-07-31",
+     "visitEstimated": true,
+     "caption_es": "La incomparable belleza de Vernazza desde una colina alta frente al puerto protegido. Trae zapatos cómodos para la subida y un traje de baño para el chapuzón obligatorio en las aguas perfectas de la pequeña playa después.",
+     "caption_en": "The incomparable beauty of Vernazza from a high hill opposite the protected harbor. Bring comfortable shoes for the climb and a swimsuit for the mandatory swim in the perfect waters of the little beach afterwards.",
+     "caption_pt": "A incomparável beleza de Vernazza vista de uma colina alta em frente ao porto protegido. Traga sapatos confortáveis para a subida e um traje de banho para o mergulho obrigatório nas águas perfeitas da pequena praia depois.",
+     "imgs": [
+      {
+       "img": "italy-07.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154458110179656.avif"
+      }
+     ],
+     "posted": "2016-07-31T09:18:06"
+    },
+    {
+     "place": "Monterosso al Mare",
+     "visit": "2016-07-31",
+     "visitEstimated": true,
+     "caption_es": "Monterosso al Mare, el más septentrional y el más grande de los Cinque Terre, tiene amplias playas de arena y está dividido por un túnel en dos, el pequeño pueblo original donde llega el ferry, y el nuevo pueblo de Fegina, donde está la estación de tren. Me impresionó mucho la enorme cantidad de turistas que llegan a los pequeños pueblos.",
+     "caption_en": "Monterosso al Mare, the northernmost and the largest of the Cinque Terre, has extensive sandy beaches and is divided by a tunnel in two: the original small village where the ferry arrives and the new village of Fegina, where the train station is. I was very impressed by the huge number of tourists coming to the small villages.",
+     "caption_pt": "Monterosso al Mare, o mais ao norte e o maior dos Cinque Terre, tem extensas praias de areia e é dividido por um túnel em duas partes: a pequena vila original onde a balsa chega e a nova vila de Fegina, onde fica a estação de trem. Fiquei muito impressionado com a enorme quantidade de turistas que chegam às pequenas vilas.",
+     "imgs": [
+      {
+       "img": "italy-08.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154458151524656.avif"
+      }
+     ],
+     "posted": "2016-07-31T09:30:19"
+    },
+    {
+     "place": "Portofino",
+     "visit": "2016-08-05",
+     "visitEstimated": true,
+     "caption_es": "El aristocrático pueblo de Portofino, Italia, es un lugar de recreo de príncipes y realeza desde la Edad Media. Es tan hermoso que ha sido replicado muchas veces en diferentes partes del mundo, incluso a escala real y con todos sus detalles.",
+     "caption_en": "The aristocratic village of Portofino, Italy, has been a playground for princes and royalty since the Middle Ages. It is so beautiful that it has been replicated many times in different parts of the world, even at full scale and with all its details.",
+     "caption_pt": "A aristocrática vila de Portofino, Itália, é um lugar de recreio de príncipes e da realeza desde a Idade Média. É tão bonita que foi replicada muitas vezes em diferentes partes do mundo, até mesmo em escala real e com todos os seus detalhes.",
+     "imgs": [
+      {
+       "img": "italy-09.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154472766839656.jpg"
+      }
+     ],
+     "posted": "2016-08-05T12:14:56"
+    },
+    {
+     "place": "Santa Margherita Ligure",
+     "visit": "2016-08-05",
+     "visitEstimated": true,
+     "caption_es": "El reconocido centro turístico de Santa Margherita Ligure, a pocos kilómetros de la costa desde Portofino, es un lugar más terrenal para pasar tus vacaciones que su famoso vecino.",
+     "caption_en": "The renowned tourist resort of Santa Margherita Ligure, a few kilometers down the coast from Portofino, is a more earthly place to spend your holidays than its famous neighbor.",
+     "caption_pt": "O renomado destino turístico de Santa Margherita Ligure, a poucos quilômetros da costa a partir de Portofino, é um lugar mais tranquilo para passar suas férias do que seu famoso vizinho.",
+     "imgs": [
+      {
+       "img": "italy-10.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154473094174656.avif"
+      }
+     ],
+     "posted": "2016-08-05T14:28:07"
+    },
+    {
+     "place": "Genova",
+     "visit": "2016-08-05",
+     "visitEstimated": true,
+     "caption_es": "La última parada del viaje, Génova, \"la Superba\", es la capital de Liguria. Con 1,5 millones de habitantes, es una de las ciudades más grandes de Europa en el mar Mediterráneo y el puerto marítimo más grande de Italia. Uno de los principales centros económicos de Italia, está inscrita en la Lista del Patrimonio Mundial de la UNESCO.",
+     "caption_en": "The last stop on the trip, Genoa, \"la Superba,\" is the capital of Liguria. With 1.5 million people, it is one of Europe's largest cities on the Mediterranean Sea and the largest seaport in Italy. One of Italy's major economic centers, it is inscribed on the UNESCO World Heritage List.",
+     "caption_pt": "A última parada da viagem, Gênova, \"la Superba\", é a capital da Ligúria. Com 1,5 milhão de habitantes, é uma das maiores cidades da Europa no mar Mediterrâneo e o maior porto marítimo da Itália. Um dos principais centros econômicos da Itália, está inscrita na Lista do Patrimônio Mundial da UNESCO.",
+     "imgs": [
+      {
+       "img": "italy-11.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154473109114656.avif"
+      }
+     ],
+     "posted": "2016-08-05T14:38:55"
+    },
+    {
+     "place": "Genova",
+     "visit": "2016-08-05",
+     "visitEstimated": true,
+     "caption_es": "La Marina y el Puerto Viejo, en el puerto de Génova, han traído comercio, intercambio y riqueza a la ciudad durante siglos. La moderna estructura tensil del Gran Bigo, en el paseo marítimo, es un sello distintivo de la actividad portuaria genovesa.",
+     "caption_en": "The Marina and the Old Harbor in the port of Genoa have brought trade, commerce, and wealth to the city for centuries. The modern Great Bigo tensile structure, on the waterfront is a trademark of the Genoese port activity.",
+     "caption_pt": "A Marina e o Porto Velho, no porto de Gênova, trouxeram comércio, negócios e riqueza para a cidade por séculos. A moderna estrutura tensionada do Grande Bigo, na orla, é uma marca registrada da atividade portuária genovesa.",
+     "imgs": [
+      {
+       "img": "italy-12.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10154473148124656.avif"
+      }
+     ],
+     "posted": "2016-08-05T14:53:13"
     }
    ]
   }
@@ -631,6 +811,54 @@
    "lng": 7.31667,
    "src": "facebook",
    "chapter": "france"
+  },
+  "Imperia": {
+   "lat": 43.899119,
+   "lng": 8.00385,
+   "src": "facebook",
+   "chapter": "italy"
+  },
+  "Albenga": {
+   "lat": 44.04875,
+   "lng": 8.21514,
+   "src": "facebook",
+   "chapter": "italy"
+  },
+  "Savona": {
+   "lat": 44.30583,
+   "lng": 8.48364,
+   "src": "facebook",
+   "chapter": "italy"
+  },
+  "Riomaggiore Cinque Terre": {
+   "lat": 44.099731,
+   "lng": 9.739071,
+   "src": "facebook",
+   "chapter": "italy"
+  },
+  "Monterosso al Mare": {
+   "lat": 44.14947,
+   "lng": 9.65474,
+   "src": "facebook",
+   "chapter": "italy"
+  },
+  "Portofino": {
+   "lat": 44.30439,
+   "lng": 9.2071,
+   "src": "facebook",
+   "chapter": "italy"
+  },
+  "Santa Margherita Ligure": {
+   "lat": 44.33581,
+   "lng": 9.21518,
+   "src": "facebook",
+   "chapter": "italy"
+  },
+  "Genova": {
+   "lat": 44.4111,
+   "lng": 8.9328,
+   "src": "facebook",
+   "chapter": "italy"
   }
  }
 }
