@@ -177,5 +177,25 @@
   "dates_en": "Jan 18 – Feb 3, 2018",
   "dates_pt": "18 Jan – 3 Fev, 2018",
   "dates_es": "18 Ene – 3 Feb, 2018"
+ },
+ {
+  "id": "great-britain-2019",
+  "tripId": 8,
+  "folder": "GreatBritain2019",
+  "file": "ig_trips/great-britain-2019.json",
+  "photos": 6,
+  "videos": 0,
+  "countries": [
+   "gb-eng"
+  ],
+  "name_en": "Great Britain 2019",
+  "name_pt": "Grã Britain 2019",
+  "name_es": "Gran Britain 2019",
+  "title_en": "Great Britain 2019 Trip",
+  "title_pt": "Viagem à Grã-Bretanha 2019",
+  "title_es": "Viaje a Gran Bretaña 2019",
+  "dates_en": "Jun 10 – Jun 19, 2019",
+  "dates_pt": "10 Jun – 19 Jun, 2019",
+  "dates_es": "10 Jun – 19 Jun, 2019"
  }
 ]

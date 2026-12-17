@@ -1,0 +1,135 @@
+{
+ "id": "great-britain-2019",
+ "tripId": 8,
+ "folder": "GreatBritain2019",
+ "chapters": [
+  {
+   "slug": "england",
+   "iso": "gb-eng",
+   "name_en": "England",
+   "name_pt": "Inglaterra",
+   "name_es": "Inglaterra",
+   "country_en": "England",
+   "country_pt": "Inglaterra",
+   "country_es": "Inglaterra",
+   "posts": [
+    {
+     "place": "London",
+     "visit": "2019-06-10",
+     "visitEstimated": true,
+     "caption_es": "Ricky Potter, el abuelo, volviendo a Hogwarts.",
+     "caption_en": "Ricky Potter, the grandfather, going back to Hogwarts.",
+     "caption_pt": "Ricky Potter, o avô, voltando para Hogwarts.",
+     "imgs": [
+      {
+       "img": "england-01.webp",
+       "orig": "media/posts/201906/18047526064085031.jpg"
+      }
+     ],
+     "posted": "2019-06-10T14:33:00"
+    },
+    {
+     "place": "York",
+     "visit": "2019-06-12",
+     "visitEstimated": true,
+     "caption_es": "Eboracum para los romanos, Eoforwic para los anglos, Jorvik para los vikingos: la ciudad amurallada de York es la inspiración de Winterfell para George R.R. Martin en Game of Thrones. En la foto, la espectacular catedral.",
+     "caption_en": "Eboracum for the Romans, Eoforwic for the Angles, Jorvik for the Vikings: the walled city of York is the inspiration for Winterfell for George R.R. Martin in Game of Thrones. In the photo, the spectacular cathedral.",
+     "caption_pt": "Eboracum para os romanos, Eoforwic para os anglos, Jorvik para os vikings: a cidade murada de York é a inspiração para Winterfell de George R.R. Martin em Game of Thrones. Na foto, a espetacular catedral.",
+     "imgs": [
+      {
+       "img": "england-02.webp",
+       "orig": "media/posts/201906/18075147706004524.jpg"
+      }
+     ],
+     "posted": "2019-06-12T15:54:00"
+    },
+    {
+     "place": "Stonehenge",
+     "visit": "2019-06-13",
+     "visitEstimated": true,
+     "caption_es": "Stonehenge, 5000 años de misterios. Patrimonio de la Humanidad de la UNESCO.",
+     "caption_en": "Stonehenge: 5,000 years of mysteries. UNESCO World Heritage Site.",
+     "caption_pt": "Stonehenge, 5000 anos de mistérios. Patrimônio da Humanidade da UNESCO.",
+     "imgs": [
+      {
+       "img": "england-03.webp",
+       "orig": "media/posts/201906/18059473405100275.jpg"
+      }
+     ],
+     "posted": "2019-06-13T14:58:00"
+    },
+    {
+     "place": "Cambridge",
+     "visit": "2019-06-14",
+     "visitEstimated": true,
+     "caption_es": "Disertación declarada 'asombrosa' por la cúpula de la St. John's University en Cambridge.",
+     "caption_en": "Dissertation declared 'amazing' by the dome of St. John's University in Cambridge.",
+     "caption_pt": "Dissertação declarada 'incrível' pela cúpula da St. John's University em Cambridge.",
+     "imgs": [
+      {
+       "img": "england-04.webp",
+       "orig": "media/posts/201906/17873401657388032.jpg"
+      }
+     ],
+     "posted": "2019-06-14T14:33:00"
+    },
+    {
+     "place": "London",
+     "visit": "2019-06-17",
+     "visitEstimated": true,
+     "caption_es": "Cumpleaños de luna llena en Londres con Luciana, ¿qué más se puede pedir?",
+     "caption_en": "Full moon birthday in London with Luciana- what more could you ask for?",
+     "caption_pt": "Aniversário de lua cheia em Londres com Luciana, o que mais se pode pedir?",
+     "imgs": [
+      {
+       "img": "england-05.webp",
+       "orig": "media/posts/201906/18043270705156404.jpg"
+      }
+     ],
+     "posted": "2019-06-17T15:52:00"
+    },
+    {
+     "place": "London",
+     "visit": "2019-06-18",
+     "visitEstimated": true,
+     "caption_es": "Siempre se me complica leer la difícil escritura cuneiforme en el British Museum...",
+     "caption_en": "I always find it hard to read the difficult cuneiform writing at the British Museum...",
+     "caption_pt": "Sempre tenho dificuldade para ler a difícil escrita cuneiforme no British Museum...",
+     "imgs": [
+      {
+       "img": "england-06.webp",
+       "orig": "media/posts/201906/17854282366451208.jpg"
+      }
+     ],
+     "posted": "2019-06-18T14:25:00"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "London": {
+   "lat": 51.50015,
+   "lng": -0.12624,
+   "src": "trips.json",
+   "chapter": "england"
+  },
+  "York": {
+   "lat": 53.95763,
+   "lng": -1.08271,
+   "src": "trips.json",
+   "chapter": "england"
+  },
+  "Stonehenge": {
+   "lat": 51.17889,
+   "lng": -1.82611,
+   "src": "trips.json",
+   "chapter": "england"
+  },
+  "Cambridge": {
+   "lat": 52.2,
+   "lng": 0.11667,
+   "src": "trips.json",
+   "chapter": "england"
+  }
+ }
+}
