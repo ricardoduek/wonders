@@ -593,7 +593,7 @@
      "posted": "2016-07-31T09:08:32"
     },
     {
-     "place": "Riomaggiore Cinque Terre",
+     "place": "Vernazza",
      "visit": "2016-07-31",
      "visitEstimated": true,
      "caption_es": "La incomparable belleza de Vernazza desde una colina alta frente al puerto protegido. Trae zapatos cómodos para la subida y un traje de baño para el chapuzón obligatorio en las aguas perfectas de la pequeña playa después.",
@@ -858,6 +858,12 @@
    "lat": 44.4111,
    "lng": 8.9328,
    "src": "facebook",
+   "chapter": "italy"
+  },
+  "Vernazza": {
+   "lat": 44.13494,
+   "lng": 9.68278,
+   "src": "typed",
    "chapter": "italy"
   }
  }
