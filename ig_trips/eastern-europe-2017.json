@@ -16,6 +16,21 @@
     {
      "place": "Dubai",
      "visit": "2017-07-10",
+     "visitEstimated": true,
+     "caption_es": "El gigantesco Airbus A380=800 es el avión más grande del mundo con una capacidad de 644 pasajeros y 30 tripulantes. Tiene 2 pisos, el inferior para nosotros los mortales y el superior con primera clase y business, suites privadas, spa con ducha y camas. Emirates, la aerolínea top que nos está llevando hoy a Dubai en menos de 15 horas, posee 95 en su flota, además de los 47 que ya ordenó y los 155 Boings B777 que vuelan a más de 150 destinos en todos los continentes. En esta joya tecnológica el tiempo se te pasa volando.",
+     "caption_en": "The gigantic Airbus A380=800 is the largest plane in the world with a capacity of 644 passengers and 30 crew members. It has 2 floors, the lower one for us mortals and the upper one with first class and business, private suites, a spa with shower and beds. Emirates, the top airline that's taking us today to Dubai in less than 15 hours, has 95 in its fleet, plus the 47 it has already ordered and the 155 Boeing B777s that fly to more than 150 destinations on every continent. On this technological jewel, time just flies by.",
+     "caption_pt": "O gigantesco Airbus A380=800 é o avião maior do mundo com capacidade para 644 passageiros e 30 tripulantes. Tem 2 andares, o inferior para nós mortais e o superior com primeira classe e executiva, suítes privadas, spa com chuveiro e camas. A Emirates, a companhia aérea top que está nos levando hoje a Dubai em menos de 15 horas, possui 95 em sua frota, além dos 47 que já encomendou e dos 155 Boeings B777 que voam para mais de 150 destinos em todos os continentes. Nesta joia tecnológica o tempo passa voando.",
+     "imgs": [
+      {
+       "img": "united-arab-emirates-04.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155595133094656.jpg"
+      }
+     ],
+     "posted": "2017-07-10T11:22:14"
+    },
+    {
+     "place": "Dubai",
+     "visit": "2017-07-10",
      "visitEstimated": false,
      "caption_es": "El futurista Burj Khalifa en Dubái es el edificio más alto del mundo con sus 830 m de altura. Destruyó numerosos récords al ser concluido en 2010. Tiene 57 ascensores ultrarrápidos, el chic Hotel Armani, residencias, suites corporativas, miradores espectaculares; de noche, se ve aún más impactante que de día.",
      "caption_en": "The futuristic Burj Khalifa in Dubai is the tallest building in the world at 830 m high. It broke numerous records when it was completed in 2010. It has 57 ultra-fast elevators, the chic Armani Hotel, residences, corporate suites, spectacular viewpoints; at night, it looks even more impressive than during the day.",
@@ -99,6 +114,21 @@
       }
      ],
      "posted": "2017-07-13T09:44:01"
+    },
+    {
+     "place": "Saint Petersburg",
+     "visit": "2017-07-18",
+     "visitEstimated": false,
+     "caption_es": "Pintura ultra realista del famoso y a menudo malentendido Zar Ricardovski Luisovich Duekinski I, Gran Zar de Todas las Rusias, frente a la Iglesia del Salvador sobre la sangre derramada en San Petersburgo, Rusia.",
+     "caption_en": "Ultra realistic painting of the famous and often misunderstood Tsar Ricardovski Luisovich Duekinski I, Grand Tsar of All Russias, in front of the Church of the Savior on Spilled Blood in Saint Petersburg, Russia.",
+     "caption_pt": "Pintura ultra realista do famoso e muitas vezes incompreendido Czar Ricardovski Luisovich Duekinski I, Grande Czar de Todas as Rússias, em frente à Igreja do Salvador sobre o Sangue Derramado em São Petersburgo, Rússia.",
+     "imgs": [
+      {
+       "img": "russia-03.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10155727212179656.jpg"
+      }
+     ],
+     "posted": "2017-08-19T16:06:35"
     }
    ]
   },
@@ -340,6 +370,12 @@
    "lng": 24.93545,
    "src": "trips.json",
    "chapter": "finland"
+  },
+  "Saint Petersburg": {
+   "lat": 59.93887,
+   "lng": 30.31585,
+   "src": "picked on the map",
+   "chapter": "russia"
   }
  }
 }
