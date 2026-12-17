@@ -75,7 +75,7 @@
      "visit": "2018-01-21",
      "visitEstimated": true,
      "caption_es": "El centro termolúdico de Caldea, en Andorra, es el mayor spa de Europa. Su fantástica torre de cristal de 80 m es el edificio más alto del país. Nada mejor que venir a relajar los cansados músculos después de un largo día de esquí en sus múltiples piscinas, jacuzzis, saunas y otras originales ocurrencias acuáticas.",
-     "caption_en": "The Caldea thermal leisure center in Andorra is the largest spa in Europe. Its fantastic 80 m glass tower is the tallest building in the country. Nothing better than coming to relax tired muscles after a long day of skiing in its multiple pools, jacuzzis, saunas and other original water attractions.",
+     "caption_en": "The Caldea thermal leisure center in Andorra is the largest spa in Europe. Its fantastic 80 m glass tower is the tallest building in the country. Nothing is better than coming to relax tired muscles after a long day of skiing in its multiple pools, jacuzzis, saunas, and other original water attractions.",
      "caption_pt": "O centro termolúdico de Caldea, em Andorra, é o maior spa da Europa. Sua fantástica torre de vidro de 80 m é o edifício mais alto do país. Nada melhor do que vir relaxar os músculos cansados depois de um longo dia de esqui em suas múltiplas piscinas, jacuzzis, saunas e outras criações aquáticas originais.",
      "imgs": [
       {
@@ -105,8 +105,8 @@
      "visit": "2018-01-23",
      "visitEstimated": true,
      "caption_es": "Andorra la Vella es la pintoresca y pequeña capital de Andorra, la más alta de Europa, a más de 1000 m de altura. Aquí el idioma oficial es el catalán, y en la temporada alta de invierno trabajan más de 8.000 argentinos.",
-     "caption_en": "Andorra la Vella is the picturesque little capital of Andorra, the highest in Europe, at over 1000 m of altitude. Here the official language is Catalan, and during the high winter season more than 8,000 Argentines work here.",
-     "caption_pt": "Andorra la Vella é a pitoresca e pequena capital de Andorra, a mais alta da Europa, a mais de 1000 m de altitude. Aqui o idioma oficial é o catalão, e na alta temporada de inverno trabalham mais de 8.000 argentinos.",
+     "caption_en": "Andorra la Vella is the picturesque little capital of Andorra, the highest in Europe, at over 1000 m in altitude. Here, the official language is Catalan, and during the high winter season, more than 8,000 Argentines work here.",
+     "caption_pt": "Andorra la Vella é a pitoresca e pequena capital de Andorra, a mais alta da Europa, a mais de 1000 m de altitude. Aqui, o idioma oficial é o catalão, e na alta temporada de inverno trabalham mais de 8.000 argentinos.",
      "imgs": [
       {
        "img": "andorra-04.webp",
@@ -132,8 +132,8 @@
      "visit": "2018-01-24",
      "visitEstimated": true,
      "caption_es": "Después de 5 días en Andorra cruzamos los Pirineos para llegar a la maravillosa ciudad fortificada de Carcassonne, en el sur de Francia. Esta ciudad medieval tiene una doble muralla defensiva completa, bastiones, un castillo, una catedral y es Patrimonio cultural de la Humanidad por la UNESCO. Por aquí dicen que es el segundo lugar más visitado de Francia después de París.",
-     "caption_en": "After 5 days in Andorra we crossed the Pyrenees to reach the wonderful fortified city of Carcassonne, in the south of France. This medieval city has a complete double defensive wall, bastions, a castle, a cathedral and is a UNESCO World Heritage Site. Around here they say it's the second most visited place in France after Paris.",
-     "caption_pt": "Depois de 5 dias na Andorra cruzamos os Pirineus para chegar à maravilhosa cidade fortificada de Carcassonne, no sul da França. Esta cidade medieval tem uma dupla muralha defensiva completa, bastiões, um castelo, uma catedral e é Patrimônio Cultural da Humanidade pela UNESCO. Por aqui dizem que é o segundo lugar mais visitado da França depois de Paris.",
+     "caption_en": "After 5 days in Andorra, we crossed the Pyrenees to reach the wonderful fortified city of Carcassonne, in the south of France. This medieval city has a complete double defensive wall, bastions, a castle, and a cathedral, and is a UNESCO World Heritage Site. Around here, they say it's the second most visited place in France after Paris.",
+     "caption_pt": "Depois de 5 dias em Andorra, cruzamos os Pirineus para chegar à maravilhosa cidade fortificada de Carcassonne, no sul da França. Esta cidade medieval tem uma dupla muralha defensiva completa, bastiões, um castelo, uma catedral e é Patrimônio Cultural da Humanidade pela UNESCO. Por aqui dizem que é o segundo lugar mais visitado da França depois de Paris.",
      "imgs": [
       {
        "img": "france-01.webp",
@@ -159,8 +159,8 @@
      "visit": "2018-02-03",
      "visitEstimated": true,
      "caption_es": "La emblemática Mezquita Hassan II en Casablanca, Marruecos, tiene el minarete más alto del mundo con 210 m. La visita guiada de 45 min te explica con lujo de detalles la historia, la arquitectura y las innumerables riquezas decorativas marroquíes incorporadas en la que está considerada la tercera mayor mezquita del mundo.",
-     "caption_en": "The emblematic Hassan II Mosque in Casablanca, Morocco, has the tallest minaret in the world at 210 m. The 45-minute guided tour explains in great detail the history, the architecture and the countless Moroccan decorative riches incorporated into what is considered the third largest mosque in the world.",
-     "caption_pt": "A emblemática Mesquita Hassan II em Casablanca, Marrocos, tem o minarete mais alto do mundo com 210 m. A visita guiada de 45 min explica com riqueza de detalhes a história, a arquitetura e as inúmeras riquezas decorativas marroquinas incorporadas na que é considerada a terceira maior mesquita do mundo.",
+     "caption_en": "The emblematic Hassan II Mosque in Casablanca, Morocco, has the tallest minaret in the world at 210 m. The 45-minute guided tour explains in great detail the history, the architecture, and the countless Moroccan decorative riches incorporated into what is considered the third-largest mosque in the world.",
+     "caption_pt": "A emblemática Mesquita Hassan II em Casablanca, Marrocos, tem o minarete mais alto do mundo, com 210 m. A visita guiada de 45 min explica com riqueza de detalhes a história, a arquitetura e as inúmeras riquezas decorativas marroquinas incorporadas na que é considerada a terceira maior mesquita do mundo.",
      "imgs": [
       {
        "img": "morocco-01.webp",
@@ -208,6 +208,18 @@
    "lng": -7.61138,
    "src": "trips.json",
    "chapter": "morocco"
+  },
+  "Escaldes-Engordany": {
+   "lat": 42.51118,
+   "lng": 1.53799,
+   "src": "facebook",
+   "chapter": "andorra"
+  },
+  "Grandvalira": {
+   "lat": 42.16141,
+   "lng": 1.86013,
+   "src": "facebook",
+   "chapter": "andorra"
   }
  }
 }
