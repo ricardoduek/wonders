@@ -3314,6 +3314,68 @@
       }
     ]
   },
+  "UNITED STATES": {
+    "Fort Myers": [
+      {
+        "file": "united-states_fort-myers.webp"
+      }
+    ],
+    "Key West": [
+      {
+        "file": "united-states_key-west.webp",
+        "caption": {
+          "en": "Harley-Davidson Convention, Key West",
+          "pt": "Convenção da Harley-Davidson, Key West",
+          "es": "Convención de Harley-Davidson, Key West"
+        }
+      }
+    ],
+    "Kissimmee": [
+      {
+        "file": "united-states_kissimmee.webp",
+        "caption": {
+          "en": "Magic Kingdom, Walt Disney World, Kissimmee",
+          "pt": "Magic Kingdom, Walt Disney World, Kissimmee",
+          "es": "Magic Kingdom, Walt Disney World, Kissimmee"
+        }
+      }
+    ],
+    "Marathon": [
+      {
+        "file": "united-states_marathon.webp"
+      }
+    ],
+    "Marco Island": [
+      {
+        "file": "united-states_marco-island.webp"
+      }
+    ],
+    "Miami": [
+      {
+        "file": "united-states_miami.webp",
+        "caption": {
+          "en": "Key Biscayne, Miami",
+          "pt": "Key Biscayne, Miami",
+          "es": "Key Biscayne, Miami"
+        }
+      }
+    ],
+    "Miami Beach": [
+      {
+        "file": "united-states_miami-beach.webp"
+      }
+    ],
+    "Naples": [
+      {
+        "file": "united-states_naples.webp"
+      }
+    ],
+    "Sanibel": [
+      {
+        "file": "united-states_sanibel.webp"
+      }
+    ]
+  },
   "VATICAN CITY": {
     "Vatican City": [
       {
