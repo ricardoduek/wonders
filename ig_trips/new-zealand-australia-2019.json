@@ -1,0 +1,1346 @@
+{
+ "id": "new-zealand-australia-2019",
+ "tripId": 6,
+ "folder": "NewZealandAustralia2019",
+ "chapters": [
+  {
+   "slug": "new-zealand",
+   "iso": "nz",
+   "name_en": "New Zealand",
+   "name_pt": "Nova Zelândia",
+   "name_es": "Nueva Zelanda",
+   "country_en": "New Zealand",
+   "country_pt": "Nova Zelândia",
+   "country_es": "Nueva Zelanda",
+   "posts": [
+    {
+     "place": "Auckland",
+     "visit": "2019-12-18",
+     "visitEstimated": false,
+     "caption_es": "Hermosa Auckland, Nueva Zelanda. (18 de diciembre de 2019)",
+     "caption_en": "Beautiful Auckland, New Zealand. (December 18, 2019)",
+     "caption_pt": "Linda Auckland, Nova Zelândia. (18 de dezembro de 2019)",
+     "imgs": [
+      {
+       "img": "new-zealand-01.webp",
+       "orig": "media/posts/201912/18119683435020797.jpg"
+      }
+     ],
+     "posted": "2019-12-20T11:00:00"
+    },
+    {
+     "place": "Waiheke Island",
+     "visit": "2019-12-19",
+     "visitEstimated": false,
+     "caption_es": "Un día que nunca voy a olvidar en la isla Waiheke, Auckland, Nueva Zelanda.",
+     "caption_en": "A day I will never forget in Waiheke Island, Auckland, New Zealand.",
+     "caption_pt": "Um dia que nunca vou esquecer na ilha Waiheke, Auckland, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-02.webp",
+       "orig": "media/posts/201912/17934395923328500.jpg"
+      }
+     ],
+     "posted": "2019-12-21T18:52:00"
+    },
+    {
+     "place": "Queenstown",
+     "visit": "2019-12-20",
+     "visitEstimated": false,
+     "caption_es": "Top 10 de los lugares más increíbles que he visitado. El lago Wakatipu visto desde el Skyline, Queenstown, Nueva Zelanda.",
+     "caption_en": "Top 10 of the most amazing places I have been to. Lake Wakatipu as seen from the Skyline, Queenstown, New Zealand.",
+     "caption_pt": "Top 10 dos lugares mais incríveis que já visitei. O lago Wakatipu visto do Skyline, Queenstown, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-03.webp",
+       "orig": "media/posts/201912/17884488310463403.jpg"
+      }
+     ],
+     "posted": "2019-12-22T02:11:00"
+    },
+    {
+     "place": "Queenstown",
+     "visit": "2019-12-20",
+     "visitEstimated": false,
+     "caption_es": "Vistas preciosas al atardecer en Queenstown, Nueva Zelanda.",
+     "caption_en": "Gorgeous views at sunset in Queenstown, New Zealand.",
+     "caption_pt": "Vistas lindas ao pôr do sol em Queenstown, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-04.webp",
+       "orig": "media/posts/17848602040785979.jpg"
+      }
+     ],
+     "posted": "2019-12-22T02:21:00"
+    },
+    {
+     "place": "Queenstown",
+     "visit": "2019-12-21",
+     "visitEstimated": false,
+     "caption_es": "La ciudad más austral de mi vida, latitud 45° Sur. Queenstown, Nueva Zelanda.",
+     "caption_en": "The southernmost city in my life, latitude 45° South. Queenstown, New Zealand.",
+     "caption_pt": "A cidade mais ao sul da minha vida, latitude 45° Sul. Queenstown, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-05.webp",
+       "orig": "media/posts/201912/18067052290195237.jpg"
+      }
+     ],
+     "posted": "2019-12-22T02:24:00"
+    },
+    {
+     "place": "Milford Sound",
+     "visit": "2019-12-21",
+     "visitEstimated": false,
+     "caption_es": "Es tan hermoso que dan ganas de llorar. El fiordo incorrectamente llamado Milford Sound, Fiordland, Nueva Zelanda.",
+     "caption_en": "It's so beautiful you want to cry. The fiord incorrectly named Milford Sound, Fiordland, New Zealand.",
+     "caption_pt": "É tão lindo que dá vontade de chorar. O fiorde incorretamente chamado de Milford Sound, Fiordland, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-06.webp",
+       "orig": "media/posts/17870811655527687.jpg"
+      }
+     ],
+     "posted": "2019-12-22T23:50:00"
+    },
+    {
+     "place": "Milford Sound",
+     "visit": "2019-12-21",
+     "visitEstimated": false,
+     "caption_es": "No hay mejor manera de ver los fiordos que sobrevolarlos con un excelente piloto (Anthony, a mi izquierda).",
+     "caption_en": "No better way to see the fiords than flying over them with an excellent pilot (Anthony, on my left).",
+     "caption_pt": "Não há maneira melhor de ver os fiordes do que sobrevoando-os com um excelente piloto (Anthony, à minha esquerda).",
+     "imgs": [
+      {
+       "img": "new-zealand-07.webp",
+       "orig": "media/posts/201912/18009850603268535.jpg"
+      }
+     ],
+     "posted": "2019-12-23T00:00:00"
+    },
+    {
+     "place": "Milford Sound",
+     "visit": "2019-12-21",
+     "visitEstimated": false,
+     "caption_es": "La cascada cae del lago hacia un fiordo. Increíble.",
+     "caption_en": "The waterfall is falling from the lake into a fiord. Amazing.",
+     "caption_pt": "A cachoeira cai do lago para dentro de um fiorde. Incrível.",
+     "imgs": [
+      {
+       "img": "new-zealand-08.webp",
+       "orig": "media/posts/17855303944710393.jpg"
+      }
+     ],
+     "posted": "2019-12-23T00:04:00"
+    },
+    {
+     "place": "Milford Sound",
+     "visit": "2019-12-21",
+     "visitEstimated": false,
+     "caption_es": "La belleza de la Isla Sur de Nueva Zelanda desde el aire.",
+     "caption_en": "The beauty of New Zealand's South Island from the air.",
+     "caption_pt": "A beleza da Ilha Sul da Nova Zelândia vista do ar.",
+     "imgs": [
+      {
+       "img": "new-zealand-video-01.webm",
+       "orig": "media/posts/201912/18120681541020913.mp4",
+       "poster": "new-zealand-video-01.webp"
+      }
+     ],
+     "posted": "2019-12-23T00:12:00"
+    },
+    {
+     "place": "Glenorchy",
+     "visit": "2019-12-22",
+     "visitEstimated": false,
+     "caption_es": "El pintoresco camino hacia Glenorchy (por la izquierda, como en el Reino Unido), Nueva Zelanda.",
+     "caption_en": "The scenic drive to Glenorchy (on the left, like in the UK), New Zealand.",
+     "caption_pt": "O passeio cênico até Glenorchy (pela esquerda, como no Reino Unido), Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-09.webp",
+       "orig": "media/posts/201912/17876609896497292.jpg"
+      }
+     ],
+     "posted": "2019-12-24T12:54:00"
+    },
+    {
+     "place": "Glenorchy",
+     "visit": "2019-12-22",
+     "visitEstimated": false,
+     "caption_es": "Feliz Navidad a todos mis amigos alrededor del mundo. Sean felices, disfruten cada día, sonrían más. Mis mejores deseos desde Nueva Zelanda.",
+     "caption_en": "Merry Christmas to all my friends around the world. Be happy, enjoy every day, smile more. Best wishes from New Zealand.",
+     "caption_pt": "Feliz Natal a todos os meus amigos ao redor do mundo. Sejam felizes, aproveitem cada dia, sorriam mais. Meus melhores votos desde a Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-10.webp",
+       "orig": "media/posts/201912/17978391733293698.jpg"
+      }
+     ],
+     "posted": "2019-12-24T13:20:00"
+    },
+    {
+     "place": "Wellington",
+     "visit": "2019-12-22",
+     "visitEstimated": false,
+     "caption_es": "Estos son el Beehive y los edificios del Parlamento en Wellington, la ciudad capital de Nueva Zelanda.",
+     "caption_en": "These are the Beehive and the Parliament Buildings in Wellington, the capital city of New Zealand.",
+     "caption_pt": "Estes são o Beehive e os edifícios do Parlamento em Wellington, a cidade capital da Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-11.webp",
+       "orig": "media/posts/201912/18121337293050644.jpg"
+      }
+     ],
+     "posted": "2019-12-25T14:19:00"
+    },
+    {
+     "place": "Wellington",
+     "visit": "2019-12-23",
+     "visitEstimated": false,
+     "caption_es": "Museo Te Papa Tongarewa o \"nuestro contenedor de cosas y personas preciadas que brotan de la madre tierra aquí en Nueva Zelanda\". El idioma maorí es increíble.",
+     "caption_en": "Museum Te Papa Tongarewa or \"our container of treasured things and people that spring from mother earth here in New Zealand\". Maori language is amazing.",
+     "caption_pt": "Museu Te Papa Tongarewa ou \"nosso recipiente de coisas e pessoas preciosas que brotam da mãe terra aqui na Nova Zelândia\". A língua maori é incrível.",
+     "imgs": [
+      {
+       "img": "new-zealand-12.webp",
+       "orig": "media/posts/201912/18076267936165420.jpg"
+      }
+     ],
+     "posted": "2019-12-25T14:27:00"
+    },
+    {
+     "place": "Wellington",
+     "visit": "2019-12-23",
+     "visitEstimated": false,
+     "caption_es": "Wellington es la capital más austral del mundo y la ciudad más ventosa del planeta.",
+     "caption_en": "Wellington is the world's southernmost capital and the windiest city on the planet.",
+     "caption_pt": "Wellington é a capital mais austral do mundo e a cidade mais ventosa do planeta.",
+     "imgs": [
+      {
+       "img": "new-zealand-13.webp",
+       "orig": "media/posts/17855545912706537.jpg"
+      }
+     ],
+     "posted": "2019-12-25T14:32:00"
+    },
+    {
+     "place": "Rotorua",
+     "visit": "2020-01-16",
+     "visitEstimated": true,
+     "caption_es": "La increíble piscina de champán burbujeante y colorida en el parque volcánico de Wai-O-Tapu, Rotorua, Nueva Zelanda.",
+     "caption_en": "The incredible bubbling and colorful champagne pool in the volcanic park of Wai-O-Tapu, Rotorua, New Zealand.",
+     "caption_pt": "A incrível piscina de champanhe borbulhante e colorida no parque vulcânico de Wai-O-Tapu, Rotorua, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-14.webp",
+       "orig": "media/posts/17870229184567289.jpg"
+      }
+     ],
+     "posted": "2020-01-16T17:02:00"
+    },
+    {
+     "place": "Rotorua",
+     "visit": "2020-01-16",
+     "visitEstimated": true,
+     "caption_es": "Montando un gecko en el increíble Wai-O-Tapu Thermal Wonderland, Rotorua, Nueva Zelanda.",
+     "caption_en": "Riding a gecko in the amazing Wai-O-Tapu Thermal Wonderland, Rotorua, New Zealand.",
+     "caption_pt": "Montando um gecko no incrível Wai-O-Tapu Thermal Wonderland, Rotorua, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-15.webp",
+       "orig": "media/posts/202001/17858524612694949.jpg"
+      }
+     ],
+     "posted": "2020-01-16T17:05:00"
+    },
+    {
+     "place": "Rotorua",
+     "visit": "2020-01-16",
+     "visitEstimated": true,
+     "caption_es": "Los hermosos colores de los lagos volcánicos, Wai-O-Tapu Thermal Wonderland, Rotorua, Nueva Zelanda.",
+     "caption_en": "The beautiful colors of the volcanic lakes, Wai-O-Tapu Thermal Wonderland, Rotorua, New Zealand.",
+     "caption_pt": "As belas cores dos lagos vulcânicos, Wai-O-Tapu Thermal Wonderland, Rotorua, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-16.webp",
+       "orig": "media/posts/202001/18019329067262633.jpg"
+      }
+     ],
+     "posted": "2020-01-16T17:08:00"
+    },
+    {
+     "place": "Rotorua",
+     "visit": "2020-01-16",
+     "visitEstimated": true,
+     "caption_es": "Amor volcánico en Waimangu Volcanic Valley, Rotorua, Nueva Zelanda.",
+     "caption_en": "Volcanic love in Waimangu Volcanic Valley, Rotorua, New Zealand.",
+     "caption_pt": "Amor vulcânico em Waimangu Volcanic Valley, Rotorua, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-17.webp",
+       "orig": "media/posts/202001/17859963781673625.jpg"
+      }
+     ],
+     "posted": "2020-01-16T17:11:00"
+    },
+    {
+     "place": "Rotorua",
+     "visit": "2020-01-16",
+     "visitEstimated": true,
+     "caption_es": "El parque geotérmico más joven del mundo, Waimangu Volcanic Valley, Rotorua, Nueva Zelanda.",
+     "caption_en": "The youngest geothermal park in the world, Waimangu Volcanic Valley, Rotorua, New Zealand.",
+     "caption_pt": "O parque geotérmico mais jovem do mundo, Waimangu Volcanic Valley, Rotorua, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-18.webp",
+       "orig": "media/posts/17878401538514140.jpg"
+      }
+     ],
+     "posted": "2020-01-16T17:14:00"
+    },
+    {
+     "place": "Rotorua",
+     "visit": "2020-01-16",
+     "visitEstimated": true,
+     "caption_es": "Una gran caminata entre increíbles géiseres volcánicos, lagos, piscinas de barro y cuevas sulfúricas en Waimangu Volcanic Valley, Rotorua, Nueva Zelanda.",
+     "caption_en": "A great walk among unbelievable volcanic geysers, lakes, mud pools and sulphuric caves in Waimangu Volcanic Valley, Rotorua, New Zealand.",
+     "caption_pt": "Uma ótima caminhada entre incríveis gêiseres vulcânicos, lagos, piscinas de lama e cavernas sulfúricas em Waimangu Volcanic Valley, Rotorua, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-19.webp",
+       "orig": "media/posts/17852928319788088.jpg"
+      }
+     ],
+     "posted": "2020-01-16T17:17:00"
+    },
+    {
+     "place": "Matamata",
+     "visit": "2020-01-17",
+     "visitEstimated": true,
+     "caption_es": "Para rematar nuestro viaje, lo terminamos visitando la casa de Bilbo y Frodo en Hobbiton, La Comarca, la Tierra Media, o Nueva Zelanda.",
+     "caption_en": "To top off our trip, we finish it by visiting the house of Bilbo and Frodo in Hobbiton, The Shire, Middle Earth, or New Zealand.",
+     "caption_pt": "Para coroar nossa viagem, a encerramos visitando a casa de Bilbo e Frodo em Hobbiton, O Condado, a Terra Média, ou Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-20.webp",
+       "orig": "media/posts/17868427531596994.jpg"
+      }
+     ],
+     "posted": "2020-01-17T14:38:00"
+    },
+    {
+     "place": "Matamata",
+     "visit": "2020-01-17",
+     "visitEstimated": true,
+     "caption_es": "Confieso que lloré como un bebé cuando llegué aquí a Hobbiton. Es tan hermoso y emotivo.",
+     "caption_en": "I confess I cried like a baby when I got here in Hobbiton. It's so beautiful and emotional.",
+     "caption_pt": "Confesso que chorei feito um bebê quando cheguei aqui em Hobbiton. É tão lindo e emocionante.",
+     "imgs": [
+      {
+       "img": "new-zealand-21.webp",
+       "orig": "media/posts/18090786277143244.jpg"
+      }
+     ],
+     "posted": "2020-01-17T14:43:00"
+    },
+    {
+     "place": "Matamata",
+     "visit": "2020-01-17",
+     "visitEstimated": true,
+     "caption_es": "Hobbiton, La Comarca, la Tierra Media, Nueva Zelanda.",
+     "caption_en": "Hobbiton, The Shire, Middle Earth, New Zealand.",
+     "caption_pt": "Hobbiton, O Condado, a Terra Média, Nova Zelândia.",
+     "imgs": [
+      {
+       "img": "new-zealand-22.webp",
+       "orig": "media/posts/202001/17848589221849985.jpg"
+      }
+     ],
+     "posted": "2020-01-17T14:47:00"
+    }
+   ]
+  },
+  {
+   "slug": "australia",
+   "iso": "au",
+   "name_en": "Australia",
+   "name_pt": "Austrália",
+   "name_es": "Australia",
+   "country_en": "Australia",
+   "country_pt": "Austrália",
+   "country_es": "Australia",
+   "posts": [
+    {
+     "place": "Melbourne",
+     "visit": "2019-12-24",
+     "visitEstimated": false,
+     "caption_es": "Finalmente estamos en Australia por primera vez. Empezando con la maravillosa ciudad de Melbourne.",
+     "caption_en": "We are finally in Australia for the first time. Starting with the wonderful city of Melbourne.",
+     "caption_pt": "Finalmente estamos na Austrália pela primeira vez. Começando com a maravilhosa cidade de Melbourne.",
+     "imgs": [
+      {
+       "img": "australia-01.webp",
+       "orig": "media/posts/201912/18031199251246671.jpg"
+      }
+     ],
+     "posted": "2019-12-26T15:01:00"
+    },
+    {
+     "place": "Melbourne",
+     "visit": "2019-12-24",
+     "visitEstimated": false,
+     "caption_es": "Celebración de Navidad frente al Ayuntamiento, Melbourne.",
+     "caption_en": "Christmas celebration in front of the Town Hall, Melbourne.",
+     "caption_pt": "Celebração de Natal em frente à Prefeitura, Melbourne.",
+     "imgs": [
+      {
+       "img": "australia-02.webp",
+       "orig": "media/posts/17844260953890286.jpg"
+      }
+     ],
+     "posted": "2019-12-29T03:40:00"
+    },
+    {
+     "place": "Melbourne",
+     "visit": "2019-12-25",
+     "visitEstimated": false,
+     "caption_es": "Momentos maravillosos caminando por el South Wharf Promenade, Melbourne.",
+     "caption_en": "Wonderful times walking around the South Wharf Promenade, Melbourne.",
+     "caption_pt": "Momentos maravilhosos caminhando pelo South Wharf Promenade, Melbourne.",
+     "imgs": [
+      {
+       "img": "australia-03.webp",
+       "orig": "media/posts/17942162578321598.jpg"
+      }
+     ],
+     "posted": "2019-12-29T03:45:00"
+    },
+    {
+     "place": "Brighton",
+     "visit": "2019-12-26",
+     "visitEstimated": false,
+     "caption_es": "Las famosas casetas de baño coloridas de Brighton.",
+     "caption_en": "The famous colorful bathing boxes of Brighton.",
+     "caption_pt": "As famosas casinhas de banho coloridas de Brighton.",
+     "imgs": [
+      {
+       "img": "australia-04.webp",
+       "orig": "media/posts/18011300521268472.jpg"
+      }
+     ],
+     "posted": "2019-12-29T03:50:00"
+    },
+    {
+     "place": "Warburton",
+     "visit": "2019-12-27",
+     "visitEstimated": false,
+     "caption_es": "Helen & Joey Estate Winery, Yarra Valley, Australia.",
+     "caption_en": "Helen & Joey Estate Winery, Yarra Valley, Australia.",
+     "caption_pt": "Helen & Joey Estate Winery, Yarra Valley, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-05.webp",
+       "orig": "media/posts/18124673218029331.jpg"
+      }
+     ],
+     "posted": "2019-12-29T03:54:00"
+    },
+    {
+     "place": "Melbourne",
+     "visit": "2019-12-29",
+     "visitEstimated": true,
+     "caption_es": "Pingüinos regresando a casa al atardecer en el Rompeolas de St. Kilda, Australia.",
+     "caption_en": "Penguins coming back home at sunset in the St. Kilda Breakwater, Australia.",
+     "caption_pt": "Pinguins voltando para casa ao pôr do sol no Quebra-mar de St. Kilda, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-47.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10158021057994656.jpg"
+      }
+     ],
+     "posted": "2019-12-29T09:00:58"
+    },
+    {
+     "place": "Aireys Inlet",
+     "visit": "2019-12-28",
+     "visitEstimated": false,
+     "caption_es": "Aireys Inlet, una de las muchas hermosas paradas a lo largo de la exquisita Great Ocean Road, Australia.",
+     "caption_en": "Aireys Inlet, one of the many beautiful stops along the exquisite Great Ocean Road, Australia.",
+     "caption_pt": "Aireys Inlet, uma das muitas belas paradas ao longo da requintada Great Ocean Road, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-06.webp",
+       "orig": "media/posts/17849863555798728.jpg"
+      }
+     ],
+     "posted": "2019-12-30T03:34:00"
+    },
+    {
+     "place": "The Twelve Apostles",
+     "visit": "2019-12-28",
+     "visitEstimated": false,
+     "caption_es": "Increíbles formaciones rocosas en Gibson Steps, Great Ocean Road, Australia.",
+     "caption_en": "Amazing rock formations at Gibson Steps, Great Ocean Road, Australia.",
+     "caption_pt": "Incríveis formações rochosas em Gibson Steps, Great Ocean Road, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-07.webp",
+       "orig": "media/posts/201912/18121270798011824.jpg"
+      }
+     ],
+     "posted": "2019-12-30T03:42:00"
+    },
+    {
+     "place": "The Twelve Apostles",
+     "visit": "2019-12-28",
+     "visitEstimated": false,
+     "caption_es": "Nada de lo que hayas leído o visto antes te prepara para la grandiosidad de los 12 Apóstoles, Great Ocean Road, Australia.",
+     "caption_en": "Nothing you have read or seen before prepares you for the awesomeness of the 12 Apostles, Great Ocean Road, Australia.",
+     "caption_pt": "Nada do que você tenha lido ou visto antes te prepara para a grandiosidade dos 12 Apóstolos, Great Ocean Road, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-08.webp",
+       "orig": "media/posts/201912/17882574040481799.jpg"
+      }
+     ],
+     "posted": "2019-12-30T03:50:00"
+    },
+    {
+     "place": "The Twelve Apostles",
+     "visit": "2019-12-28",
+     "visitEstimated": false,
+     "caption_es": "Las fotos no pueden transmitir lo increíble que es esto, simplemente tienes que venir aquí. Twelve Apostles, Australia.",
+     "caption_en": "Pictures can't tell you how amazing this is, you'll just have to come here . Twelve Apostles, Australia.",
+     "caption_pt": "As fotos não conseguem transmitir o quão incrível isso é, você simplesmente precisa vir aqui. Twelve Apostles, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-09.webp",
+       "orig": "media/posts/17853110131730997.jpg"
+      }
+     ],
+     "posted": "2019-12-30T03:53:00"
+    },
+    {
+     "place": "The Twelve Apostles",
+     "visit": "2019-12-28",
+     "visitEstimated": false,
+     "caption_es": "La felicidad está hecha de momentos y lugares como este. Twelve Apostles, Australia.",
+     "caption_en": "Happiness is made of moments and places like this. Twelve Apostles, Australia.",
+     "caption_pt": "A felicidade é feita de momentos e lugares como este. Twelve Apostles, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-10.webp",
+       "orig": "media/posts/201912/17856127813708361.jpg"
+      }
+     ],
+     "posted": "2019-12-30T03:56:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2019-12-31",
+     "visitEstimated": true,
+     "caption_es": "Feliz Año Nuevo 2020 desde Sídney, Australia. Mega celebración y fuegos artificiales vistos desde el Jardín Botánico.",
+     "caption_en": "Happy New Year 2020 from Sydney, Australia. Mega celebration and fireworks as seen from the Botanical Gardens.",
+     "caption_pt": "Feliz Ano Novo 2020 de Sydney, Austrália. Mega celebração e fogos de artifício vistos do Jardim Botânico.",
+     "imgs": [
+      {
+       "img": "australia-video-01.webm",
+       "orig": "media/posts/201912/17863675150608421.mp4",
+       "poster": "australia-video-01.webp"
+      }
+     ],
+     "posted": "2019-12-31T06:46:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2019-12-31",
+     "visitEstimated": true,
+     "caption_es": "Feliz Año Nuevo 2020 para todos mis amigos desde Sídney, Australia.",
+     "caption_en": "Happy New Year 2020 to all of my friends from Sydney, Australia.",
+     "caption_pt": "Feliz Ano Novo 2020 para todos os meus amigos de Sydney, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-11.webp",
+       "orig": "media/posts/18122294899039453.jpg"
+      }
+     ],
+     "posted": "2019-12-31T06:49:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-01",
+     "visitEstimated": true,
+     "caption_es": "Taronga Sídney, el zoológico con la mejor vista.",
+     "caption_en": "Taronga Sydney, the zoo with the best view.",
+     "caption_pt": "Taronga Sydney, o zoológico com a melhor vista.",
+     "imgs": [
+      {
+       "img": "australia-12.webp",
+       "orig": "media/posts/17932071259340556.jpg"
+      }
+     ],
+     "posted": "2020-01-01T03:37:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-01",
+     "visitEstimated": true,
+     "caption_es": "La Ópera de Sídney, uno de los edificios más famosos y distintivos del mundo.",
+     "caption_en": "The Sydney Opera House, one of the most famous and distinctive buildings in the world.",
+     "caption_pt": "A Ópera de Sydney, um dos edifícios mais famosos e distintos do mundo.",
+     "imgs": [
+      {
+       "img": "australia-13.webp",
+       "orig": "media/posts/18019550485247456.jpg"
+      }
+     ],
+     "posted": "2020-01-01T03:43:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-01",
+     "visitEstimated": true,
+     "caption_es": "Circular Quay, la puerta de entrada a Sídney, es el corazón palpitante de la ciudad.",
+     "caption_en": "Circular Quay, the gateway to Sydney, is the beating heart of the city.",
+     "caption_pt": "Circular Quay, a porta de entrada para Sydney, é o coração pulsante da cidade.",
+     "imgs": [
+      {
+       "img": "australia-14.webp",
+       "orig": "media/posts/18088993558137154.jpg"
+      }
+     ],
+     "posted": "2020-01-01T03:47:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-02",
+     "visitEstimated": true,
+     "caption_es": "La mundialmente famosa playa de Bondi, a 7 km al este de Sídney, Australia.",
+     "caption_en": "The world renowned Bondi Beach, 7km. east of Sydney, Australia.",
+     "caption_pt": "A mundialmente famosa praia de Bondi, a 7 km a leste de Sydney, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-15.webp",
+       "orig": "media/posts/18037717792224611.jpg"
+      }
+     ],
+     "posted": "2020-01-02T04:42:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-02",
+     "visitEstimated": true,
+     "caption_es": "Hermoso contraste de colores en Bronte Beach, Sídney, Australia.",
+     "caption_en": "Beautiful contrast of colors in Bronte Beach, Sydney, Australia.",
+     "caption_pt": "Belo contraste de cores em Bronte Beach, Sydney, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-16.webp",
+       "orig": "media/posts/202001/17852120461752648.jpg"
+      }
+     ],
+     "posted": "2020-01-02T04:51:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-02",
+     "visitEstimated": true,
+     "caption_es": "La icónica Sydney Opera House de noche.",
+     "caption_en": "The iconic Sydney Opera House by night.",
+     "caption_pt": "A icônica Sydney Opera House à noite.",
+     "imgs": [
+      {
+       "img": "australia-17.webp",
+       "orig": "media/posts/202001/17888108032458293.jpg"
+      }
+     ],
+     "posted": "2020-01-02T04:59:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-02",
+     "visitEstimated": true,
+     "caption_es": "El Sydney Harbour Bridge y la Opera House de noche.",
+     "caption_en": "Sydney Harbour Bridge and the Opera House by night.",
+     "caption_pt": "Sydney Harbour Bridge e a Opera House à noite.",
+     "imgs": [
+      {
+       "img": "australia-18.webp",
+       "orig": "media/posts/17865702376605389.jpg"
+      }
+     ],
+     "posted": "2020-01-02T05:01:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-02",
+     "visitEstimated": false,
+     "caption_es": "Escalar el Sydney Harbour Bridge ha sido una de las mejores experiencias de mi vida.",
+     "caption_en": "Climbing the Sydney Harbour Bridge has been one of the best experiences of my life.",
+     "caption_pt": "Escalar a Sydney Harbour Bridge foi uma das melhores experiências da minha vida.",
+     "imgs": [
+      {
+       "img": "australia-19.webp",
+       "orig": "media/posts/18081070297158816.jpg"
+      }
+     ],
+     "posted": "2020-01-03T04:35:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-02",
+     "visitEstimated": false,
+     "caption_es": "Vistas geniales a 143m sobre las aguas de Sydney Harbour. Nos unimos a los 4.2 millones de escaladores desde 1998.",
+     "caption_en": "Cool looks at 143m above the waters of Sydney Harbour. We joined the 4.2 million climbers since 1998.",
+     "caption_pt": "Visuais incríveis a 143m acima das águas de Sydney Harbour. Nos juntamos aos 4,2 milhões de escaladores desde 1998.",
+     "imgs": [
+      {
+       "img": "australia-20.webp",
+       "orig": "media/posts/17848485133817835.jpg"
+      }
+     ],
+     "posted": "2020-01-03T04:43:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-02",
+     "visitEstimated": false,
+     "caption_es": "Baile de la victoria en la cima del Sydney Harbour Bridge con Luciana y Gabriel.",
+     "caption_en": "Victory dance at the top of the Sydney Harbour Bridge with Luciana and Gabriel.",
+     "caption_pt": "Dança da vitória no topo da Sydney Harbour Bridge com Luciana e Gabriel.",
+     "imgs": [
+      {
+       "img": "australia-video-02.webm",
+       "orig": "media/posts/202001/18087745318187831.mp4",
+       "poster": "australia-video-02.webp"
+      }
+     ],
+     "posted": "2020-01-03T04:48:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-03",
+     "visitEstimated": true,
+     "caption_es": "Grandes vistas en el muelle de Circular Quay, Sídney, Australia.",
+     "caption_en": "Great views at the wharf of Circular Quay, Sydney, Australia.",
+     "caption_pt": "Vistas incríveis no cais de Circular Quay, Sydney, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-21.webp",
+       "orig": "media/posts/17928707953348359.jpg"
+      }
+     ],
+     "posted": "2020-01-03T04:52:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-04",
+     "visitEstimated": true,
+     "caption_es": "Video alrededor del finalista de las 7 Nuevas Maravillas del Mundo. Patrimonio de la Humanidad por la Unesco desde 2007.",
+     "caption_en": "Video around the finalist of the 7 New Wonders of the World. Unesco World Heritage Site since 2007.",
+     "caption_pt": "Vídeo ao redor do finalista das 7 Novas Maravilhas do Mundo. Patrimônio Mundial da Unesco desde 2007.",
+     "imgs": [
+      {
+       "img": "australia-video-03.webm",
+       "orig": "media/posts/202001/17857957966681846.mp4",
+       "poster": "australia-video-03.webp"
+      }
+     ],
+     "posted": "2020-01-04T04:28:00"
+    },
+    {
+     "place": "Manly",
+     "visit": "2020-01-04",
+     "visitEstimated": true,
+     "caption_es": "Día caluroso en la playa de Shelly Beach, Manly, Australia.",
+     "caption_en": "Hot day at the beach in Shelly Beach, Manly, Australia.",
+     "caption_pt": "Dia quente na praia de Shelly Beach, Manly, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-22.webp",
+       "orig": "media/posts/18086569864190693.jpg"
+      }
+     ],
+     "posted": "2020-01-04T04:31:00"
+    },
+    {
+     "place": "Manly",
+     "visit": "2020-01-04",
+     "visitEstimated": true,
+     "caption_es": "Un día soleado en la famosa y concurrida Manly Beach.",
+     "caption_en": "A sunny day at the famous and crowded Manly Beach.",
+     "caption_pt": "Um dia ensolarado na famosa e movimentada Manly Beach.",
+     "imgs": [
+      {
+       "img": "australia-23.webp",
+       "orig": "media/posts/202001/17867410855586366.jpg"
+      }
+     ],
+     "posted": "2020-01-04T04:35:00"
+    },
+    {
+     "place": "Manly",
+     "visit": "2020-01-04",
+     "visitEstimated": true,
+     "caption_es": "Algo que no se ve muy a menudo: se avistó un tiburón y todos salieron del agua en un minuto. Manly Beach (la entrada al agua) quedó cerrada por el día.",
+     "caption_en": "Something you don't see very often: a shark was sighted and everyone was out of the water in one minute. Manly Beach (entering the water) was closed for the day.",
+     "caption_pt": "Algo que não se vê com muita frequência: um tubarão foi avistado e todos saíram da água em um minuto. Manly Beach (a entrada na água) ficou fechada pelo dia.",
+     "imgs": [
+      {
+       "img": "australia-24.webp",
+       "orig": "media/posts/202001/18050505379207818.jpg"
+      }
+     ],
+     "posted": "2020-01-04T04:40:00"
+    },
+    {
+     "place": "Sydney",
+     "visit": "2020-01-04",
+     "visitEstimated": true,
+     "caption_es": "Último día en Darling Harbour, Sídney.",
+     "caption_en": "Last day in Darling Harbour, Sydney.",
+     "caption_pt": "Último dia em Darling Harbour, Sydney.",
+     "imgs": [
+      {
+       "img": "australia-25.webp",
+       "orig": "media/posts/202001/18089431210191363.jpg"
+      }
+     ],
+     "posted": "2020-01-04T04:42:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-05",
+     "visitEstimated": true,
+     "caption_es": "Hoy volamos 2000km hasta Cairns, en el estado de Queensland, al norte de Australia. Esta es la puerta de entrada a la fabulosa Gran Barrera de Coral.",
+     "caption_en": "Today we flew 2000km to Cairns, in the state of Queensland, north of Australia. This is the gateway to the fabulous Great Barrier Reef.",
+     "caption_pt": "Hoje voamos 2000km até Cairns, no estado de Queensland, ao norte da Austrália. Esta é a porta de entrada para a fabulosa Grande Barreira de Corais.",
+     "imgs": [
+      {
+       "img": "australia-26.webp",
+       "orig": "media/posts/202001/18012018733270975.jpg"
+      }
+     ],
+     "posted": "2020-01-05T05:13:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-05",
+     "visitEstimated": true,
+     "caption_es": "La fantástica Cairns Esplanade, un megaproyecto que cuenta con un anfiteatro al aire libre, una gran laguna artificial de arena para nadar, áreas verdes para picnic, senderos para caminar, parrillas públicas, juegos infantiles, tiendas y restaurantes.",
+     "caption_en": "The fantastic Cairns Esplanade, a megaproject featuring an outdoor amphitheatre, a large sandy swimming lagoon, grassy picnic areas, walking tracks, public barbeques, children's playgrounds, shops and restaurants.",
+     "caption_pt": "A fantástica Cairns Esplanade, um megaprojeto com um anfiteatro ao ar livre, uma grande lagoa de areia para nadar, áreas verdes para piquenique, trilhas para caminhada, churrasqueiras públicas, playgrounds infantis, lojas e restaurantes.",
+     "imgs": [
+      {
+       "img": "australia-27.webp",
+       "orig": "media/posts/202001/17859296743664185.jpg"
+      }
+     ],
+     "posted": "2020-01-05T05:36:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-05",
+     "visitEstimated": true,
+     "caption_es": "Cuando estás en Cairns, comer una deliciosa montaña de mariscos es obligatorio.",
+     "caption_en": "When you are in Cairns, having a delicious mountain of seafood is a must.",
+     "caption_pt": "Quando você está em Cairns, comer uma deliciosa montanha de frutos do mar é obrigatório.",
+     "imgs": [
+      {
+       "img": "australia-48.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10158042570139656.jpg"
+      }
+     ],
+     "posted": "2020-01-05T10:19:30"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-06",
+     "visitEstimated": true,
+     "caption_es": "Extraordinario vuelo en helicóptero hasta Hastings Reef para un nado inolvidable en una de las 7 Maravillas del Mundo Natural, la Gran Barrera de Coral, Australia.",
+     "caption_en": "Extraordinary helicopter flight to Hastings Reef for an unforgettable swim in one of the 7 Wonders of the Natural World, the Great Barrier Reef, Australia.",
+     "caption_pt": "Extraordinário voo de helicóptero até Hastings Reef para um mergulho inesquecível em uma das 7 Maravilhas do Mundo Natural, a Grande Barreira de Corais, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-28.webp",
+       "orig": "media/posts/18036063610240646.jpg"
+      }
+     ],
+     "posted": "2020-01-06T05:20:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-06",
+     "visitEstimated": true,
+     "caption_es": "Revisando las comunicaciones en el vuelo en helicóptero hacia la Gran Barrera de Coral.",
+     "caption_en": "Checking coms in the helicopter ride to the Great Barrier Reef.",
+     "caption_pt": "Checando as comunicações no voo de helicóptero até a Grande Barreira de Corais.",
+     "imgs": [
+      {
+       "img": "australia-29.webp",
+       "orig": "media/posts/202001/17904001483409722.jpg"
+      }
+     ],
+     "posted": "2020-01-06T05:30:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-06",
+     "visitEstimated": true,
+     "caption_es": "El Hastings Reef visto desde el aire. Parque Marino de la Gran Barrera de Coral.",
+     "caption_en": "The Hastings Reef as seen from the air. Great Barrier Reef Marine Park.",
+     "caption_pt": "O Hastings Reef visto do alto. Parque Marinho da Grande Barreira de Corais.",
+     "imgs": [
+      {
+       "img": "australia-30.webp",
+       "orig": "media/posts/17846324104859561.jpg"
+      }
+     ],
+     "posted": "2020-01-06T05:33:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-06",
+     "visitEstimated": true,
+     "caption_es": "Los increíbles colores de la Gran Barrera de Coral vistos desde el aire.",
+     "caption_en": "The incredible colors of the Great Barrier Reef from the air.",
+     "caption_pt": "As incríveis cores da Grande Barreira de Corais vistas do alto.",
+     "imgs": [
+      {
+       "img": "australia-video-04.webm",
+       "orig": "media/posts/17921760691366599.mp4",
+       "poster": "australia-video-04.webp"
+      }
+     ],
+     "posted": "2020-01-06T05:41:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-06",
+     "visitEstimated": true,
+     "caption_es": "No se necesita mucho espacio para aterrizar un helicóptero en las aguas de la Gran Barrera de Coral.",
+     "caption_en": "It doesn't take much space to land a helicopter on the waters of the Great Barrier Reef.",
+     "caption_pt": "Não é preciso muito espaço para pousar um helicóptero nas águas da Grande Barreira de Coral.",
+     "imgs": [
+      {
+       "img": "australia-31.webp",
+       "orig": "media/posts/202001/18019171675254302.jpg"
+      }
+     ],
+     "posted": "2020-01-06T05:45:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-07",
+     "visitEstimated": false,
+     "caption_es": "Aquaman, Luciana y Gabriel posando después de una experiencia increíble con el coral. Gran Barrera de Coral, Australia.",
+     "caption_en": "Aquaman, Luciana and Gabriel posing after an amazing coral experience. Great Barrier Reef, Australia.",
+     "caption_pt": "Aquaman, Luciana e Gabriel posando depois de uma experiência incrível com o coral. Grande Barreira de Coral, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-32.webp",
+       "orig": "media/posts/18072462868172400.jpg"
+      }
+     ],
+     "posted": "2020-01-06T15:11:00"
+    },
+    {
+     "place": "Cairns",
+     "visit": "2020-01-07",
+     "visitEstimated": false,
+     "caption_es": "Hacer snorkel hoy en el Moore Reef fue una de mis diez experiencias favoritas de todos los tiempos. Gran Barrera de Coral, Australia.",
+     "caption_en": "Snorkeling in the Moore Reef today was one of my top ten favorite experiences ever. Great Barrier Reef, Australia.",
+     "caption_pt": "Fazer snorkel hoje no Moore Reef foi uma das minhas dez experiências favoritas de todos os tempos. Grande Barreira de Coral, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-33.webp",
+       "orig": "media/posts/17845571521894713.jpg"
+      }
+     ],
+     "posted": "2020-01-07T04:18:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-08",
+     "visitEstimated": false,
+     "caption_es": "Ayer fue un día completo de tenis aquí en Brisbane. Doble función, mi primer torneo WTA y la nueva ATP Cup: Francia vs. Sudáfrica.",
+     "caption_en": "Yesterday was a full tennis day here in Brisbane. Double feature, my first WTA tournament and the new ATP Cup: France vs. South Africa.",
+     "caption_pt": "Ontem foi um dia completo de tênis aqui em Brisbane. Sessão dupla, meu primeiro torneio WTA e a nova ATP Cup: França vs. África do Sul.",
+     "imgs": [
+      {
+       "img": "australia-34.webp",
+       "orig": "media/posts/202001/17842518880925073.jpg"
+      }
+     ],
+     "posted": "2020-01-09T04:15:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-08",
+     "visitEstimated": false,
+     "caption_es": "Con el sudafricano Lloyd Harris en el Pat Rafter Arena, ATP Cup, Brisbane.",
+     "caption_en": "With South African Lloyd Harris in the Pat Rafter Arena, ATP Cup, Brisbane.",
+     "caption_pt": "Com o sul-africano Lloyd Harris na Pat Rafter Arena, ATP Cup, Brisbane.",
+     "imgs": [
+      {
+       "img": "australia-35.webp",
+       "orig": "media/posts/202001/17897650279429484.jpg"
+      }
+     ],
+     "posted": "2020-01-09T04:20:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-08",
+     "visitEstimated": false,
+     "caption_es": "Francia (Monfils, Paire, Simon, Mahut) vs. Sudáfrica (Anderson, Harris, Klaasen), ATP Cup, Brisbane.",
+     "caption_en": "France (Monfils, Paire, Simon, Mahut) vs. South Africa (Anderson, Harris, Klaasen), ATP Cup, Brisbane.",
+     "caption_pt": "França (Monfils, Paire, Simon, Mahut) vs. África do Sul (Anderson, Harris, Klaasen), ATP Cup, Brisbane.",
+     "imgs": [
+      {
+       "img": "australia-36.webp",
+       "orig": "media/posts/202001/18037354363239568.jpg"
+      }
+     ],
+     "posted": "2020-01-09T04:31:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-08",
+     "visitEstimated": false,
+     "caption_es": "Fin del partido. Sudáfrica vence a Francia 2-1, los jugadores se dan la mano. ATP Cup, Brisbane.",
+     "caption_en": "End of the game. South Africa beats France 2-1, players shaking hands. ATP Cup, Brisbane.",
+     "caption_pt": "Fim do jogo. África do Sul vence a França por 2-1, os jogadores apertam as mãos. ATP Cup, Brisbane.",
+     "imgs": [
+      {
+       "img": "australia-video-05.webm",
+       "orig": "media/posts/17905041682394907.mp4",
+       "poster": "australia-video-05.webp"
+      }
+     ],
+     "posted": "2020-01-09T04:37:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-08",
+     "visitEstimated": false,
+     "caption_es": "Con Benoit Paire. ATP Cup, Brisbane.",
+     "caption_en": "With Benoit Paire. ATP Cup, Brisbane.",
+     "caption_pt": "Com Benoit Paire. ATP Cup, Brisbane.",
+     "imgs": [
+      {
+       "img": "australia-37.webp",
+       "orig": "media/posts/202001/17873126635542301.jpg"
+      }
+     ],
+     "posted": "2020-01-09T04:42:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-09",
+     "visitEstimated": false,
+     "caption_es": "Pasando el rato con Alexander Zverev, top diez del mundo.",
+     "caption_en": "Hanging out with Alexander Zverev, top ten in the world.",
+     "caption_pt": "Curtindo com Alexander Zverev, top dez do mundo.",
+     "imgs": [
+      {
+       "img": "australia-38.webp",
+       "orig": "media/posts/202001/17902477525413143.jpg"
+      }
+     ],
+     "posted": "2020-01-10T01:29:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-09",
+     "visitEstimated": false,
+     "caption_es": "La maravillosa ciudad de Brisbane, la 3ª de Australia.",
+     "caption_en": "The wonderful city of Brisbane, the 3rd in Australia.",
+     "caption_pt": "A maravilhosa cidade de Brisbane, a 3ª da Austrália.",
+     "imgs": [
+      {
+       "img": "australia-39.webp",
+       "orig": "media/posts/17850592549825176.jpg"
+      }
+     ],
+     "posted": "2020-01-10T05:08:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-09",
+     "visitEstimated": false,
+     "caption_es": "Experiencia inolvidable con koalas en el Lone Pine Koala Sanctuary, Brisbane.",
+     "caption_en": "Unforgettable koala experience in the Lone Pine Koala Sanctuary, Brisbane.",
+     "caption_pt": "Experiência inesquecível com coalas no Lone Pine Koala Sanctuary, Brisbane.",
+     "imgs": [
+      {
+       "img": "australia-40.webp",
+       "orig": "media/posts/18124436455029058.jpg"
+      }
+     ],
+     "posted": "2020-01-10T05:20:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-09",
+     "visitEstimated": false,
+     "caption_es": "Alimentando a los adorables canguros en el Lone Pine Koala Sanctuary, Brisbane.",
+     "caption_en": "Feeding the cute kangaroos in the Lone Pine Koala Sanctuary, Brisbane.",
+     "caption_pt": "Alimentando os fofos cangurus no Lone Pine Koala Sanctuary, Brisbane.",
+     "imgs": [
+      {
+       "img": "australia-41.webp",
+       "orig": "media/posts/202001/17852142943752784.jpg"
+      }
+     ],
+     "posted": "2020-01-10T05:26:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-09",
+     "visitEstimated": false,
+     "caption_es": "Lindo koala comiendo. Lone Pine Koala Sanctuary, Brisbane.",
+     "caption_en": "Cute koala eating. Lone Pine Koala Sanctuary, Brisbane.",
+     "caption_pt": "Coala fofo comendo. Lone Pine Koala Sanctuary, Brisbane.",
+     "imgs": [
+      {
+       "img": "australia-video-06.webm",
+       "orig": "media/posts/202001/17858815408682458.mp4",
+       "poster": "australia-video-06.webp"
+      }
+     ],
+     "posted": "2020-01-10T05:32:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-09",
+     "visitEstimated": false,
+     "caption_es": "Para uno viene a Australia: canguros saltando en el Lone Pine Koala Sanctuary, Brisbane.",
+     "caption_en": "This is why you come to Australia: jumping kangaroos at the Lone Pine Koala Sanctuary, Brisbane.",
+     "caption_pt": "É por isso que você vem à Austrália: cangurus pulando no Lone Pine Koala Sanctuary, Brisbane.",
+     "imgs": [
+      {
+       "img": "australia-video-07.webm",
+       "orig": "media/posts/202001/18091122661187115.mp4",
+       "poster": "australia-video-07.webp"
+      }
+     ],
+     "posted": "2020-01-10T05:39:00"
+    },
+    {
+     "place": "Brisbane",
+     "visit": "2020-01-10",
+     "visitEstimated": true,
+     "caption_es": "La fotogénica Brisbane de noche.",
+     "caption_en": "Photogenic Brisbane by night.",
+     "caption_pt": "A fotogênica Brisbane à noite.",
+     "imgs": [
+      {
+       "img": "australia-42.webp",
+       "orig": "media/posts/202001/17851190020768273.jpg"
+      }
+     ],
+     "posted": "2020-01-10T05:43:00"
+    },
+    {
+     "place": "Surfers Paradise",
+     "visit": "2020-01-10",
+     "visitEstimated": true,
+     "caption_es": "La exclusiva Marina Mirage, Gold Coast, Australia.",
+     "caption_en": "The high-end Marina Mirage, Gold Coast, Australia.",
+     "caption_pt": "A sofisticada Marina Mirage, Gold Coast, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-43.webp",
+       "orig": "media/posts/17850345628790418.jpg"
+      }
+     ],
+     "posted": "2020-01-10T16:09:00"
+    },
+    {
+     "place": "Surfers Paradise",
+     "visit": "2020-01-11",
+     "visitEstimated": false,
+     "caption_es": "La famosa playa Coolangatta, Gold Coast.",
+     "caption_en": "The famous Coolangatta Beach, Gold Coast.",
+     "caption_pt": "A famosa praia de Coolangatta, Gold Coast.",
+     "imgs": [
+      {
+       "img": "australia-44.webp",
+       "orig": "media/posts/18089223622095695.jpg"
+      }
+     ],
+     "posted": "2020-01-15T10:27:00"
+    },
+    {
+     "place": "Surfers Paradise",
+     "visit": "2020-01-11",
+     "visitEstimated": false,
+     "caption_es": "Campeonato de surf en Burleigh Heads, Gold Coast, Australia.",
+     "caption_en": "Surf championship in Burleigh Heads, Gold Coast, Australia.",
+     "caption_pt": "Campeonato de surfe em Burleigh Heads, Gold Coast, Austrália.",
+     "imgs": [
+      {
+       "img": "australia-45.webp",
+       "orig": "media/posts/17873716333551780.jpg"
+      }
+     ],
+     "posted": "2020-01-15T10:29:00"
+    },
+    {
+     "place": "Surfers Paradise",
+     "visit": "2020-01-12",
+     "visitEstimated": false,
+     "caption_es": "Vista desde el hotel, Surfers Paradise, Gold Coast.",
+     "caption_en": "View from the hotel, Surfers Paradise, Gold Coast.",
+     "caption_pt": "Vista do hotel, Surfers Paradise, Gold Coast.",
+     "imgs": [
+      {
+       "img": "australia-46.webp",
+       "orig": "media/posts/17912340556378276.jpg"
+      }
+     ],
+     "posted": "2020-01-15T10:34:00"
+    },
+    {
+     "place": "Springbrook",
+     "visit": "2020-01-15",
+     "visitEstimated": true,
+     "caption_es": "Ducha de cascada en el Parque Nacional Springbrook, Gold Coast.",
+     "caption_en": "Waterfall shower in the Springbrook National Park, Gold Coast.",
+     "caption_pt": "Banho de cachoeira no Parque Nacional Springbrook, Gold Coast.",
+     "imgs": [
+      {
+       "img": "australia-49.webp",
+       "orig": "your_facebook_activity/posts/media/Photos_10150103126869656/10158072748854656.jpg"
+      }
+     ],
+     "posted": "2020-01-15T15:41:20"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "Auckland": {
+   "lat": -36.84853,
+   "lng": 174.7635,
+   "src": "trips.json",
+   "chapter": "new-zealand"
+  },
+  "Queenstown": {
+   "lat": -45.03219,
+   "lng": 168.661,
+   "src": "trips.json",
+   "chapter": "new-zealand"
+  },
+  "Milford Sound": {
+   "lat": -44.6683,
+   "lng": 167.9272,
+   "src": "trips.json",
+   "chapter": "new-zealand"
+  },
+  "Wellington": {
+   "lat": -41.28664,
+   "lng": 174.7756,
+   "src": "trips.json",
+   "chapter": "new-zealand"
+  },
+  "Melbourne": {
+   "lat": -37.814,
+   "lng": 144.9633,
+   "src": "trips.json",
+   "chapter": "australia"
+  },
+  "The Twelve Apostles": {
+   "lat": -38.66584,
+   "lng": 143.1044,
+   "src": "trips.json",
+   "chapter": "australia"
+  },
+  "Sydney": {
+   "lat": -33.86483,
+   "lng": 151.2069,
+   "src": "trips.json",
+   "chapter": "australia"
+  },
+  "Cairns": {
+   "lat": -16.92366,
+   "lng": 145.7661,
+   "src": "trips.json",
+   "chapter": "australia"
+  },
+  "Brisbane": {
+   "lat": -27.46794,
+   "lng": 153.0281,
+   "src": "trips.json",
+   "chapter": "australia"
+  },
+  "Surfers Paradise": {
+   "lat": -28.00274,
+   "lng": 153.43,
+   "src": "trips.json",
+   "chapter": "australia"
+  },
+  "Waiheke Island": {
+   "lat": -36.7892,
+   "lng": 175.0973,
+   "src": "picked on the map",
+   "chapter": "new-zealand"
+  },
+  "Glenorchy": {
+   "lat": -44.8516,
+   "lng": 168.3864,
+   "src": "picked on the map",
+   "chapter": "new-zealand"
+  },
+  "Brighton": {
+   "lat": -37.9057,
+   "lng": 145.001,
+   "src": "picked on the map",
+   "chapter": "australia"
+  },
+  "Warburton": {
+   "lat": -37.75416,
+   "lng": 145.68781,
+   "src": "picked on the map",
+   "chapter": "australia"
+  },
+  "Aireys Inlet": {
+   "lat": -38.4583,
+   "lng": 144.1047,
+   "src": "picked on the map",
+   "chapter": "australia"
+  },
+  "Manly": {
+   "lat": -33.7969,
+   "lng": 151.2878,
+   "src": "picked on the map",
+   "chapter": "australia"
+  },
+  "St Kilda": {
+   "lat": -37.86465,
+   "lng": 144.96529,
+   "src": "picked on the map",
+   "chapter": "australia"
+  },
+  "Springbrook": {
+   "lat": -28.2167,
+   "lng": 153.283,
+   "src": "facebook",
+   "chapter": "australia"
+  },
+  "Rotorua": {
+   "lat": -38.14644,
+   "lng": 176.24714,
+   "src": "picked on the map",
+   "chapter": "new-zealand"
+  },
+  "Matamata": {
+   "lat": -37.85774,
+   "lng": 175.68094,
+   "src": "picked on the map",
+   "chapter": "new-zealand"
+  }
+ }
+}
