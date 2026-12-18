@@ -2692,6 +2692,16 @@
         "file": "morocco_agadir.webp"
       }
     ],
+    "Casablanca": [
+      {
+        "file": "morocco_casablanca.webp",
+        "caption": {
+          "en": "Hassan II Mosque, Casablanca",
+          "pt": "Mesquita Hassan II, Casablanca",
+          "es": "Mezquita Hassan II, Casablanca"
+        }
+      }
+    ],
     "Chefchaouen": [
       {
         "file": "morocco_chefchaouen.webp"
