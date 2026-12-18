@@ -2677,9 +2677,79 @@
     ]
   },
   "MOROCCO": {
+    "Rabat": [
+      {
+        "file": "morocco_rabat.webp",
+        "caption": {
+          "en": "Hassan Tower & Mausoleum of Mohammed V, Rabat",
+          "pt": "Torre Hassan e Mausoléu de Mohammed V, Rabat",
+          "es": "Torre Hassan y Mausoleo de Mohammed V, Rabat"
+        }
+      }
+    ],
+    "Agadir": [
+      {
+        "file": "morocco_agadir.webp"
+      }
+    ],
+    "Chefchaouen": [
+      {
+        "file": "morocco_chefchaouen.webp"
+      }
+    ],
+    "Chellah": [
+      {
+        "file": "morocco_chellah.webp",
+        "caption": {
+          "en": "Bab Chellah, Chellah Archeological Site",
+          "pt": "Bab Chellah, Sítio Arqueológico de Chellah",
+          "es": "Bab Chellah, Sitio Arqueológico de Chellah"
+        }
+      }
+    ],
+    "Fez": [
+      {
+        "file": "morocco_fez.webp",
+        "caption": {
+          "en": "Chouara Tannery, Fes",
+          "pt": "Curtume Chouara, Fez",
+          "es": "Curtiduría Chouara, Fez"
+        }
+      }
+    ],
     "Marrakech": [
       {
         "file": "morocco_marrakech.webp"
+      }
+    ],
+    "Meknes": [
+      {
+        "file": "morocco_meknes.webp",
+        "caption": {
+          "en": "Agdal Basin, Meknes",
+          "pt": "Bacia do Agdal, Meknes",
+          "es": "Cuenca de Agdal, Mequinez"
+        }
+      }
+    ],
+    "Tangier": [
+      {
+        "file": "morocco_tangier.webp"
+      }
+    ],
+    "Tetouan": [
+      {
+        "file": "morocco_tetouan.webp",
+        "caption": {
+          "en": "Place El Mechouar, Tétouan",
+          "pt": "Place El Mechouar, Tétouan",
+          "es": "Place El Mechouar, Tetuán"
+        }
+      }
+    ],
+    "Volubilis": [
+      {
+        "file": "morocco_volubilis.webp"
       }
     ]
   },
@@ -2935,6 +3005,11 @@
     ]
   },
   "SPAIN": {
+    "Madrid": [
+      {
+        "file": "spain_madrid.webp"
+      }
+    ],
     "Antequera": [
       {
         "file": "spain_antequera.webp",
@@ -3010,6 +3085,16 @@
         "file": "spain_cuenca.webp"
       }
     ],
+    "Estepona": [
+      {
+        "file": "spain_estepona.webp",
+        "caption": {
+          "en": "Seafront Promenade, Playa de la Rada, Estepona",
+          "pt": "Orla Marítima, Playa de la Rada, Estepona",
+          "es": "Paseo Marítimo, Playa de la Rada, Estepona"
+        }
+      }
+    ],
     "Fuengirola": [
       {
         "file": "spain_fuengirola.webp"
@@ -3075,6 +3160,11 @@
         }
       }
     ],
+    "Marbella": [
+      {
+        "file": "spain_marbella.webp"
+      }
+    ],
     "Montserrat": [
       {
         "file": "spain_montserrat.webp"
@@ -3088,6 +3178,11 @@
           "pt": "Plaza del Castillo, Pamplona",
           "es": "Plaza del Castillo, Pamplona"
         }
+      }
+    ],
+    "Playa de Las Teresitas": [
+      {
+        "file": "spain_playa-de-las-teresitas.webp"
       }
     ],
     "Puerto Banús": [
