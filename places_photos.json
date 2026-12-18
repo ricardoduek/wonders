@@ -89,6 +89,16 @@
         }
       }
     ],
+    "Gaiman": [
+      {
+        "file": "argentina_gaiman.webp",
+        "caption": {
+          "en": "Ty Gwyn Tea House, Gaiman",
+          "pt": "Casa de Chá Ty Gwyn, Gaiman",
+          "es": "Casa de Té Ty Gwyn, Gaiman"
+        }
+      }
+    ],
     "Humauaca": [
       {
         "file": "argentina_humauaca.webp",
@@ -119,6 +129,11 @@
         }
       }
     ],
+    "Las Grutas": [
+      {
+        "file": "argentina_las-grutas.webp"
+      }
+    ],
     "Las Leñas": [
       {
         "file": "argentina_las-lenas.webp"
@@ -132,6 +147,16 @@
           "pt": "Cerro Paleta del Pintor, Maimará, Quebrada de Humahuaca, Jujuy.",
           "es": "Cerro Paleta del Pintor, Maimará, Quebrada de Humahuaca, Jujuy."
         }
+      }
+    ],
+    "Puerto Madryn": [
+      {
+        "file": "argentina_puerto-madryn.webp"
+      }
+    ],
+    "Puerto Pirámides": [
+      {
+        "file": "argentina_puerto-piramides.webp"
       }
     ],
     "Purmamarca": [
@@ -151,6 +176,16 @@
           "en": "Quebrada de las Conchas, Salta",
           "pt": "Quebrada de las Conchas, Salta",
           "es": "Quebrada de las Conchas, Salta"
+        }
+      }
+    ],
+    "Rawson": [
+      {
+        "file": "argentina_rawson.webp",
+        "caption": {
+          "en": "Puerto Rawson, Rawson",
+          "pt": "Porto Rawson, Rawson",
+          "es": "Puerto Rawson, Rawson"
         }
       }
     ],
