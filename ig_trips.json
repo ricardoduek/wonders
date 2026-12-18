@@ -1,25 +1,5 @@
 [
  {
-  "id": "china-2019",
-  "tripId": 7,
-  "folder": "China2019",
-  "file": "ig_trips/china-2019.json",
-  "photos": 69,
-  "videos": 20,
-  "countries": [
-   "cn"
-  ],
-  "name_en": "China 2019",
-  "name_pt": "China 2019",
-  "name_es": "China 2019",
-  "title_en": "China 2019 Trip",
-  "title_pt": "Viagem à China 2019",
-  "title_es": "Viaje a China 2019",
-  "dates_en": "Sep 1 – Oct 3, 2019",
-  "dates_pt": "1 Set – 3 Out, 2019",
-  "dates_es": "1 Sep – 3 Oct, 2019"
- },
- {
   "id": "southeast-asia-2016",
   "tripId": 13,
   "folder": "SoutheastAsia2016",
@@ -218,5 +198,25 @@
   "dates_en": "Dec 20 – Jan 15, 2020",
   "dates_pt": "20 Dez – 15 Jan, 2020",
   "dates_es": "20 Dic – 15 Ene, 2020"
+ },
+ {
+  "id": "china-2019",
+  "tripId": 7,
+  "folder": "China2019",
+  "file": "ig_trips/china-2019.json",
+  "photos": 30,
+  "videos": 20,
+  "countries": [
+   "cn"
+  ],
+  "name_en": "China 2019",
+  "name_pt": "China 2019",
+  "name_es": "China 2019",
+  "title_en": "China 2019 Trip",
+  "title_pt": "Viagem à China 2019",
+  "title_es": "Viaje a China 2019",
+  "dates_en": "Sep 1 – Oct 3, 2019",
+  "dates_pt": "1 Set – 3 Out, 2019",
+  "dates_es": "1 Sep – 3 Oct, 2019"
  }
 ]
