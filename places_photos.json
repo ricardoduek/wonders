@@ -622,6 +622,11 @@
         "file": "brazil_belo-horizonte.webp"
       }
     ],
+    "Blumenau": [
+      {
+        "file": "brazil_blumenau.webp"
+      }
+    ],
     "Canela": [
       {
         "file": "brazil_canela.webp"
@@ -675,6 +680,11 @@
     "Ouro Preto": [
       {
         "file": "brazil_ouro-preto.webp"
+      }
+    ],
+    "Pomerode": [
+      {
+        "file": "brazil_pomerode.webp"
       }
     ],
     "Porto Alegre": [
