@@ -789,6 +789,19 @@
         #cm-map .leaflet-tooltip::before { border-top-color: var(--gold); }
         #cm-map .leaflet-popup-content-wrapper { background: rgba(8,8,8,0.97); border: 1px solid var(--gold); border-radius: 0; color: var(--text); box-shadow: 0 4px 20px rgba(0,0,0,0.9); }
         #cm-map .leaflet-popup-tip { background: rgba(8,8,8,0.97); }
+        /* ── Country map (MAP button in the window of one country) ── */
+        .city-detail-titleblock { display: flex; align-items: center; gap: 22px; }
+        .city-detail-mapbtn { display: flex; align-items: center; justify-content: center; padding: 7px 18px; background: rgba(197,160,89,0.12); border: 1px solid var(--gold); color: var(--gold); font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 4px; cursor: pointer; transition: 0.25s; flex-shrink: 0; }
+        .city-detail-mapbtn:hover { background: rgba(197,160,89,0.3); color: #fff; }
+        .cc-overlay { z-index: 10000; }
+        .cc-allbtn { background: rgba(197,160,89,0.12); border: 1px solid var(--gold); color: var(--gold); font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 2px; padding: 6px 12px; cursor: pointer; transition: 0.25s; }
+        .cc-allbtn:hover { background: rgba(197,160,89,0.3); color: #fff; }
+        #cc-map { flex: 1 1 auto; width: 100%; min-height: 0; background: #0a0a0a; }
+        #cc-map .leaflet-tooltip { background: rgba(8,8,8,0.97); border: 1px solid var(--gold); border-radius: 0; color: var(--text); box-shadow: 0 4px 20px rgba(0,0,0,0.9); padding: 10px 14px; }
+        #cc-map .leaflet-tooltip::before { border-top-color: var(--gold); }
+        #cc-map .leaflet-popup-content-wrapper { background: rgba(8,8,8,0.97); border: 1px solid var(--gold); border-radius: 0; color: var(--text); box-shadow: 0 4px 20px rgba(0,0,0,0.9); }
+        #cc-map .leaflet-popup-tip { background: rgba(8,8,8,0.97); }
+        @media (max-width: 768px) { .city-detail-titleblock { gap: 12px; } .city-detail-mapbtn { padding: 6px 12px; letter-spacing: 2px; font-size: 11px; } }
         .cmap-photo { display: block; width: 210px; max-width: 100%; height: auto; margin-top: 8px; border: 1px solid #2a2a2a; background: #111; }
         .cmap-legend { font-size: 11px; color: var(--grey); letter-spacing: 1px; }
         .cmap-legend::before { content: ''; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #c5a059; border: 1.5px solid #c5a059; margin-right: 7px; vertical-align: middle; }
@@ -2172,6 +2185,7 @@
     <div v-if="selectedCityCountry" class="city-detail-overlay" @click.self="selectedCityCountry = null">
         <div class="city-detail-box">
             <div class="city-detail-head">
+                <div class="city-detail-titleblock">
                 <div>
                     <h3 class="city-detail-country">
                         <span :class="['fi', 'fi-' + selectedCityCountry.code, 'city-detail-flag']"></span>
@@ -2179,6 +2193,8 @@
                         <span style="font-size:1.3rem; color: var(--grey); font-weight:300;"> ({{ getCityCount(selectedCityCountry.name) }})</span>
                     </h3>
                     <div class="city-detail-sub">{{ content[lang].citiesLabel }}</div>
+                </div>
+                <button class="city-detail-mapbtn" @click="openCountryMap(selectedCityCountry)">{{ content[lang].countryMapBtn }}</button>
                 </div>
                 <button class="city-detail-close" @click="selectedCityCountry = null">&times;</button>
             </div>
@@ -2192,6 +2208,23 @@
                     <span class="city-detail-name">{{ city }}<i v-if="hasPlacePhoto(selectedCityCountry.name, city)" class="fa-solid fa-camera city-detail-cam"></i></span>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- Country map (opened by the MAP button of the window of one country) -->
+    <div v-if="showCountryMap && ccCountry" class="nwmap-overlay cc-overlay" @click.self="closeCountryMap()">
+        <div class="nwmap-box">
+            <div class="nwmap-header">
+                <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap;">
+                    <h2 class="nwmap-title"><span :class="['fi', 'fi-' + ccCountry.code]" style="font-size:1.5rem; margin-right:10px;"></span>{{ lang === 'pt' ? ccCountry.name_pt : lang === 'es' ? ccCountry.name_es : ccCountry.name }}</h2>
+                    <span class="nwmap-count" v-if="ccCount">{{ ccCount }} {{ content[lang].citiesMapCount }}</span>
+                    <span class="cmap-legend" v-if="ccCount">{{ content[lang].citiesMapLegend }}</span>
+                    <span class="nwmap-count" v-if="ccLoaded && !ccCount">{{ content[lang].citiesMapEmpty }}</span>
+                    <button class="cc-allbtn" v-if="ccOutside" @click="ccToggleAll">{{ ccAll ? content[lang].ccShowMain : content[lang].ccShowAll }}</button>
+                </div>
+                <span class="nwmap-close" @click="closeCountryMap()">&times;</span>
+            </div>
+            <div id="cc-map"></div>
         </div>
     </div>
 
@@ -3456,7 +3489,7 @@ createApp({
             // never mixed with Wonder songs or the Random Song feature above).
             randomBgSongFiles: [], randomBgPlaying: false, randomBgTitle: '', randomBgArtist: '', _randomBgAudio: null, randomBgVolume: 0.7, randomBgMuted: false,
             slideshowPaused: false, _slideshowRaf: null, _slideshowStart: null, _slideshowElapsed: 0,
-            selectedCityCountry: null, shareStatus: null, placesPhotos: {}, placePhotoView: null,
+            selectedCityCountry: null, showCountryMap: false, ccCountry: null, ccCount: 0, ccOutside: 0, ccAll: false, ccLoaded: false, shareStatus: null, placesPhotos: {}, placePhotoView: null,
             trips: [], selectedTrip: null, openYearGroups: new Set(),
             mediaBase: 'https://media.ricardoduek.com/',
             // Local testing before rclone-ing to R2: whether you're running a Python
@@ -3875,7 +3908,7 @@ createApp({
                     title: "My Wonders of the World", subtitle: "A collection of extraordinary places worth visiting across all five continents,\nphotographed, filmed, described, set to music, and enjoyed in person.",
                     exploreByRegion: "Explore by Region", searchCaption: "Search wonders, countries, cities...", searchPlaceholder: "Search...", close: "Close", next: "Next", prev: "Previous", backToGallery: "Back to Gallery", slideshowBtn: "Slideshow",
                     copy2: "© Ricardo Duek unless otherwise noted", copyPhoto: "Photo", copyPhotos: "Photos", copyVideo: "Video", copyVideos: "Videos",
-                    shareLink: "Copy Link", copied: "Link Copied!", seeMap: "See visited countries map", seeList: "See visited countries list", seeCities: "See visited cities", seeCitiesMap: "See visited cities map", citiesMapTitle: "Visited Cities & Places Map", citiesMapCount: "places", citiesMapLegend: "gold dots have a photo", citiesMapEmpty: "No coordinates published yet.", visitedCountriesTitle: "Countries Visited",
+                    shareLink: "Copy Link", copied: "Link Copied!", seeMap: "See visited countries map", seeList: "See visited countries list", seeCities: "See visited cities", seeCitiesMap: "See visited cities map", citiesMapTitle: "Visited Cities & Places Map", citiesMapCount: "places", countryMapBtn: "MAP", ccShowAll: "SHOW ALL PLACES", ccShowMain: "BACK TO THE MAIN TERRITORY", citiesMapLegend: "gold dots have a photo", citiesMapEmpty: "No coordinates published yet.", visitedCountriesTitle: "Countries Visited",
                     countryWondersTitle: "Wonders", countryWondersTitleSingle: "Wonder", countryWondersHint: "Click a wonder to open it",
                     countryPopulation: "Population", countryArea: "Area", countryCurrency: "Currency", countryLanguages: "Languages", countryLanguagesMore: "more", countryNoWonders: "No wonders posted yet",
                     statsWonders: "Wonders", statsCountriesVisited: "Countries Visited", statsCountriesWithWonders: "Countries with Wonders", statsCities: "Cities & Places Visited", statsPhotos: "Photos Posted", statsVideos: "Videos Posted", statsGoToRandom: "→ Go to a random wonder", statsGoToPhoto: "→ Go to a random photo", statsGoToVideo: "→ Go to a random video", statsGoToSong: "→ Go to a random song", statsGoToLast: "→ Go to latest wonder",
@@ -3980,7 +4013,7 @@ createApp({
                     title: "Minhas Maravilhas do Mundo", subtitle: "Uma coleção de lugares extraordinários que valem a pena visitar em todos os cinco continentes,\nfotografados, filmados, descritos, musicalizados e desfrutados pessoalmente.",
                     exploreByRegion: "Explorar por Região", searchCaption: "Pesquisar Maravilhas, países, cidades...", searchPlaceholder: "Pesquisar...", close: "Fechar", next: "Próxima", prev: "Anterior", backToGallery: "Voltar para a Galeria", slideshowBtn: "Apresentação",
                     copy2: "© Ricardo Duek, salvo indicação em contrário", copyPhoto: "Foto", copyPhotos: "Fotos", copyVideo: "Vídeo", copyVideos: "Vídeos",
-                    shareLink: "Copiar Link", copied: "Link Copiado!", seeMap: "Ver mapa de países visitados", seeList: "Ver lista de países visitados", seeCities: "Ver cidades visitadas", seeCitiesMap: "Ver mapa das cidades visitadas", citiesMapTitle: "Mapa das Cidades e Lugares Visitados", citiesMapCount: "lugares", citiesMapLegend: "pontos dourados têm foto", citiesMapEmpty: "Ainda não há coordenadas publicadas.", visitedCountriesTitle: "Países Visitados",
+                    shareLink: "Copiar Link", copied: "Link Copiado!", seeMap: "Ver mapa de países visitados", seeList: "Ver lista de países visitados", seeCities: "Ver cidades visitadas", seeCitiesMap: "Ver mapa das cidades visitadas", citiesMapTitle: "Mapa das Cidades e Lugares Visitados", citiesMapCount: "lugares", countryMapBtn: "MAPA", ccShowAll: "VER TODOS OS LUGARES", ccShowMain: "VOLTAR AO TERRITÓRIO PRINCIPAL", citiesMapLegend: "pontos dourados têm foto", citiesMapEmpty: "Ainda não há coordenadas publicadas.", visitedCountriesTitle: "Países Visitados",
                     countryWondersTitle: "Maravilhas", countryWondersTitleSingle: "Maravilha", countryWondersHint: "Clique em uma maravilha para abri-la",
                     countryPopulation: "População", countryArea: "Área", countryCurrency: "Moeda", countryLanguages: "Idiomas", countryLanguagesMore: "mais", countryNoWonders: "Nenhuma maravilha postada ainda",
                     statsWonders: "Maravilhas", statsCountriesVisited: "Países Visitados", statsCountriesWithWonders: "Países com Maravilhas", statsCities: "Cidades e Lugares Visitados", statsPhotos: "Fotos Publicadas", statsVideos: "Vídeos Publicados", statsGoToRandom: "→ Ir para uma maravilha aleatória", statsGoToPhoto: "→ Ir para uma foto aleatória", statsGoToVideo: "→ Ir para um vídeo aleatório", statsGoToSong: "→ Ir para uma música aleatória", statsGoToLast: "→ Ir para a última maravilha",
@@ -4082,7 +4115,7 @@ createApp({
                     title: "Mis Maravillas del Mundo", subtitle: "Una colección de lugares extraordinarios que vale la pena visitar en los cinco continentes,\nfotografiados, filmados, descritos, musicalizados y disfrutados en persona.",
                     exploreByRegion: "Explorar por Región", searchCaption: "Buscar Maravillas, países, ciudades...", searchPlaceholder: "Buscar...", close: "Cerrar", next: "Siguiente", prev: "Anterior", backToGallery: "Volver a la Galería", slideshowBtn: "Presentación",
                     copy2: "© Ricardo Duek a menos que se indique lo contrario", copyPhoto: "Foto", copyPhotos: "Fotos", copyVideo: "Video", copyVideos: "Videos",
-                    shareLink: "Copiar Enlace", copied: "¡Enlace Copiado!", seeMap: "Ver mapa de países visitados", seeList: "Ver lista de países visitados", seeCities: "Ver ciudades visitadas", seeCitiesMap: "Ver mapa de ciudades visitadas", citiesMapTitle: "Mapa de Ciudades y Lugares Visitados", citiesMapCount: "lugares", citiesMapLegend: "los puntos dorados tienen foto", citiesMapEmpty: "Aún no hay coordenadas publicadas.", visitedCountriesTitle: "Países Visitados",
+                    shareLink: "Copiar Enlace", copied: "¡Enlace Copiado!", seeMap: "Ver mapa de países visitados", seeList: "Ver lista de países visitados", seeCities: "Ver ciudades visitadas", seeCitiesMap: "Ver mapa de ciudades visitadas", citiesMapTitle: "Mapa de Ciudades y Lugares Visitados", citiesMapCount: "lugares", countryMapBtn: "MAPA", ccShowAll: "VER TODOS LOS LUGARES", ccShowMain: "VOLVER AL TERRITORIO PRINCIPAL", citiesMapLegend: "los puntos dorados tienen foto", citiesMapEmpty: "Aún no hay coordenadas publicadas.", visitedCountriesTitle: "Países Visitados",
                     countryWondersTitle: "Maravillas", countryWondersTitleSingle: "Maravilla", countryWondersHint: "Haz clic en una maravilla para abrirla",
                     countryPopulation: "Población", countryArea: "Superficie", countryCurrency: "Moneda", countryLanguages: "Idiomas", countryLanguagesMore: "más", countryNoWonders: "Aún no hay maravillas publicadas",
                     statsWonders: "Maravillas", statsCountriesVisited: "Países Visitados", statsCountriesWithWonders: "Países con Maravillas", statsCities: "Ciudades y Lugares Visitados", statsPhotos: "Fotos Publicadas", statsVideos: "Videos Publicados", statsGoToRandom: "→ Ir a una maravilla aleatoria", statsGoToPhoto: "→ Ir a una foto aleatoria", statsGoToVideo: "→ Ir a un video aleatorio", statsGoToSong: "→ Ir a una canción aleatoria", statsGoToLast: "→ Ir a la última maravilla",
@@ -4988,6 +5021,7 @@ createApp({
                 else if (this.expandedMedia)       this.expandedMedia = null;
                 else if (this.selectedWonderCountry) this.selectedWonderCountry = null;
                 else if (this.placePhotoView)      this.closePlacePhoto();
+                else if (this.showCountryMap)      this.closeCountryMap();
                 else if (this.selectedCityCountry) this.selectedCityCountry = null;
                 else if (this.showCitiesList)      this.showCitiesList = false;
                 else if (this.showAboutMe)         this.showAboutMe = false;
@@ -7191,6 +7225,190 @@ createApp({
             this.cmCount = count;
             this.cmMap.addLayer(this.cmCluster);
         },
+        // ── Country map: the places of ONE country, from the window of its cities and places ──
+        openCountryMap(country) {
+            this.ccCountry = country; this.ccAll = false; this.ccOutside = 0; this.ccCount = 0; this.ccLoaded = false;
+            this.showCountryMap = true;
+            this.$nextTick(async () => {
+                if (!this.cmLoaded) {
+                    try { const r = await fetch('city_coords.json'); if (r.ok) this.cityCoords = await r.json(); } catch (e) {}
+                    this.cmLoaded = true;
+                }
+                this.initCountryMap();
+            });
+        },
+        closeCountryMap() {
+            this.showCountryMap = false;
+            this._ccView = null;
+            if (this._ccMap) { this._ccMap.remove(); this._ccMap = null; this._ccCluster = null; }
+        },
+        ccToggleAll() { this.ccAll = !this.ccAll; this._ccFit(); },
+        _ccFit() {
+            const map = this._ccMap, v = this._ccView;
+            if (!map || !v) return;
+            const b = L.latLngBounds([]);
+            (this.ccAll ? v.all : v.main).forEach(p => b.extend(p));
+            if (!b.isValid()) return;
+            const span = Math.max(b.getEast() - b.getWest(), b.getNorth() - b.getSouth());
+            const micro = span < 0.5;                   // Monaco, Gibraltar, Vatican City...: a close view, never closer than a street map allows
+            map.fitBounds(micro ? b.pad(0.4) : b.pad(0.08), { maxZoom: micro ? (v.hasShape ? 15 : 12) : (this.ccAll ? 10 : 11), animate: true });
+        },
+        async _ccShape(country) {
+            // 1) country_shapes.json: England, Scotland, Wales, Northern Ireland, Guadeloupe, Martinique, Gibraltar, Macau, Curaçao...
+            if (this._ccShapes === undefined) {
+                try { const r = await fetch('country_shapes.json'); this._ccShapes = r.ok ? await r.json() : {}; } catch (e) { this._ccShapes = {}; }
+            }
+            const own = this._ccShapes[country.name];
+            if (own) return own.type === 'Polygon' ? [own.coordinates] : own.coordinates.slice();
+            // 2) the world atlas (several features can share one id: Australia + Ashmore and Cartier Islands, so all of them are used)
+            const iso = this.nameToISO[country.name];
+            if (!iso) return [];
+            if (!window.topojson) {
+                await new Promise(function(resolve) {
+                    const s = document.createElement('script');
+                    s.src = 'https://unpkg.com/topojson-client@3/dist/topojson-client.min.js';
+                    s.onload = resolve; s.onerror = resolve;
+                    document.head.appendChild(s);
+                });
+            }
+            if (!window.topojson) return [];
+            for (const res of ['50m', '110m']) {
+                const key = '_ccAtlas_' + res;
+                if (!this[key]) {
+                    const resp = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-' + res + '.json');
+                    if (!resp.ok) continue;
+                    const world = await resp.json(), all = window.topojson.feature(world, world.objects.countries), byId = {};
+                    all.features.forEach(f => { const k = parseInt(f.id, 10); if (!isNaN(k)) (byId[k] = byId[k] || []).push(f); });
+                    this[key] = byId;
+                }
+                const feats = this[key][parseInt(iso, 10)];
+                if (feats && feats.length) return feats.flatMap(f => f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates);
+            }
+            return [];
+        },
+        async initCountryMap() {
+            if (this._ccMap) { this._ccMap.remove(); this._ccMap = null; this._ccCluster = null; }
+            this._ccView = null;
+            const el = document.getElementById('cc-map'), country = this.ccCountry;
+            if (!el || !country) return;
+            const self = this, isTouch = window.matchMedia('(hover: none)').matches;
+            const wide = L.latLngBounds(L.latLng(-85, -540), L.latLng(85, 540));
+            const map = this._ccMap = L.map('cc-map', { zoomControl: true, minZoom: 2, maxZoom: 16, maxBounds: wide, maxBoundsViscosity: 1.0 }).setView([20, 10], 2);
+            L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 }).addTo(map);
+            const refit = () => { if (self._ccMap === map && self._ccView) { map.invalidateSize(); self._ccFit(); } };
+            setTimeout(refit, 150); setTimeout(refit, 500);
+
+            // ── the shape of the country ──
+            let polys = [];
+            try { polys = await this._ccShape(country); } catch (e) { console.warn('Country outline failed:', e); }
+            if (this._ccMap !== map) return;            // closed or reopened while the shape was loading
+            polys = polys.map(poly => {                 // a polygon that crosses the 180th meridian (Russia, Fiji, Alaska): make it continuous
+                const xs = poly[0].map(p => p[0]);
+                return (Math.max(...xs) - Math.min(...xs) > 180) ? poly.map(r => r.map(p => [p[0] < 0 ? p[0] + 360 : p[0], p[1]])) : poly;
+            });
+            let info = polys.map(poly => {
+                const xs = poly[0].map(p => p[0]), ys = poly[0].map(p => p[1]);
+                let a = 0; for (let i = 0; i < poly[0].length - 1; i++) a += poly[0][i][0] * poly[0][i + 1][1] - poly[0][i + 1][0] * poly[0][i][1];
+                const minx = Math.min(...xs), maxx = Math.max(...xs), miny = Math.min(...ys), maxy = Math.max(...ys);
+                return { poly, minx, maxx, miny, maxy, cx: (minx + maxx) / 2, cy: (miny + maxy) / 2, area: Math.abs(a) / 2 };
+            });
+            let ref = null, big = null;
+            if (info.length) {                          // every piece on the same side of the globe as the biggest one (New Zealand + the Chatham Islands)
+                big = info.reduce((m, x) => x.area > m.area ? x : m, info[0]); ref = big.cx;
+                info = info.map(x => {
+                    const sh = Math.round((ref - x.cx) / 360) * 360;
+                    return sh ? { poly: x.poly.map(r => r.map(p => [p[0] + sh, p[1]])), minx: x.minx + sh, maxx: x.maxx + sh, miny: x.miny, maxy: x.maxy, cx: x.cx + sh, cy: x.cy, area: x.area } : x;
+                });
+                big = info.reduce((m, x) => x.area > m.area ? x : m, info[0]);
+            }
+            const km = (la1, lo1, la2, lo2) => { const r = Math.PI / 180, dp = (la2 - la1) * r, dl = (lo2 - lo1) * r, h = Math.sin(dp / 2) ** 2 + Math.cos(la1 * r) * Math.cos(la2 * r) * Math.sin(dl / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
+            // the main territory: pieces within 2200 km of the biggest one, minus the territories that are always "distant"
+            const FAR = {
+                'Norway': x => x.cy > 74 || x.cx < -5 || x.cy < 0,      // Svalbard, Jan Mayen, Bouvet
+                'Spain': x => x.cx < -12,                               // Canary Islands
+                'Portugal': x => x.cx < -12,                            // Madeira, Azores
+                'Ecuador': x => x.cx < -85                              // Galápagos
+            };
+            let mainInfo = info;
+            if (info.length > 1) {
+                mainInfo = info.filter(x => km(x.cy, x.cx, big.cy, big.cx) <= 2200);
+                const far = FAR[country.name];
+                if (far) { const keep = mainInfo.filter(x => !far(x)); if (keep.length) mainInfo = keep; }
+            }
+            const ub = mainInfo.length ? { minx: Math.min(...mainInfo.map(x => x.minx)), maxx: Math.max(...mainInfo.map(x => x.maxx)), miny: Math.min(...mainInfo.map(x => x.miny)), maxy: Math.max(...mainInfo.map(x => x.maxy)) } : null;
+            const micro = !!ub && Math.max(ub.maxx - ub.minx, ub.maxy - ub.miny) < 0.5;
+            if (info.length) {
+                if (!micro) L.polygon([[[-85, -540], [-85, 540], [85, 540], [85, -540]]].concat(info.map(x => x.poly[0].map(p => [p[1], p[0]]))), { stroke: false, fillColor: '#000', fillOpacity: 0.4, interactive: false }).addTo(map);
+                info.forEach(x => L.polygon(x.poly.map(r => r.map(p => [p[1], p[0]])), { color: '#c5a059', weight: micro ? 3 : 2, opacity: 1, fillColor: '#c5a059', fillOpacity: micro ? 0.18 : 0.05, interactive: false }).addTo(map));
+            }
+
+            // ── the places (same dots, same photo card as the Visited Cities & Places Map) ──
+            const cluster = this._ccCluster = L.markerClusterGroup({
+                maxClusterRadius: 20, disableClusteringAtZoom: 6,
+                iconCreateFunction: function(c) {
+                    return L.divIcon({ html: '<div style="background:rgba(197,160,89,0.28);width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;"><div style="background:rgba(197,160,89,0.88);color:#000;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Inter,sans-serif;font-size:12px;font-weight:600;">' + c.getChildCount() + '</div></div>', className: '', iconSize: [40, 40], iconAnchor: [20, 20] });
+                }
+            });
+            const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+            const cname = this.lang === 'pt' ? country.name_pt : this.lang === 'es' ? country.name_es : country.name;
+            const flag = country.code ? `<span class="fi fi-${country.code}" style="font-size:0.95rem;"></span> ` : '';
+            const ck = Object.keys(this.cityCoords || {}).find(k => k.toLowerCase() === country.name.toLowerCase());
+            const raw = [];
+            Object.keys((this.cityCoords || {})[ck] || {}).forEach(place => {
+                const xy = this.cityCoords[ck][place];
+                if (!xy || xy.length < 2 || isNaN(xy[0]) || isNaN(xy[1]) || Math.abs(xy[0]) > 90 || Math.abs(xy[1]) > 180) return;      // impossible coordinates are ignored
+                raw.push({ place, lat: +xy[0], lng: +xy[1] });
+            });
+            if (ref === null && raw.length) ref = raw[0].lng;
+            const wrap = lng => { if (ref === null) return lng; while (lng - ref > 180) lng -= 360; while (lng - ref < -180) lng += 360; return lng; };
+            const dots = raw.map(d => ({ place: d.place, lat: d.lat, lng: wrap(d.lng) }));
+            dots.forEach(d => {
+                const place = d.place;
+                const photo = (typeof this.placePhotosOf === 'function') ? this.placePhotosOf(ck, place)[0] : null;
+                const marker = L.circleMarker([d.lat, d.lng], photo
+                    ? { radius: 6, fillColor: '#c5a059', color: '#c5a059', weight: 1.5, fillOpacity: 1 }
+                    : { radius: 5, fillColor: '#000', color: '#c5a059', weight: 1.5, fillOpacity: 1 });
+                const makeCard = () => {
+                    const box = document.createElement('div');
+                    box.style.cssText = 'padding:8px 10px;min-width:150px;max-width:240px;';
+                    box.innerHTML = `<div class="nwmap-info-name">${esc(place)}</div><div class="nwmap-info-loc">${flag}<span>${esc(cname)}</span></div>`;
+                    if (photo) {
+                        const img = document.createElement('img');
+                        img.className = 'cmap-photo'; img.alt = place;
+                        const full = this.mediaBase + 'Gallery/Places/' + photo.file;
+                        img.onerror = () => { img.onerror = null; img.src = full; };
+                        img.onload = () => { const t = marker.getTooltip && marker.getTooltip(); if (t && t.isOpen && t.isOpen()) t.update(); const p = marker.getPopup && marker.getPopup(); if (p && p.isOpen && p.isOpen()) p.update(); };
+                        img.src = this.mediaBase + 'Gallery/Places/thumbs/' + photo.file;
+                        if (isTouch) { img.style.cursor = 'pointer'; img.addEventListener('click', () => self.openPlacePhoto(country, place)); }
+                        box.appendChild(img);
+                    }
+                    return box;
+                };
+                if (isTouch) marker.bindPopup(makeCard, { maxWidth: 260, autoPan: true });
+                else {
+                    marker.bindTooltip(makeCard, { direction: 'top', offset: [0, -8], sticky: false, opacity: 1, permanent: false });
+                    if (photo) marker.on('click', () => self.openPlacePhoto(country, place));
+                }
+                cluster.addLayer(marker);
+            });
+            map.addLayer(cluster);
+
+            // ── first view = the main territory; places on distant islands only with SHOW ALL PLACES ──
+            const main = [], all = [];
+            mainInfo.forEach(x => { main.push([x.miny, x.minx], [x.maxy, x.maxx]); all.push([x.miny, x.minx], [x.maxy, x.maxx]); });
+            const near = (x, d) => d.lat >= x.miny - 1.5 && d.lat <= x.maxy + 1.5 && d.lng >= x.minx - 1.5 && d.lng <= x.maxx + 1.5;
+            let outside = 0;
+            dots.forEach(d => {
+                const inside = !mainInfo.length || mainInfo.some(x => near(x, d));
+                all.push([d.lat, d.lng]);
+                if (inside) main.push([d.lat, d.lng]);
+                else { outside++; info.filter(x => !mainInfo.includes(x) && near(x, d)).forEach(x => all.push([x.miny, x.minx], [x.maxy, x.maxx])); }
+            });
+            this._ccView = { main: main.length ? main : all, all, hasShape: info.length > 0 };
+            this.ccCount = dots.length; this.ccOutside = outside; this.ccLoaded = true;
+            map.invalidateSize();
+            this._ccFit();
+        },
         // ── Next Wonders Map ──
         openNextWondersMap() {
             this.showNextWondersMap = true;
@@ -8123,7 +8341,7 @@ createApp({
     },
     watch: {
         igLbIndex(v) { if (v < 0 && this.igFs) this.igExitFs(); },
-        lang() { this.initMap(); if (this.showNextWondersMap) this.initNextWondersMap(); if (this.showCitiesMap) this.initCitiesMap(); },
+        lang() { this.initMap(); if (this.showNextWondersMap) this.initNextWondersMap(); if (this.showCitiesMap) this.initCitiesMap(); if (this.showCountryMap) this.initCountryMap(); },
         unescoFilter() { this.initMap(); },
         selectedRegion(newRegion) {
             if (this.map) {

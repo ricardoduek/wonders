@@ -292,6 +292,63 @@
       }
     ]
   },
+  "AUSTRALIA": {
+    "Aireys Inlet": [
+      {
+        "file": "australia_aireys-inlet.webp"
+      }
+    ],
+    "Anglesea": [
+      {
+        "file": "australia_anglesea.webp"
+      }
+    ],
+    "Bondi": [
+      {
+        "file": "australia_bondi.webp"
+      }
+    ],
+    "Brighton": [
+      {
+        "file": "australia_brighton.webp"
+      }
+    ],
+    "Brisbane": [
+      {
+        "file": "australia_brisbane.webp"
+      }
+    ],
+    "Burleigh Heads": [
+      {
+        "file": "australia_burleigh-heads.webp"
+      }
+    ],
+    "Cairns": [
+      {
+        "file": "australia_cairns.webp"
+      }
+    ],
+    "Manly": [
+      {
+        "file": "australia_manly.webp"
+      }
+    ],
+    "Springbrook": [
+      {
+        "file": "australia_springbrook.webp"
+      }
+    ],
+    "Sydney": [
+      {
+        "file": "australia_sydney.webp"
+      }
+    ],
+    "Torquay": [
+      {
+        "file": "australia_torquay.webp"
+      }
+    ]
+  },
   "AUSTRIA": {
     "Vienna": [
       {
@@ -2787,6 +2844,43 @@
           "pt": "Beursplein, Roterdã",
           "es": "Beursplein, Róterdam"
         }
+      }
+    ]
+  },
+  "NEW ZEALAND": {
+    "Wellington": [
+      {
+        "file": "new-zealand_wellington.webp"
+      }
+    ],
+    "Auckland": [
+      {
+        "file": "new-zealand_auckland.webp"
+      }
+    ],
+    "Matamata": [
+      {
+        "file": "new-zealand_matamata.webp"
+      }
+    ],
+    "Milford Sound": [
+      {
+        "file": "new-zealand_milford-sound.webp"
+      }
+    ],
+    "Queenstown": [
+      {
+        "file": "new-zealand_queenstown.webp"
+      }
+    ],
+    "Rotorua": [
+      {
+        "file": "new-zealand_rotorua.webp"
+      }
+    ],
+    "Waiheke Island": [
+      {
+        "file": "new-zealand_waiheke-island.webp"
       }
     ]
   },
