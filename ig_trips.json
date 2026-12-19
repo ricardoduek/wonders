@@ -218,5 +218,28 @@
   "dates_en": "Sep 1 – Oct 3, 2019",
   "dates_pt": "1 Set – 3 Out, 2019",
   "dates_es": "1 Sep – 3 Oct, 2019"
+ },
+ {
+  "id": "caribbean-2019",
+  "tripId": 9,
+  "folder": "Caribbean2019",
+  "file": "ig_trips/caribbean-2019.json",
+  "photos": 7,
+  "videos": 0,
+  "countries": [
+   "do",
+   "sx",
+   "mq",
+   "kn"
+  ],
+  "name_en": "Caribbean 2019",
+  "name_pt": "Caribe 2019",
+  "name_es": "Caribe 2019",
+  "title_en": "Caribbean 2019 Trip",
+  "title_pt": "Viagem ao Caribe 2019",
+  "title_es": "Viaje al Caribe 2019",
+  "dates_en": "Jan 25 – Feb 26, 2019",
+  "dates_pt": "25 Jan – 26 Fev, 2019",
+  "dates_es": "25 Ene – 26 Feb, 2019"
  }
 ]

@@ -1,0 +1,198 @@
+{
+ "id": "caribbean-2019",
+ "tripId": 9,
+ "folder": "Caribbean2019",
+ "chapters": [
+  {
+   "slug": "dominican-republic",
+   "iso": "do",
+   "name_en": "Dominican Republic",
+   "name_pt": "República Dominicana",
+   "name_es": "República Dominicana",
+   "country_en": "Dominican Republic",
+   "country_pt": "República Dominicana",
+   "country_es": "República Dominicana",
+   "posts": [
+    {
+     "place": "Punta Cana",
+     "visit": "2019-01-26",
+     "visitEstimated": true,
+     "caption_es": "Se necesitan dos para bailar tango. Punta Cana, República Dominicana.",
+     "caption_en": "It takes two to tango. Punta Cana, República Dominicana.",
+     "caption_pt": "É preciso dois para dançar tango. Punta Cana, República Dominicana.",
+     "imgs": [
+      {
+       "img": "dominican-republic-01.webp",
+       "orig": "media/posts/17964067105209598.jpg"
+      }
+     ],
+     "posted": "2019-01-26T19:26:00"
+    },
+    {
+     "place": "Bávaro",
+     "visit": "2019-01-28",
+     "visitEstimated": false,
+     "caption_es": "Bávaro, República Dominicana. (28 de enero de 2019)",
+     "caption_en": "Bávaro, República Dominicana. (January 28, 2019)",
+     "caption_pt": "Bávaro, República Dominicana. (28 de janeiro de 2019)",
+     "imgs": [
+      {
+       "img": "dominican-republic-02.webp",
+       "orig": "media/posts/17917037416303671.jpg"
+      }
+     ],
+     "posted": "2019-02-19T10:03:00"
+    },
+    {
+     "place": "Punta Cana",
+     "visit": "2019-01-27",
+     "visitEstimated": false,
+     "caption_es": "Parasailing en Punta Cana, República Dominicana. (27 de enero de 2019)",
+     "caption_en": "Parasailing in Punta Cana, República Dominicana. (January 27, 2019)",
+     "caption_pt": "Parasailing em Punta Cana, República Dominicana. (27 de janeiro de 2019)",
+     "imgs": [
+      {
+       "img": "dominican-republic-03.webp",
+       "orig": "media/posts/18011749453084844.jpg"
+      }
+     ],
+     "posted": "2019-02-20T13:15:00"
+    },
+    {
+     "place": "La Romana",
+     "visit": "2019-02-28",
+     "visitEstimated": false,
+     "caption_es": "La Romana, República Dominicana. (28 de enero de 2019)",
+     "caption_en": "La Romana, República Dominicana. (January 28, 2019)",
+     "caption_pt": "La Romana, República Dominicana. (28 de janeiro de 2019)",
+     "imgs": [
+      {
+       "img": "dominican-republic-04.webp",
+       "orig": "media/posts/201902/18047946199017936.jpg"
+      }
+     ],
+     "posted": "2019-02-25T14:09:00"
+    }
+   ]
+  },
+  {
+   "slug": "sint-maarten",
+   "iso": "sx",
+   "name_en": "Sint Maarten",
+   "name_pt": "Sint Maarten",
+   "name_es": "Sint Maarten",
+   "country_en": "Sint Maarten",
+   "country_pt": "Sint Maarten",
+   "country_es": "Sint Maarten",
+   "posts": [
+    {
+     "place": "Sint Maarten",
+     "visit": "2019-02-03",
+     "visitEstimated": false,
+     "caption_es": "Sint Maarten, Reino de los Países Bajos, Caribe. (3 de febrero de 2019)",
+     "caption_en": "Sint Maarten, Kingdom of the Netherlands, Caribbean. (February 3, 2019)",
+     "caption_pt": "Sint Maarten, Reino dos Países Baixos, Caribe. (3 de fevereiro de 2019)",
+     "imgs": [
+      {
+       "img": "sint-maarten-01.webp",
+       "orig": "media/posts/18015397501115633.jpg"
+      }
+     ],
+     "posted": "2019-02-07T13:09:00"
+    }
+   ]
+  },
+  {
+   "slug": "martinique",
+   "iso": "mq",
+   "name_en": "Martinique",
+   "name_pt": "Martinica",
+   "name_es": "Martinica",
+   "country_en": "Martinique",
+   "country_pt": "Martinica",
+   "country_es": "Martinica",
+   "posts": [
+    {
+     "place": "Fort-de-France",
+     "visit": "2019-02-01",
+     "visitEstimated": false,
+     "caption_es": "Fort-de-France, Martinica, Caribe. (1 de febrero de 2019)",
+     "caption_en": "Fort-de-France, Martinique, Caribbean. (February 1, 2019)",
+     "caption_pt": "Fort-de-France, Martinica, Caribe. (1º de fevereiro de 2019)",
+     "imgs": [
+      {
+       "img": "martinique-01.webp",
+       "orig": "media/posts/201902/18004642753188141.jpg"
+      }
+     ],
+     "posted": "2019-02-08T09:20:00"
+    }
+   ]
+  },
+  {
+   "slug": "saint-kitts-and-nevis",
+   "iso": "kn",
+   "name_en": "Saint Kitts and Nevis",
+   "name_pt": "São Cristóvão e Névis",
+   "name_es": "San Cristóbal y Nieves",
+   "country_en": "Saint Kitts and Nevis",
+   "country_pt": "São Cristóvão e Névis",
+   "country_es": "San Cristóbal y Nieves",
+   "posts": [
+    {
+     "place": "Saint Kitts",
+     "visit": "2019-01-30",
+     "visitEstimated": false,
+     "caption_es": "Brimstone Hill Fortress National Park, Saint Kitts y Nevis, Caribe. Patrimonio de la Humanidad de la UNESCO. (30 de enero de 2019)",
+     "caption_en": "Brimstone Hill Fortress National Park, Saint Kitts and Nevis, Caribbean. UNESCO World Heritage Site. (January 30, 2019)",
+     "caption_pt": "Brimstone Hill Fortress National Park, Saint Kitts e Nevis, Caribe. Patrimônio Mundial da UNESCO. (30 de janeiro de 2019)",
+     "imgs": [
+      {
+       "img": "saint-kitts-and-nevis-01.webp",
+       "orig": "media/posts/201902/17940042370253069.jpg"
+      }
+     ],
+     "posted": "2019-02-09T05:10:00"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "Punta Cana": {
+   "lat": 18.58182,
+   "lng": -68.40431,
+   "src": "picked on the map",
+   "chapter": "dominican-republic"
+  },
+  "Sint Maarten": {
+   "lat": 18.04237,
+   "lng": -63.05499,
+   "src": "trips.json",
+   "chapter": "sint-maarten"
+  },
+  "Fort-de-France": {
+   "lat": 14.60365,
+   "lng": -61.07418,
+   "src": "trips.json",
+   "chapter": "martinique"
+  },
+  "Saint Kitts": {
+   "lat": 17.33333,
+   "lng": -62.76,
+   "src": "trips.json",
+   "chapter": "saint-kitts-and-nevis"
+  },
+  "La Romana": {
+   "lat": 18.42733,
+   "lng": -68.97285,
+   "src": "picked on the map",
+   "chapter": "dominican-republic"
+  },
+  "Bávaro": {
+   "lat": 18.66405,
+   "lng": -68.39476,
+   "src": "picked on the map",
+   "chapter": "dominican-republic"
+  }
+ }
+}
