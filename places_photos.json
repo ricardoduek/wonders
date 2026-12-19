@@ -328,6 +328,31 @@
         "file": "australia_cairns.webp"
       }
     ],
+    "Hastings Reef": [
+      {
+        "file": "australia_hastings-reef.webp"
+      }
+    ],
+    "Lone Pine Koala Sanctuary": [
+      {
+        "file": "australia_lone-pine-koala-sanctuary.webp",
+        "caption": {
+          "en": "Lone Pine Koala Sanctuary, Fig Tree Pocket",
+          "pt": "Lone Pine Koala Sanctuary, Fig Tree Pocket",
+          "es": "Lone Pine Koala Sanctuary, Fig Tree Pocket"
+        }
+      }
+    ],
+    "Main Beach": [
+      {
+        "file": "australia_main-beach.webp",
+        "caption": {
+          "en": "Marina Mirage, The Spit, Main Beach, Gold Coast",
+          "pt": "Marina Mirage, The Spit, Main Beach, Gold Coast",
+          "es": "Marina Mirage, The Spit, Main Beach, Gold Coast"
+        }
+      }
+    ],
     "Manly": [
       {
         "file": "australia_manly.webp"
