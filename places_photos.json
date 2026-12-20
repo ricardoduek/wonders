@@ -1178,6 +1178,18 @@
       }
     ]
   },
+  "ESWATINI": {
+    "Mbabane": [
+      {
+        "file": "eswatini_mbabane.webp"
+      }
+    ],
+    "Lobamba": [
+      {
+        "file": "eswatini_lobamba.webp"
+      }
+    ]
+  },
   "FINLAND": {
     "Helsinki": [
       {
@@ -3160,6 +3172,108 @@
     "Ljubljana": [
       {
         "file": "slovenia_ljubljana.webp"
+      }
+    ]
+  },
+  "SOUTH AFRICA": {
+    "Cape Town": [
+      {
+        "file": "south-africa_cape-town.webp",
+        "caption": {
+          "en": "Bloubergstrand, Cape Town",
+          "pt": "Bloubergstrand, Cidade do Cabo",
+          "es": "Bloubergstrand, Ciudad del Cabo"
+        }
+      }
+    ],
+    "Hout Bay": [
+      {
+        "file": "south-africa_hout-bay.webp"
+      }
+    ],
+    "Johannesburg": [
+      {
+        "file": "south-africa_johannesburg.webp"
+      }
+    ],
+    "Langkloof": [
+      {
+        "file": "south-africa_langkloof.webp",
+        "caption": {
+          "en": "Langkloof, Drakensberg",
+          "pt": "Langkloof, Drakensberg",
+          "es": "Langkloof, Drakensberg"
+        }
+      }
+    ],
+    "Pretoria": [
+      {
+        "file": "south-africa_pretoria.webp"
+      }
+    ],
+    "Blyde Canyon": [
+      {
+        "file": "south-africa_blyde-canyon.webp",
+        "caption": {
+          "en": "Three Rondavels Viewpoint, Blyde River Canyon",
+          "pt": "Mirante dos Three Rondavels, Blyde River Canyon",
+          "es": "Mirador de los Three Rondavels, Blyde River Canyon"
+        }
+      }
+    ],
+    "Cape of Good Hope": [
+      {
+        "file": "south-africa_cape-of-good-hope.webp"
+      }
+    ],
+    "Durban": [
+      {
+        "file": "south-africa_durban.webp"
+      }
+    ],
+    "Fish Hoek": [
+      {
+        "file": "south-africa_fish-hoek.webp"
+      }
+    ],
+    "Gordon's Bay": [
+      {
+        "file": "south-africa_gordon-s-bay.webp"
+      }
+    ],
+    "uMhlanga": [
+      {
+        "file": "south-africa_umhlanga.webp"
+      }
+    ],
+    "Muizenberg": [
+      {
+        "file": "south-africa_muizenberg.webp",
+        "caption": {
+          "en": "Muizenberg Beach, False Bay",
+          "pt": "Muizenberg Beach, False Bay",
+          "es": "Muizenberg Beach, False Bay"
+        }
+      }
+    ],
+    "Paarl": [
+      {
+        "file": "south-africa_paarl.webp",
+        "caption": {
+          "en": "Afrikaans Language Monument, Paarl",
+          "pt": "Monumento à Língua Africâner, Paarl",
+          "es": "Monumento a la Lengua Afrikáans, Paarl"
+        }
+      }
+    ],
+    "Stellenbosch": [
+      {
+        "file": "south-africa_stellenbosch.webp",
+        "caption": {
+          "en": "Oom Samie se Winkel, Stellenbosch",
+          "pt": "Oom Samie se Winkel, Stellenbosch",
+          "es": "Oom Samie se Winkel, Stellenbosch"
+        }
       }
     ]
   },

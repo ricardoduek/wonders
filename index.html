@@ -6268,6 +6268,8 @@ createApp({
                 });
             };
 
+            await this._loadCountryShapes();                            // the detailed shapes of country_shapes.json replace the old hand-drawn ones
+            { const nr = this._shapeRings(country.name); if (nr) CUSTOM_SHAPES[country.name] = nr; }
             if (CUSTOM_SHAPES[country.name]) {
                 const rings = CUSTOM_SHAPES[country.name]; // array of rings, each ring = [[lng,lat],...]
                 // Collect all points for bounds calculation
@@ -6320,7 +6322,7 @@ createApp({
                 if (geom.type==='Polygon') polygons=[geom.coordinates];
                 else geom.coordinates.forEach(p=>polygons.push(p));
                 if (country.name === 'Argentina') {
-                    this.falklandsShape.forEach(ring => polygons.push([ring]));
+                    (this._shapeRings('Falkland Islands') || this.falklandsShape).forEach(ring => polygons.push([ring]));
                 }
                 if (FRANCE_CONTINENTAL) {
                     polygons = polygons.filter(poly=>{
@@ -6547,6 +6549,7 @@ createApp({
 
             // Inject UK home-nation polygons (England/Scotland/Wales/N.Ireland) on top,
             // reusing the same boundary data as the Shapes game / Country Wonders modal.
+            await this._loadCountryShapes();
             this._mcUkFeatures = this._mcBuildUkFeatures();
             if (this._mcUkFeatures.length) {
                 L.geoJSON({ type: 'FeatureCollection', features: this._mcUkFeatures }, {
@@ -6591,12 +6594,13 @@ createApp({
             };
             const features = [];
             ['England','Scotland','Wales','Northern Ireland'].forEach(name => {
+                const g = this._ccShapes && this._ccShapes[name];                       // the detailed shape of country_shapes.json, else the old one
                 const rings = CUSTOM_SHAPES[name];
-                if (!rings) return;
+                if (!g && !rings) return;
                 features.push({
                     type: 'Feature',
                     properties: { name },
-                    geometry: { type: 'Polygon', coordinates: rings }
+                    geometry: g || { type: 'Polygon', coordinates: rings }
                 });
             });
             return features;
@@ -7253,12 +7257,25 @@ createApp({
             const micro = span < 0.5;                   // Monaco, Gibraltar, Vatican City...: a close view, never closer than a street map allows
             map.fitBounds(micro ? b.pad(0.4) : b.pad(0.08), { maxZoom: micro ? (v.hasShape ? 15 : 12) : (this.ccAll ? 10 : 11), animate: true });
         },
+        _loadCountryShapes() {
+            if (!this._ccShapesPromise) this._ccShapesPromise = fetch('country_shapes.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => { this._ccShapes = j; return j; });
+            return this._ccShapesPromise;
+        },
+        _shapeRings(name) {         // outer rings [[lng,lat],...] of a shape of country_shapes.json (used by the games), or null
+            const g = this._ccShapes && this._ccShapes[name];
+            if (!g) return null;
+            return (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).map(p => p[0]);
+        },
         async _ccShape(country) {
-            // 1) country_shapes.json: England, Scotland, Wales, Northern Ireland, Guadeloupe, Martinique, Gibraltar, Macau, Curaçao...
-            if (this._ccShapes === undefined) {
-                try { const r = await fetch('country_shapes.json'); this._ccShapes = r.ok ? await r.json() : {}; } catch (e) { this._ccShapes = {}; }
-            }
-            const own = this._ccShapes[country.name];
+            await this._loadCountryShapes();
+            let polys = await this._ccShapeBase(country);
+            const extra = { 'Argentina': ['Falkland Islands'] }[country.name] || [];        // parts that belong to the country's shape on this site
+            extra.forEach(n => { const g = this._ccShapes[n]; if (g) polys = polys.concat(g.type === 'Polygon' ? [g.coordinates] : g.coordinates); });
+            return polys;
+        },
+        async _ccShapeBase(country) {
+            // 1) country_shapes.json: England, Scotland, Wales, Northern Ireland and the tiny countries
+            const own = (this._ccShapes || {})[country.name];
             if (own) return own.type === 'Polygon' ? [own.coordinates] : own.coordinates.slice();
             // 2) the world atlas (several features can share one id: Australia + Ashmore and Cartier Islands, so all of them are used)
             const iso = this.nameToISO[country.name];
@@ -7326,14 +7343,13 @@ createApp({
             const FAR = {
                 'Norway': x => x.cy > 74 || x.cx < -5 || x.cy < 0,      // Svalbard, Jan Mayen, Bouvet
                 'Spain': x => x.cx < -12,                               // Canary Islands
-                'Portugal': x => x.cx < -12,                            // Madeira, Azores
-                'Ecuador': x => x.cx < -85                              // Galápagos
+                'Portugal': x => x.cx < -12                             // Madeira, Azores
             };
-            let mainInfo = info;
+            let mainInfo = info, distantNamed = [];
             if (info.length > 1) {
                 mainInfo = info.filter(x => km(x.cy, x.cx, big.cy, big.cx) <= 2200);
                 const far = FAR[country.name];
-                if (far) { const keep = mainInfo.filter(x => !far(x)); if (keep.length) mainInfo = keep; }
+                if (far) { const keep = mainInfo.filter(x => !far(x)); if (keep.length) { distantNamed = info.filter(x => far(x)); mainInfo = keep; } }
             }
             const ub = mainInfo.length ? { minx: Math.min(...mainInfo.map(x => x.minx)), maxx: Math.max(...mainInfo.map(x => x.maxx)), miny: Math.min(...mainInfo.map(x => x.miny)), maxy: Math.max(...mainInfo.map(x => x.maxy)) } : null;
             const micro = !!ub && Math.max(ub.maxx - ub.minx, ub.maxy - ub.miny) < 0.5;
@@ -7396,6 +7412,7 @@ createApp({
             // ── first view = the main territory; places on distant islands only with SHOW ALL PLACES ──
             const main = [], all = [];
             mainInfo.forEach(x => { main.push([x.miny, x.minx], [x.maxy, x.maxx]); all.push([x.miny, x.minx], [x.maxy, x.maxx]); });
+            distantNamed.forEach(x => all.push([x.miny, x.minx], [x.maxy, x.maxx]));      // Svalbard, the Canary Islands, Madeira, the Azores: shown with SHOW ALL PLACES
             const near = (x, d) => d.lat >= x.miny - 1.5 && d.lat <= x.maxy + 1.5 && d.lng >= x.minx - 1.5 && d.lng <= x.maxx + 1.5;
             let outside = 0;
             dots.forEach(d => {
@@ -7405,7 +7422,7 @@ createApp({
                 else { outside++; info.filter(x => !mainInfo.includes(x) && near(x, d)).forEach(x => all.push([x.miny, x.minx], [x.maxy, x.maxx])); }
             });
             this._ccView = { main: main.length ? main : all, all, hasShape: info.length > 0 };
-            this.ccCount = dots.length; this.ccOutside = outside; this.ccLoaded = true;
+            this.ccCount = dots.length; this.ccOutside = outside + distantNamed.length; this.ccLoaded = true;
             map.invalidateSize();
             this._ccFit();
         },
@@ -7793,6 +7810,8 @@ createApp({
             const FRANCE_CONTINENTAL = country.name === 'France';
 
             // Return early for custom shapes — draw directly (no polygon-wrapping complexity)
+            await this._loadCountryShapes();
+            { const nr = this._shapeRings(country.name); if (nr) CUSTOM_SHAPES[country.name] = nr; }
             if (CUSTOM_SHAPES[country.name]) {
                 const rings = CUSTOM_SHAPES[country.name]; // array of rings, each ring = [[lng,lat],...]
                 const allPts = [];
@@ -7866,7 +7885,7 @@ createApp({
                     geom.coordinates.forEach(function(poly) { polygons.push(poly); });
                 }
                 if (country.name === 'Argentina') {
-                    this.falklandsShape.forEach(function(ring) { polygons.push([ring]); });
+                    (this._shapeRings('Falkland Islands') || this.falklandsShape).forEach(function(ring) { polygons.push([ring]); });
                 }
 
                 // France: keep only continental polygons (center lng -6..11, lat 41..52)
