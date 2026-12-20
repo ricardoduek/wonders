@@ -2705,6 +2705,13 @@
       }
     ]
   },
+  "KENYA": {
+    "Nairobi": [
+      {
+        "file": "kenya_nairobi.webp"
+      }
+    ]
+  },
   "LATVIA": {
     "Riga": [
       {
@@ -3621,6 +3628,93 @@
       }
     ]
   },
+  "TANZANIA": {
+    "Arusha": [
+      {
+        "file": "tanzania_arusha.webp"
+      }
+    ],
+    "Dar es Salaam": [
+      {
+        "file": "tanzania_dar-es-salaam.webp"
+      }
+    ],
+    "Kilimanjaro NP": [
+      {
+        "file": "tanzania_kilimanjaro-np.webp",
+        "caption": {
+          "en": "Mount Kilimanjaro , Kilimanjaro National Park",
+          "pt": "Monte Kilimanjaro, Parque Nacional do Kilimanjaro",
+          "es": "Monte Kilimanjaro, Parque Nacional del Kilimanjaro"
+        }
+      }
+    ],
+    "Materuni Village": [
+      {
+        "file": "tanzania_materuni-village.webp",
+        "caption": {
+          "en": "Materuni Village, Kilimanjaro National Park,",
+          "pt": "Vila de Materuni, Parque Nacional do Kilimanjaro,",
+          "es": "Aldea de Materuni, Parque Nacional del Kilimanjaro,"
+        }
+      }
+    ],
+    "Moshi": [
+      {
+        "file": "tanzania_moshi.webp",
+        "caption": {
+          "en": "Kikuletwa (Chemka) Hot Springs (Maji Moto), Moshi",
+          "pt": "Fontes Termais de Kikuletwa (Chemka) (Maji Moto), Moshi",
+          "es": "Aguas Termales de Kikuletwa (Chemka) (Maji Moto), Moshi"
+        }
+      }
+    ],
+    "Nakupenda Beach": [
+      {
+        "file": "tanzania_nakupenda-beach.webp",
+        "caption": {
+          "en": "Nakupenda Beach, Zanzibar Island",
+          "pt": "",
+          "es": ""
+        }
+      }
+    ],
+    "Ngorongoro CA": [
+      {
+        "file": "tanzania_ngorongoro-ca.webp",
+        "caption": {
+          "en": "Ngorongoro Crater, Ngorongoro Conservation Area",
+          "pt": "Cratera de Ngorongoro, Área de Conservação de Ngorongoro",
+          "es": "Cráter de Ngorongoro, Área de Conservación de Ngorongoro"
+        }
+      }
+    ],
+    "Nungwi": [
+      {
+        "file": "tanzania_nungwi.webp"
+      }
+    ],
+    "Tarangire NP": [
+      {
+        "file": "tanzania_tarangire-np.webp",
+        "caption": {
+          "en": "Tarangire National Park",
+          "pt": "Parque Nacional Tarangire",
+          "es": "Parque Nacional Tarangire"
+        }
+      }
+    ],
+    "Zanzibar City": [
+      {
+        "file": "tanzania_zanzibar-city.webp",
+        "caption": {
+          "en": "Stone Town (Zanzibar City), Zanzibar Island",
+          "pt": "Stone Town (Cidade de Zanzibar), Ilha de Zanzibar",
+          "es": "Stone Town (Ciudad de Zanzíbar), Isla de Zanzíbar"
+        }
+      }
+    ]
+  },
   "THAILAND": {
     "Bangkok": [
       {
@@ -3780,6 +3874,40 @@
     "Hue": [
       {
         "file": "vietnam_hue.webp"
+      }
+    ]
+  },
+  "ZAMBIA": {
+    "Mosi-oa-Tunya NP": [
+      {
+        "file": "zambia_mosi-oa-tunya-np.webp",
+        "caption": {
+          "en": "Mosi-oa-Tunya National Park",
+          "pt": "Parque Nacional Mosi-oa-Tunya",
+          "es": "Parque Nacional Mosi-oa-Tunya"
+        }
+      }
+    ]
+  },
+  "ZIMBABWE": {
+    "Victoria Falls NP": [
+      {
+        "file": "zimbabwe_victoria-falls-np.webp",
+        "caption": {
+          "en": "Victoria Falls, Victoria Falls National Park",
+          "pt": "Cataratas Vitória, Parque Nacional das Cataratas Vitória",
+          "es": "Cataratas Victoria, Parque Nacional de las Cataratas Victoria"
+        }
+      }
+    ],
+    "Zambezi NP": [
+      {
+        "file": "zimbabwe_zambezi-np.webp",
+        "caption": {
+          "en": "Zambesi River Cruise, Zambezi National Park",
+          "pt": "Cruzeiro no Rio Zambeze, Parque Nacional do Zambeze",
+          "es": "Crucero por el Río Zambeze, Parque Nacional de Zambeze"
+        }
       }
     ]
   }
