@@ -1332,9 +1332,13 @@
   "TANZANIA": {
     "Arusha": [-3.36667, 36.68333],
     "Dar es Salaam": [-6.82349, 39.26951],
+    "Kilimanjaro NP": [-3.07641, 37.354],
+    "Materuni Village": [-3.27328, 37.38519],
     "Moshi": [-3.35, 37.3333],
     "Mto Wa Mbu": [-3.35, 35.85],
+    "Nakupenda Beach": [-6.17205, 39.14903],
     "Ngorongoro CA": [-3.162, 35.587],
+    "Nungwi": [-5.72723, 39.2992],
     "Tarangire NP": [-3.83, 35.95],
     "Zanzibar City": [-6.16394, 39.19793]
   },
