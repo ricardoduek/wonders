@@ -420,9 +420,24 @@
         "file": "austria_innsbruck.webp"
       }
     ],
+    "Mandarfen": [
+      {
+        "file": "austria_mandarfen.webp",
+        "caption": {
+          "en": "Mandarfen, Pitztal Valley",
+          "pt": "Mandarfen, Vale de Pitztal",
+          "es": "Mandarfen, Valle de Pitztal"
+        }
+      }
+    ],
     "Salzburg": [
       {
         "file": "austria_salzburg.webp"
+      }
+    ],
+    "Seefeld in Tirol": [
+      {
+        "file": "austria_seefeld-in-tirol.webp"
       }
     ],
     "Wattens": [
@@ -1730,6 +1745,11 @@
         }
       }
     ],
+    "Mittenwald": [
+      {
+        "file": "germany_mittenwald.webp"
+      }
+    ],
     "München": [
       {
         "file": "germany_munchen.webp"
@@ -1785,11 +1805,6 @@
         "file": "germany_schluchsee.webp"
       }
     ],
-    "Seefeld in Tirol": [
-      {
-        "file": "germany_seefeld-in-tirol.webp"
-      }
-    ],
     "Sigmaringen": [
       {
         "file": "germany_sigmaringen.webp"
@@ -1798,6 +1813,11 @@
     "Stuttgart": [
       {
         "file": "germany_stuttgart.webp"
+      }
+    ],
+    "Sylvenstein Dam": [
+      {
+        "file": "germany_sylvenstein-dam.webp"
       }
     ],
     "Titisee-Neustadt": [
