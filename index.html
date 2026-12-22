@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ricardo Duek | A Personal Collection</title>
 
-    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
-    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="vendor/vue.global.prod.js"></script>
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+    <script src="vendor/leaflet/leaflet.js"></script>
+    <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css" />
+    <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.Default.css" />
+    <script src="vendor/markercluster/leaflet.markercluster.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jsmediatags/3.9.5/jsmediatags.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&family=Inter:wght@200;400;600&display=swap" rel="stylesheet">
@@ -1813,7 +1813,7 @@
             <div class="social-bar" style="margin-top: 20px;">
                 <a href="https://instagram.com/ricardoduek" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
                 <a href="https://facebook.com/ricardo.duek" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
-                <a href="/cdn-cgi/l/email-protection#99ebf0faf8ebfdf6b7fdecfcf2d9fef4f8f0f5b7faf6f4" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <!--email_off--><a href="mailto:ricardo.duek@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a><!--/email_off-->
             </div>
             <span class="last-update-tag" style="margin-top: 16px;">{{ content[lang].lastUpdate }}: 20 Dec 2026</span>
         </div>
@@ -1836,7 +1836,7 @@
         <div class="social-bar">
             <a href="https://instagram.com/ricardoduek" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="https://facebook.com/ricardo.duek" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
-            <a href="/cdn-cgi/l/email-protection#99ebf0faf8ebfdf6b7fdecfcf2d9fef4f8f0f5b7faf6f4" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            <!--email_off--><a href="mailto:ricardo.duek@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a><!--/email_off-->
         </div>
         <span class="last-update-tag">{{ content[lang].lastUpdate }}: 20 Dec 2026</span>
     </div>
@@ -3451,7 +3451,7 @@
 
 </div>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 const { createApp } = Vue;
 createApp({
     data() {
@@ -4946,8 +4946,18 @@ createApp({
         }
     },
     async mounted() {
-        const res = await fetch('master_wonders.json');
-        this.wonders = await res.json();
+        try {
+            const res = await fetch('master_wonders.json');
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            this.wonders = await res.json();
+        } catch (e) {
+            console.error('master_wonders.json failed to load:', e);
+            const box = document.createElement('div');
+            box.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:99999;padding:16px;background:#1a1a1a;color:#e8d9b0;text-align:center;cursor:pointer';
+            box.textContent = 'The Wonders could not be loaded. Tap to reload. · Não foi possível carregar. Toque para recarregar. · No se pudo cargar. Toca para recargar.';
+            box.onclick = () => location.reload();
+            document.body.appendChild(box);
+        }
         // Travelogue data isn't needed until the modal opens, but the homepage stats
         // (Photos/Videos Posted) include its counts — so fetch it in the background
         // instead of blocking the rest of mounted() on it. The page becomes interactive
@@ -5346,7 +5356,7 @@ createApp({
             if (!window.topojson) {
                 await new Promise(function(resolve) {
                     const s = document.createElement('script');
-                    s.src = 'https://unpkg.com/topojson-client@3/dist/topojson-client.min.js';
+                    s.src = 'vendor/topojson-client.min.js';
                     s.onload = resolve;
                     s.onerror = resolve;
                     document.head.appendChild(s);
@@ -5355,7 +5365,7 @@ createApp({
             if (!window.topojson || !this._travelogueBoliviaMap) return;
             try {
                 if (!this._worldFeatures_110m) {
-                    const resp = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json');
+                    const resp = await fetch('vendor/world-atlas/countries-110m.json');
                     if (!resp.ok) throw new Error('world-atlas fetch failed: ' + resp.status);
                     const world = await resp.json();
                     const all = window.topojson.feature(world, world.objects.countries);
@@ -6304,12 +6314,12 @@ createApp({
             if (!iso) { ctx.fillStyle='#333'; ctx.fillRect(20,20,W-40,H-40); return; }
             try {
                 if (!window.topojson) {
-                    await new Promise(res=>{const s=document.createElement('script');s.src='https://unpkg.com/topojson-client@3/dist/topojson-client.min.js';s.onload=res;s.onerror=res;document.head.appendChild(s);});
+                    await new Promise(res=>{const s=document.createElement('script');s.src='vendor/topojson-client.min.js';s.onload=res;s.onerror=res;document.head.appendChild(s);});
                 }
                 const res2 = NEED_10M.includes(country.name)?'10m':NEED_50M.includes(country.name)?'50m':'110m';
                 const cacheKey = '_worldFeatures_' + res2;
                 if (!this[cacheKey]) {
-                    const resp = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-'+res2+'.json');
+                    const resp = await fetch('vendor/world-atlas/countries-'+res2+'.json');
                     const world = await resp.json();
                     const all = window.topojson.feature(world, world.objects.countries);
                     this[cacheKey]={};
@@ -6509,7 +6519,7 @@ createApp({
             if (!window.topojson) {
                 await new Promise(res => {
                     const s = document.createElement('script');
-                    s.src = 'https://unpkg.com/topojson-client@3/dist/topojson-client.min.js';
+                    s.src = 'vendor/topojson-client.min.js';
                     s.onload = res; s.onerror = res;
                     document.head.appendChild(s);
                 });
@@ -6518,7 +6528,7 @@ createApp({
             // Load world 110m TopoJSON
             if (!window._mcWorldTopo) {
                 try {
-                    const r = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json');
+                    const r = await fetch('vendor/world-atlas/countries-110m.json');
                     window._mcWorldTopo = await r.json();
                 } catch(e) { console.warn('Seterra: topo load error', e); }
             }
@@ -7283,7 +7293,7 @@ createApp({
             if (!window.topojson) {
                 await new Promise(function(resolve) {
                     const s = document.createElement('script');
-                    s.src = 'https://unpkg.com/topojson-client@3/dist/topojson-client.min.js';
+                    s.src = 'vendor/topojson-client.min.js';
                     s.onload = resolve; s.onerror = resolve;
                     document.head.appendChild(s);
                 });
@@ -7292,7 +7302,7 @@ createApp({
             for (const res of ['50m', '110m']) {
                 const key = '_ccAtlas_' + res;
                 if (!this[key]) {
-                    const resp = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-' + res + '.json');
+                    const resp = await fetch('vendor/world-atlas/countries-' + res + '.json');
                     if (!resp.ok) continue;
                     const world = await resp.json(), all = window.topojson.feature(world, world.objects.countries), byId = {};
                     all.features.forEach(f => { const k = parseInt(f.id, 10); if (!isNaN(k)) (byId[k] = byId[k] || []).push(f); });
@@ -7844,7 +7854,7 @@ createApp({
             if (!window.topojson) {
                 await new Promise(function(resolve) {
                     const s = document.createElement('script');
-                    s.src = 'https://unpkg.com/topojson-client@3/dist/topojson-client.min.js';
+                    s.src = 'vendor/topojson-client.min.js';
                     s.onload = resolve;
                     s.onerror = resolve;
                     document.head.appendChild(s);
@@ -7863,7 +7873,7 @@ createApp({
                 const cacheKey = '_worldFeatures_' + res;
 
                 if (!this[cacheKey]) {
-                    const url = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-' + res + '.json';
+                    const url = 'vendor/world-atlas/countries-' + res + '.json';
                     const resp = await fetch(url);
                     if (!resp.ok) throw new Error('world-atlas fetch failed ' + res + ': ' + resp.status);
                     const world = await resp.json();

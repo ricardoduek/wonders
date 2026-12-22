@@ -26,6 +26,9 @@ NewMusic/
 
 # ── Temp/working files ────────────────────────────────
 r2_gallery.txt
+studio_config.json 
+.studio_backups/ 
+.studio_cache/
 
 # ── Python ────────────────────────────────────────────
 __pycache__/
