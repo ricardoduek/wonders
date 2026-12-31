@@ -65,6 +65,11 @@
 
         .map-wrap { width: 100%; max-width: 1000px; height: 500px; margin: 0 auto 40px; border: 1px solid var(--gold); background: #000; position: relative; overflow: visible; }
         #map { height: 100%; width: 100.2%; }
+        .map-wrap.map-full { position: fixed !important; inset: 0; width: auto !important; max-width: none !important; height: auto !important; margin: 0 !important; border: 0; z-index: 1600; overflow: hidden !important; }
+        .map-wrap.map-full #map { width: 100%; }
+        body.map-is-full .hamburger-btn { display: none !important; }
+        .map-full-btn { width: 36px; height: 36px; background: rgba(0,0,0,0.85); border: 1px solid var(--gold); color: var(--gold); cursor: pointer; font-size: 1rem; }
+        .map-full-btn:hover { background: var(--gold); color: #000; }
         #map .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(0.6) contrast(1.2); }
         #map .leaflet-pane.leaflet-tooltip-pane { overflow: visible; z-index: 650; }
 
@@ -5533,7 +5538,110 @@ createApp({
             if (!entry) return '';
             return entry[this.lang] || entry.en || '';
         },
+        toggleMapFull(on) {
+            const wrap = document.querySelector('.map-wrap');
+            const was = wrap.classList.contains('map-full');
+            const full = on === undefined ? !was : on;
+            if (full === was) return;
+            wrap.classList.toggle('map-full', full);
+            document.body.classList.toggle('map-is-full', full);
+            document.body.style.overflow = full ? 'hidden' : '';
+            // The whole page goes full screen, so a Wonder opened from the map still shows on top
+            const root = document.documentElement;
+            const inFs = document.fullscreenElement || document.webkitFullscreenElement;
+            const call = full ? (!inFs && (root.requestFullscreen || root.webkitRequestFullscreen))
+                              : (inFs && (document.exitFullscreen || document.webkitExitFullscreen));
+            if (call) { try { const p = call.call(full ? root : document); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
+            this.updateMapFullBtn();
+            const map = this.map;
+            if (full) {
+                this._mapBefore = { center: map.getCenter(), zoom: map.getZoom() };
+                map.options.zoomSnap = 0;   // allow in-between zooms, to fit the screen exactly
+                if (!this._mapRefit) { this._mapRefit = () => setTimeout(() => this.fitMapFull(), 250); window.addEventListener('resize', this._mapRefit); }
+                setTimeout(() => this.fitMapFull(), 100);
+                setTimeout(() => this.fitMapFull(), 600);
+            } else {
+                delete map._limitZoom;
+                this.updateFullImage();
+                map.setMaxBounds(null);
+                map.setMinZoom(2);
+                map.options.zoomSnap = 1;
+                const back = () => { map.invalidateSize(); map.setView(this._mapBefore.center, this._mapBefore.zoom, { animate: false }); };
+                setTimeout(back, 100);
+                setTimeout(back, 600);
+            }
+        },
+        fitMapFull() {
+            if (!document.body.classList.contains('map-is-full')) return;
+            const map = this.map;
+            map.setMaxBounds(null);
+            map.options.zoomSnap = 0;
+            map.invalidateSize();
+            // The world is 256 * 2^zoom pixels wide: make it as wide as the screen's longest side
+            const size = map.getSize();
+            const zoom = Math.max(2, Math.log2(Math.max(size.x, size.y) / 256));
+            map.setMinZoom(zoom);
+            map.setView([20, 10], zoom, { animate: false });
+            map.setMaxBounds([[-85, -170], [85, 190]]);   // no sliding into a second copy of the world
+            // Only the fitted view may use an in-between zoom; zooming in goes in whole steps
+            map._limitZoom = (z) => (z <= zoom + 0.001) ? zoom : Math.min(16, Math.max(Math.ceil(zoom), Math.round(z)));
+            map.options.zoomSnap = 1;
+            if (!this._fullZoomHook) { this._fullZoomHook = () => this.updateFullImage(); map.on('zoomend', this._fullZoomHook); }
+            this.updateFullImage();
+        },
+        updateFullImage() {
+            const map = this.map;
+            let tiles = null;
+            map.eachLayer(l => { if (l instanceof L.TileLayer) tiles = l; });
+            const showTiles = (on) => { if (tiles && tiles.getContainer()) tiles.getContainer().style.visibility = on ? '' : 'hidden'; };
+            const z = map.getZoom();
+            const needed = document.body.classList.contains('map-is-full') && Math.abs(z - Math.round(z)) > 0.001;
+            const tz = Math.min(4, Math.ceil(z));
+            const old = this._fullImg;
+            if (old && (!needed || old.tz !== tz)) { old.layer.remove(); this._fullImg = null; showTiles(true); }
+            if (!needed) { showTiles(true); return; }
+            if (this._fullImg) { if (this._fullImg.ready) showTiles(false); return; }
+
+            // Glue the map squares into one canvas (plus a strip of Alaska's side again, on the right)
+            const n = Math.pow(2, tz), cols = n + Math.ceil(n / 8);
+            const canvas = document.createElement('canvas');
+            canvas.width = cols * 256; canvas.height = n * 256;
+            canvas.style.maxWidth = 'none';
+            const Picture = L.ImageOverlay.extend({ _initImage: function () {
+                const el = this._image = this._url;
+                el.classList.add('leaflet-image-layer');
+                if (this._zoomAnimated) el.classList.add('leaflet-zoom-animated');
+            } });
+            const bounds = [[85.0511287798, -180], [-85.0511287798, -180 + 360 * cols / n]];
+            const layer = new Picture(canvas, bounds, { pane: 'tilePane', zIndex: 5 });
+            const state = this._fullImg = { tz, layer, ready: false };
+            const ctx = canvas.getContext('2d');
+            let left = cols * n, failed = 0;
+            const done = () => {
+                if (--left > 0 || this._fullImg !== state || failed) return;
+                state.ready = true;
+                layer.addTo(map);
+                showTiles(false);
+            };
+            for (let x = 0; x < cols; x++) for (let y = 0; y < n; y++) {
+                const img = new Image();
+                img.onload = () => { ctx.drawImage(img, x * 256, y * 256, 256, 256); done(); };
+                img.onerror = () => { failed++; done(); };
+                img.src = L.Util.template(tiles._url, { z: tz, x: x % n, y: y });
+            }
+        },
+        updateMapFullBtn() {
+            const btn = this._mapFullBtn;
+            if (!btn) return;
+            const full = document.body.classList.contains('map-is-full');
+            const t = { en: ['Full screen', 'Exit full screen'], pt: ['Tela cheia', 'Sair da tela cheia'], es: ['Pantalla completa', 'Salir de pantalla completa'] };
+            const label = (t[this.lang] || t.en)[full ? 1 : 0];
+            btn.title = label;
+            btn.setAttribute('aria-label', label);
+            btn.innerHTML = '<i class="fa-solid ' + (full ? 'fa-compress' : 'fa-expand') + '"></i>';
+        },
         initMap() {
+            this.$nextTick(() => this.updateMapFullBtn());
             if(this.map) {
                 this.markers.forEach(m => this.map.removeLayer(m));
                 this.markers = [];
@@ -5543,6 +5651,23 @@ createApp({
                 this.map = L.map('map', { zoomControl: false, minZoom: 2 }).setView([20, 10], 2);
                 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 }).addTo(this.map);
                 this.map.on('zoomend', () => this.updateLabelVisibility());
+                const fsControl = L.control({ position: 'topright' });
+                fsControl.onAdd = () => {
+                    const btn = L.DomUtil.create('button', 'map-full-btn');
+                    btn.type = 'button';
+                    L.DomEvent.disableClickPropagation(btn);
+                    L.DomEvent.on(btn, 'click', () => this.toggleMapFull());
+                    this._mapFullBtn = btn;
+                    this.updateMapFullBtn();
+                    return btn;
+                };
+                fsControl.addTo(this.map);
+                // Leaving full screen with Esc (or the phone's back gesture) also shrinks the map
+                const onFs = () => { if (!document.fullscreenElement && !document.webkitFullscreenElement) this.toggleMapFull(false); };
+                document.addEventListener('fullscreenchange', onFs);
+                document.addEventListener('webkitfullscreenchange', onFs);
+                // Esc where the browser has no real full screen (iPhone)
+                window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !this.selected) this.toggleMapFull(false); });
                 // Mobile fix: layout reflows after Vue renders, so invalidate at multiple points
                 const fixMap = () => { this.map.invalidateSize(); this.map.setView([20, 10], 2); };
                 setTimeout(fixMap, 100);
