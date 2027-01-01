@@ -712,6 +712,11 @@
         "file": "brazil_porto-seguro.webp"
       }
     ],
+    "Rio de Janeiro": [
+      {
+        "file": "brazil_rio-de-janeiro.webp"
+      }
+    ],
     "Salvador": [
       {
         "file": "brazil_salvador.webp"
@@ -1180,6 +1185,16 @@
     ]
   },
   "ENGLAND": {
+    "London": [
+      {
+        "file": "england_london.webp"
+      }
+    ],
+    "Oxford": [
+      {
+        "file": "england_oxford.webp"
+      }
+    ],
     "York": [
       {
         "file": "england_york.webp"
